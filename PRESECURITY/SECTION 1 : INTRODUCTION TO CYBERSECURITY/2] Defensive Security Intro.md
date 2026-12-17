@@ -50,7 +50,7 @@ Defensive Security = Think like a protector.
 
 ### **4. Question**
 
-**What IP address is the attack coming from?**
+## **What IP address is the attack coming from?**
 <img width="923" height="862" alt="image" src="https://github.com/user-attachments/assets/28bbfd6c-a001-47d8-90b3-b3cd3fc7624d" />
 
 ------------------------------------
@@ -72,7 +72,7 @@ Defensive Security = Think like a protector.
 
 ### **3. Question**
 
-**What is the latest URL the hacker found?**
+## **What is the latest URL the hacker found?**
 <img width="921" height="730" alt="image" src="https://github.com/user-attachments/assets/27f39f2a-8249-4356-aa03-23da5a21aa5b" />
 
 ------------------------------
@@ -103,5 +103,5 @@ Stop the hacker by applying three security protections through the Security Dash
 
 ### **3. Question**
 
-**Copy the flag that appears when the hacker has been stopped.**
+## **Copy the flag that appears when the hacker has been stopped.**
 <img width="897" height="871" alt="image" src="https://github.com/user-attachments/assets/4621a4fc-6af2-4571-bf93-7c24ebf9d604" />

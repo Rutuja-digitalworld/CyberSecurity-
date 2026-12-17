@@ -5,8 +5,6 @@
 
 <img width="702" height="732" alt="image" src="https://github.com/user-attachments/assets/7d5b80b2-5eb7-48e8-b128-50db232459bd" />
 
-<img width="1160" height="757" alt="image" src="https://github.com/user-attachments/assets/7003f64d-d965-4da0-ae05-7c95f92aab0b" />
-
 <img width="627" height="407" alt="image" src="https://github.com/user-attachments/assets/e355520c-a603-4229-9d08-291fa806996d" />
 
 <img width="647" height="518" alt="image" src="https://github.com/user-attachments/assets/bc7b4944-b3ed-4ac9-b691-93d4da18a8e1" />
@@ -33,3 +31,5 @@ The unchecked items are:
 **You haven't missed any of the 7 required components.** Check whether any placed part needs repositioning.
 # 7/7 PARTS PLACED 
 <img width="865" height="841" alt="image" src="https://github.com/user-attachments/assets/d4175b86-ac3c-4b94-bbf9-f39cf7660a27" />
+
+<img width="1160" height="757" alt="image" src="https://github.com/user-attachments/assets/7003f64d-d965-4da0-ae05-7c95f92aab0b" />

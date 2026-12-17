@@ -105,8 +105,7 @@ Purpose:
 
 <img width="970" height="100" alt="image (3)" src="https://github.com/user-attachments/assets/8ceea1ca-9fe4-4327-aee7-a85128195e37" /><br>
 
-**4TYPES OF COMPUTER**
-<img width="970" height="100" alt="image (3)" src="https://github.com/user-attachments/assets/0aeb49b6-09c7-4c1b-8823-e03d3601afc0" />
-<br>
+# **4TYPES OF COMPUTER**
+
 <img width="1474" height="393" alt="image (5)" src="https://github.com/user-attachments/assets/cf2eb46f-1111-4e80-95cc-0b8954d9bba9" /><br>
 

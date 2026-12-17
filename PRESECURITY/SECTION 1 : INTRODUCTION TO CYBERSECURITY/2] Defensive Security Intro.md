@@ -1,4 +1,4 @@
-## **What Does a Defender Actually Do?**
+# TASK 1: **What Does a Defender Actually Do?**
 
 ### **1. Who is a Defender?**
 
@@ -28,7 +28,7 @@ Defensive Security = Think like a protector.
 
 ----------------------------
 
-## **Task 2: Something Looks Wrong...**
+# **Task 2: Something Looks Wrong...**
 
 ### **1. What is a Security Dashboard?**
 
@@ -55,7 +55,7 @@ Defensive Security = Think like a protector.
 
 ------------------------------------
 
-## **Task 3: What Are Hackers Looking For?**
+# **Task 3: What Are Hackers Looking For?**
 
 ### **1. Understanding Hacker Behaviour**
 
@@ -77,7 +77,7 @@ Defensive Security = Think like a protector.
 
 ------------------------------
 
-## **Task 4: Stop The Hack**
+# **Task 4: Stop The Hack**
 
 ### **1. Objective**
 

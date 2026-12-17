@@ -1,4 +1,4 @@
-# TRY HACK ME FORENSICS LAB 
+# TRY HACK ME INSIDE A COMPUTER FORENSICS LAB 
 <img width="717" height="778" alt="image" src="https://github.com/user-attachments/assets/5b207400-7fb8-4e50-b384-5716ae53c4a4" />
 <img width="650" height="425" alt="image" src="https://github.com/user-attachments/assets/46356a5b-36a9-47fa-8e8c-c8c06f02089a" />
 

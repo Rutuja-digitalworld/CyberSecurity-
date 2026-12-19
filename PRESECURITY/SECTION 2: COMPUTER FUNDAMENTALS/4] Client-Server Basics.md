@@ -125,10 +125,16 @@ http://httpdemo.local:8080
 
 4. Press `F12` or right-click and select **Inspect**.
 
+<img width="931" height="532" alt="image" src="https://github.com/user-attachments/assets/d9a8d043-5ae3-4e26-8a7a-725f6d9e2cc4" />
+
 5. Open the **Network** tab.
 6. Reload the webpage using the browser's refresh button.
-7. Multiple GET requests will appear.
-8. Click the first request to inspect its details.
+<img width="952" height="398" alt="image" src="https://github.com/user-attachments/assets/0f54f4b9-fc5f-4be0-941e-5772d01a48b8" />
+
+8. Multiple GET requests will appear.
+<img width="937" height="707" alt="image" src="https://github.com/user-attachments/assets/6ac33f8d-c7e5-4f9f-85c3-595c20324f11" />
+
+9. Click the first request to inspect its details.
 
 ### **6. Understanding GET Request Fields**
 
@@ -177,3 +183,4 @@ When a server receives a request, it sends back a response consisting of two mai
 3. View the returned HTML content of the webpage.
 
 **Important:** Browser → GET Request → Web Server → HTTP Response → Browser displays webpage.
+<img width="1260" height="222" alt="image" src="https://github.com/user-attachments/assets/01992a20-a5bc-4300-a726-bf5f1d3e12cd" />

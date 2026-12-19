@@ -55,7 +55,7 @@ It specifies:
 
 ----------------------
 
-## **Task 3 – Web Communication in Practice**
+## **Task 2 – Web Communication in Practice**
 
 ### **1. HTTP / HTTPS**
 
@@ -64,6 +64,8 @@ It specifies:
 - HTTP is a **stateless protocol**, meaning every request is processed independently without automatically remembering previous requests.
 
 **Example:** When you open a website, your browser sends a request to the server, and the server sends back the webpage.
+
+<img width="1195" height="792" alt="image" src="https://github.com/user-attachments/assets/6e1da70b-94d8-44ed-bc04-fc56c9ac23f4" />
 
 ### **2. Statelessness & Sessions**
 
@@ -122,6 +124,7 @@ http://httpdemo.local:8080
 ```
 
 4. Press `F12` or right-click and select **Inspect**.
+
 5. Open the **Network** tab.
 6. Reload the webpage using the browser's refresh button.
 7. Multiple GET requests will appear.
@@ -174,5 +177,3 @@ When a server receives a request, it sends back a response consisting of two mai
 3. View the returned HTML content of the webpage.
 
 **Important:** Browser → GET Request → Web Server → HTTP Response → Browser displays webpage.
-
-<img width="1195" height="792" alt="image" src="https://github.com/user-attachments/assets/6e1da70b-94d8-44ed-bc04-fc56c9ac23f4" />

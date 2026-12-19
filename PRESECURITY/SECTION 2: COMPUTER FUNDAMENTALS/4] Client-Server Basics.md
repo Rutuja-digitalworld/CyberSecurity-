@@ -146,7 +146,7 @@ http://httpdemo.local:8080
 | Address  | IP address where the website is hosted. |
 | Status   | Indicates the result of the request.    |
 
-**Observed values in the lab:**
+**Observed values in the lab: http://httpdemo.local:8080**
 
 - Scheme: HTTP
 - Host: httpdemo.local

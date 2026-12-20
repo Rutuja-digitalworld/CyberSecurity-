@@ -1,4 +1,4 @@
-## **Task 1 – Introduction**
+# **Task 1 – Introduction**
 
 ### **Linux CLI Basics**
 
@@ -28,7 +28,7 @@ CLI stands for **Command-Line Interface**. It allows users to interact with the 
 
 --------------------------------
 
-## **Task 2 – Navigating the Linux Filesystem**
+# **Task 2 – Navigating the Linux Filesystem**
 
 ### **1. Introduction**
 
@@ -40,11 +40,12 @@ The Linux Terminal is a text-based interface used to control a Linux system by t
 - Provides more control over the system.
 - Many cybersecurity tools run through the terminal.
 
-### **2. Basic Linux Navigation Commands**
+# **2. Basic Linux Navigation Commands**
 
-**1.&#x20;**`pwd`**&#x20;– Print Working Directory**
+## 1.&#x20;**`pwd`**&#x20;– Print Working Directory
 
 Displays the current directory (location).
+<img width="1557" height="165" alt="image" src="https://github.com/user-attachments/assets/8d7362a0-1f31-4b9f-a66c-0d3a96903764" />
 
 ```
 pwd
@@ -56,15 +57,16 @@ Example output:
 /home/ubuntu
 ```
 
-**2.&#x20;**`ls`**&#x20;– List Directory Contents**
+## 2.&#x20;**`ls`**&#x20;– List Directory Contents**
 
 Displays files and folders in the current directory.
+<img width="1538" height="182" alt="image" src="https://github.com/user-attachments/assets/5042a5c0-8172-4d66-b61f-60e82fdfc63f" />
 
 ```
 ls
 ```
 
-**3.&#x20;**`ls -l`**&#x20;– Detailed Listing**
+## 3.&#x20;**`ls -l`**&#x20;– Detailed Listing**
 
 Displays detailed information about files and directories, including:
 
@@ -73,13 +75,16 @@ Displays detailed information about files and directories, including:
 - Owner and group
 - Last modification date
 
+<img width="1313" height="558" alt="image" src="https://github.com/user-attachments/assets/8b680348-3a7b-4b6e-85ec-ad95fd48711b" />
+
 ```
 ls -l
 ```
 
-**4.&#x20;**`ls -al`**&#x20;– Show Hidden Files**
+## 4.&#x20;**`ls -al`**&#x20;– Show Hidden Files**
 
 Displays all files, including hidden files.
+<img width="1542" height="558" alt="image" src="https://github.com/user-attachments/assets/21a2a1c1-97ec-42c1-9458-451c900cda87" />
 
 ```
 ls -al
@@ -87,23 +92,25 @@ ls -al
 
 *Note:* Hidden files in Linux start with a dot (`.`) and are hidden by default.
 
-**5.&#x20;**`cd`**&#x20;– Change Directory**
+## 5.&#x20;**`cd`**&#x20;– Change Directory**
 
 Used to move from one directory to another.
+<img width="1537" height="182" alt="image" src="https://github.com/user-attachments/assets/5a1256ed-105a-4c11-971e-d3d1b77e04c1" />
 
 ```
 cd Documents
 ```
 
-**6.&#x20;**`cd ..`**&#x20;– Move Back One Directory**
+## 6.&#x20;**`cd ..`**&#x20;– Move Back One Directory**
 
 Moves one level up in the directory structure.
+<img width="1542" height="185" alt="image" src="https://github.com/user-attachments/assets/147b75d7-8a05-4c9e-ad79-87ce6050cce0" />
 
 ```
 cd ..
 ```
 
-### **3. Finding Files Using&#x20;**`find`
+## 3. Finding Files Using&#x20;**`find`
 
 The `find` command searches for files and directories within a specified location.
 
@@ -114,6 +121,7 @@ find <starting_point> -name <filename>
 ```
 
 Example:
+<img width="1550" height="157" alt="image" src="https://github.com/user-attachments/assets/5afb716d-0f96-44f6-a291-9f753f198788" />
 
 ```
 find ~ -name mission_brief.txt
@@ -131,9 +139,10 @@ find ~ -name mission_brief.txt
 
 This command displays the complete path of the file.
 
-### **4. Reading Files Using&#x20;**`cat`
+## **4. Reading Files Using&#x20;**`cat`
 
 The `cat` command displays the contents of a file in the terminal.
+<img width="1552" height="488" alt="image" src="https://github.com/user-attachments/assets/4acface4-62c8-4974-8246-bfb77f3fe202" />
 
 **Syntax:**
 
@@ -149,6 +158,3 @@ cat mission_brief.txt
 
 It displays the text written inside the file.
 
-
-
-**Remember:** Before working with cybersecurity tools, it is important to understand how to navigate and interact with Linux using the command line.

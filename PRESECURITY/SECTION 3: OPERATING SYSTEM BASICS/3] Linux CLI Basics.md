@@ -28,7 +28,7 @@ CLI stands for **Command-Line Interface**. It allows users to interact with the 
 
 --------------------------------
 
-# **Task 2 – Navigating the Linux Filesystem**
+# **Task 2 – Navigation Mission: "Find the Missing Notes" **
 
 ### **1. Introduction**
 
@@ -158,3 +158,40 @@ cat mission_brief.txt
 
 It displays the text written inside the file.
 
+# HANDS ON PRACTICAL 
+<img width="1567" height="256" alt="image" src="https://github.com/user-attachments/assets/eaed74dc-8684-4db2-a9a7-af11f7d9855a" />
+## **Task 2 – Hands-on Practical**
+
+**Step 1: Find the mission file**
+
+```
+find ~ -name mission_brief.txt
+```
+
+Output:
+
+```
+/home/ubuntu/Documents/.research/archive/mission_brief.txt
+```
+<img width="922" height="615" alt="Screenshot 2026-12-20 212856" src="https://github.com/user-attachments/assets/fbe8192b-4216-480c-9c78-f790fc021ac2" />
+
+**Step 2: Read the file**
+
+```
+cat /home/ubuntu/Documents/.research/archive/mission_brief.txt
+```
+
+**Step 3: Find the hidden flag**
+
+Look at the last line of the output.
+
+```
+FLAG:MISSION-FOUND
+```
+
+**Step 4: Submit answers**
+
+1. Full path: `/home/ubuntu/Documents/.research/archive/mission_brief.txt`
+2. Flag: `MISSION-FOUND`
+
+Task 2 Completed

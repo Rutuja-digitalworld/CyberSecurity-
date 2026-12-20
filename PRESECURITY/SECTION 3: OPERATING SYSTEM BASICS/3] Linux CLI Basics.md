@@ -160,7 +160,6 @@ It displays the text written inside the file.
 
 # HANDS ON PRACTICAL 
 <img width="1567" height="256" alt="image" src="https://github.com/user-attachments/assets/eaed74dc-8684-4db2-a9a7-af11f7d9855a" />
-## **Task 2 – Hands-on Practical**
 
 **Step 1: Find the mission file**
 

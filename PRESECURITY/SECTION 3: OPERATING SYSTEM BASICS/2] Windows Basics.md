@@ -78,3 +78,117 @@ The Windows Security application is your central dashboard for managing Windows'
 **Private:** Intended for trusted networks, such as a home or lab environment 
 
 **Public:** Used for untrusted networks, such as public Wi-Fi
+
+# Start Menu
+
+The Start Menu is the central access point in Windows.
+
+Used for:
+ Applications
+ Settings
+  Files
+ Power options
+
+ 
+## Built-in Windows Tools
+# Notepad
+ Text editor
+
+# File Explorer
+ File and folder management
+
+# Calculator
+ Calculations
+
+# Paint
+ Basic image editing
+
+## About Your PC
+
+Displays system information:
+
+ Device Name
+ CPU
+ RAM
+ Windows Version
+ System Type
+
+## File Explorer
+
+Used to manage files and folders.
+
+Functions:
+ Open files
+ Create folders
+ Copy/Move files
+ Search files
+
+## Folder Structure
+
+Windows uses a hierarchical folder structure.
+
+Example:
+
+C:\Users\Administrator\Desktop
+
+Folders can contain:
+ Files
+ Subfolders
+
+Common Locations:
+ Desktop
+ Documents
+ Downloads
+
+## File Path
+
+A file path shows the location of a file or folder.
+
+Example:
+
+C:\Users\Administrator\Desktop\TryHatMe Onboarding
+
+
+## Applications in Windows can be installed either through the Microsoft Store or by downloading installer files (.exe/.msi) from trusted websites. 
+## Uninstalling is the process of removing an application from Windows using Settings, Control Panel, Microsoft Store, or the application's own uninstaller.
+
+
+
+## Windows Defender Firewall
+Windows Defender Firewall is a built-in firewall designed to help protect your computer from unauthorized network traffic. It monitors network connections and applies rules that determine whether the connections are allowed or denied. The firewall operates on different network profiles, allowing you to create custom rules or specify applications that are permitted.
+
+Domain: Used when a system is connected to an organization’s domain network
+Private: Intended for trusted networks, such as a home or lab environment 
+Public: Used for untrusted networks, such as public Wi-Fi
+
+<img width="1048" height="424" alt="image" src="https://github.com/user-attachments/assets/b83bf262-f22e-4628-ba2c-5d02a6e93629" />
+
+
+### Windows Defender Firewall
+
+Firewall = Controls network traffic entering and leaving a computer.
+
+## Inbound Rules
+ Control incoming traffic.
+Example: Remote Desktop.
+
+## Outbound Rules
+ Control outgoing traffic.
+  Example: Browser accessing the internet.
+
+## Connection Security Rules
+ Secure communication between devices.
+ Uses authentication and encryption.
+
+## Rule Information
+ Name
+ Group
+  Network Profile (Public/Private/Domain)
+ Status (Enabled/Disabled)
+ Action (Allow/Block)
+
+## Functions
+ Create new rules.
+ Edit existing rules.
+ Filter rules.
+

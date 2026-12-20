@@ -110,7 +110,7 @@ Moves one level up in the directory structure.
 cd ..
 ```
 
-## 3. Finding Files Using&#x20;**`find`
+## 3. Finding Files Using&#x20;`find`
 
 The `find` command searches for files and directories within a specified location.
 

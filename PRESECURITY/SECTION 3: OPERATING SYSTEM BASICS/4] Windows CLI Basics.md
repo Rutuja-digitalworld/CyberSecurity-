@@ -307,7 +307,6 @@ ipconfig
 | `hostname`                | Display the computer name             |
 | `systeminfo`              | Display detailed system information   |
 | `ipconfig`                | Display network configuration         |                                               
-| ----------------------- | ---------------------------------------------------- |
 | `cd`                    | Display current directory                            |
 | `dir`                   | List files and folders                               |
 | `dir /a`                | Display all items, including hidden and system items |

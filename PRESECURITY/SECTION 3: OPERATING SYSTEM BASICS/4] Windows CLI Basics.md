@@ -159,7 +159,7 @@ Here:
 - `/s` – Searches through all subdirectories.
 - `task_brief.txt` – Name of the file being searched.
 
-## YOUR PRACTICAL OUTPUT
+## PRACTICAL OUTPUT
 <img width="1580" height="117" alt="image" src="https://github.com/user-attachments/assets/930ab214-7734-4d11-8f4b-945c8c639188" />
 
 The file was found at:

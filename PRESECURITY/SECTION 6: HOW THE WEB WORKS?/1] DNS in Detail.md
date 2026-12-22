@@ -1,5 +1,7 @@
-**DNS (Domain Name System)**<br>
-What is DNS?<br>
+# DNS (Domain Name System)**
+
+What is DNS?
+
 ➡DNS (Domain Name System) translates website names into IP addresses.<br>
 It helps users access websites without remembering complex IP addresses.<br>
 ➡Example<br>
@@ -15,12 +17,12 @@ Example: In tryhackme.com, .com is the TLD.<br>
 ➡ccTLD (Country Code TLD): .in, .ca, .co.uk<br>
 gTLDs indicate a website's purpose, while ccTLDs indicate a country or region.<br>
 
-**Second-Level Domain**<br>
+# **Second-Level Domain**
 ➡Taking tryhackme.com as an example, the .com part is the TLD, and tryhackme is the Second Level Domain. <br>
 When registering a domain name, <br>
 ➡the second-level domain is limited to 63 characters + the TLD and can only use a-z 0-9 and hyphens (cannot start or end with hyphens or have consecutive hyphens).
-<br>
-**Subdomain**<br>
+
+# Subdomain**<br>
 ➡A subdomain appears before the Second-Level Domain (SLD).<br>
 Example: In admin.tryhackme.com, admin is the subdomain.<br>
 ➡Rules:<br>
@@ -32,7 +34,8 @@ Example: jupiter.servers.tryhackme.com<br>
  •Total domain length must be 253 characters or less.<br>
  •There is no limit on the number of subdomains.<br>
 
-**DNS RECORD TYPES**<br>
+## DNS RECORD TYPES
+
 **A Record**<br>
 ➡Resolves a domain name to an IPv4 address.<br>
 **AAAA Record**<br>
@@ -51,7 +54,7 @@ store.tryhackme.com → shops.shopify.com<br>
 ➡SPF (email authentication)<br>
 ➡DMARC (email security)<br>
 
-**What Happens When You Make a DNS Request?**<br>
+## What Happens When You Make a DNS Request?**
 **Steps**<br>
 1.Local Cache Check<br>
 ➡Your computer first checks its local DNS cache.<br>

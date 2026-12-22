@@ -206,7 +206,9 @@ Depending on the type, malware can attack all three security pillars.
 ### **Task Question**
 
 **Which password is hardest to guess based on the top 20 list?**
-<img width="485" height="846" alt="image" src="https://github.com/user-attachments/assets/36b80c1a-0fa2-4f09-9c8b-383ebb7f25a0" />
+
+<img width="843" height="870" alt="image" src="https://github.com/user-attachments/assets/562ec30f-2b4f-4e5d-abc8-17038b9491ec" />
+<img width="821" height="803" alt="image" src="https://github.com/user-attachments/assets/db4666fd-9f8d-4ec1-a8c7-0cb4239392e6" />
 
 Correct Answer: LearnM00r
 
@@ -408,7 +410,6 @@ su - johnny
 **Security takeaway:** Weak passwords and excessive file permissions can allow attackers to access accounts and sensitive information.
 
 -----------------------
-## HANDS ON PRACTICAL 
 ## **Task 3: Hands-on Practical – Linux OS Security**
 
 ### **Objective**
@@ -425,6 +426,7 @@ su - johnny
 ```
 ssh johnny@MACHINE_IP
 ```
+<img width="991" height="848" alt="Screenshot 2026-12-22 001405" src="https://github.com/user-attachments/assets/efd6bbdc-c558-4274-bdbb-0ee71a5f420d" />
 
 **Step 2: Try the first seven passwords from Task 2.**
 
@@ -443,6 +445,7 @@ Successful Password: abc123
 ### **Practical 2: Find Root Password**
 
 **Step 1: Check Johnny's command history.**
+<img width="925" height="476" alt="Screenshot 2026-12-22 001430" src="https://github.com/user-attachments/assets/73d2f713-fa7b-4744-8c99-16e1c842dbdb" />
 
 ```
 history
@@ -459,6 +462,7 @@ Root Password: happyHack!NG
 ```
 su - root
 ```
+<img width="522" height="51" alt="Screenshot 2026-12-22 001457" src="https://github.com/user-attachments/assets/4b901362-314a-4737-987e-e7cad8514369" />
 
 Enter the root password:
 
@@ -475,12 +479,14 @@ happyHack!NG
 ```
 ls /root
 ```
+<img width="563" height="67" alt="image" src="https://github.com/user-attachments/assets/aaa3cb49-e095-4a68-a215-b9f8594bebc5" />
 
 **Step 2: Read the flag file.**
 
 ```
 cat /root/flag.txt
 ```
+<img width="553" height="90" alt="image" src="https://github.com/user-attachments/assets/f2d4d776-c51d-4a6a-b968-81b843ad57c6" />
 
 Flag Found
 

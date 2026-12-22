@@ -293,6 +293,7 @@ ssh sammie@MACHINE_IP
 - A host authenticity warning may appear.
 - Type `yes` and press Enter.
 - Enter the password when prompted.
+<img width="956" height="836" alt="image" src="https://github.com/user-attachments/assets/e32dece6-8136-4274-9f42-94f3a9528604" />
 
 Note: SSH password characters are not displayed while typing. This is normal.
 
@@ -305,10 +306,7 @@ whoami
 ```
 
 Output:
-
-```
-sammie
-```
+<img width="687" height="95" alt="image" src="https://github.com/user-attachments/assets/898f56a0-f8a1-4089-a463-2fbe92de5886" />
 
 Observation: Confirms that we are logged in as Sammie.
 
@@ -319,14 +317,8 @@ ls
 ```
 
 Output:
+<img width="742" height="56" alt="image" src="https://github.com/user-attachments/assets/9c750cc3-64ca-46c2-8cfa-75b71239f070" />
 
-```
-country.txt
-draft.md
-icon.png
-password.txt
-profile.jpg
-```
 
 Observation: Displays files and directories in the current directory.
 
@@ -335,14 +327,7 @@ Observation: Displays files and directories in the current directory.
 ```
 cat draft.md
 ```
-
-Output:
-
-```
-# Operating System Security
-
-Reusing passwords means that your password for other sites becomes exposed if one service is hacked.
-```
+<img width="946" height="142" alt="image" src="https://github.com/user-attachments/assets/8d303204-9ee7-4dc5-a5bd-faafe703e9f4" />
 
 Observation: Displays the contents of `draft.md`.
 
@@ -351,6 +336,8 @@ Observation: Displays the contents of `draft.md`.
 ```
 history
 ```
+<img width="725" height="772" alt="image" src="https://github.com/user-attachments/assets/4ba28f3b-f0b0-40d1-a1b4-d34efdb43a07" />
+<img width="305" height="348" alt="image" src="https://github.com/user-attachments/assets/87b389c5-085b-476d-839e-ebaebc1ec78b" />
 
 Observation: Displays commands previously executed by the current user.
 
@@ -361,6 +348,7 @@ To identify other user accounts on a Linux system:
 ```
 ls /home
 ```
+<img width="547" height="60" alt="image" src="https://github.com/user-attachments/assets/9c855b44-1251-45e5-81df-90d2b02bd6e2" />
 
 **Explanation:**
 
@@ -380,6 +368,7 @@ ls /home
 ```
 ssh johnny@MACHINE_IP
 ```
+<img width="960" height="217" alt="image" src="https://github.com/user-attachments/assets/52adfe37-4473-4e99-8360-71ffcde1cced" />
 
 - Connects directly to the remote system using Johnny's account.
 - Requires Johnny's password.
@@ -389,10 +378,14 @@ ssh johnny@MACHINE_IP
 ```
 su - johnny
 ```
+<img width="517" height="68" alt="image" src="https://github.com/user-attachments/assets/1622edd8-cc31-410f-bda3-14ebb0b9a5ef" />
+
+**PASSWORD- abc123**
 
 - Switches the current session to Johnny's user account.
 - Requires Johnny's password.
 - The `-` option starts a login shell with Johnny's environment.
+<img width="462" height="60" alt="image" src="https://github.com/user-attachments/assets/39a74db6-0e39-413e-b0a1-d7bd188cf192" />
 
 ### **Quick Revision: Commands**
 

@@ -181,3 +181,5 @@ I'm thinking of a number between 1 and 20
 | No direct equivalent | `const`         | Declares constants       |
 | `print()`            | `console.log()` | Displays output          |
 
+<img width="1562" height="432" alt="image" src="https://github.com/user-attachments/assets/6e36ac04-b14e-4a6f-b62b-e4fcf9e9869e" />
+

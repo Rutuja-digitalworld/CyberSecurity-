@@ -198,14 +198,20 @@ SELECT * FROM Orders WHERE drink = 'Coffee' ORDER BY price DESC;
 
 --------------------------
 ## TASK 3: WRITING YOUR FIRST SQL QUERY PRACTICAL 
+# Q1)
+
 <img width="1573" height="188" alt="image" src="https://github.com/user-attachments/assets/9d1dbf00-8968-4dbf-aa40-e5f1a50d20bc" />
 <img width="1052" height="912" alt="Screenshot 2026-12-23 003401" src="https://github.com/user-attachments/assets/5f921cd9-1708-490c-8c79-62354e94dd95" />
 
 ------------------------
+# Q2)
+
 <img width="1573" height="125" alt="image" src="https://github.com/user-attachments/assets/0ed1b289-8e84-4852-b3c9-7441f09e1993" />
 <img width="1050" height="903" alt="Screenshot 2026-12-23 003456" src="https://github.com/user-attachments/assets/6f936a61-e5be-4525-851a-911b2df2e088" />
 
 -------------------------
+# Q3)
+
 <img width="1567" height="137" alt="image" src="https://github.com/user-attachments/assets/d5cdb0dc-dac2-4c39-a14f-305db1f1d286" />
 <img width="1050" height="907" alt="Screenshot 2026-12-23 003608" src="https://github.com/user-attachments/assets/f826005c-d985-4100-bd23-02a623734062" />
 

@@ -347,8 +347,6 @@ Any port that is within **0 and 1024 (1,024)** is known as a **common port**.
 
 ### **6. Practical Challenge**
 
-<img width="903" height="616" alt="Screenshot 2026-12-25 001904" src="https://github.com/user-attachments/assets/b144dd04-5f25-4b88-90aa-ed27eff63dd6" />
-
 **Objective:** Connect to the given IP address using the specified port number to retrieve a flag.
 
 | Parameter   | Value                                                         |
@@ -363,5 +361,7 @@ Any port that is within **0 and 1024 (1,024)** is known as a **common port**.
 2. Connect to IP address `8.8.8.8`.
 3. Specify port number `1234`.
 4. Retrieve the displayed flag.
+
+<img width="903" height="616" alt="Screenshot 2026-12-25 001904" src="https://github.com/user-attachments/assets/b144dd04-5f25-4b88-90aa-ed27eff63dd6" />
 
 **Remember:** IP Address = Identifies the device; Port Number = Identifies the application or service.

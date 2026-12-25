@@ -205,3 +205,163 @@ The connection termination process uses the **FIN and ACK flags**.
 <img width="841" height="472" alt="Screenshot 2026-12-25 000858" src="https://github.com/user-attachments/assets/a499f585-82ec-4d1b-9280-898ca9ff9106" />
 <img width="877" height="505" alt="Screenshot 2026-12-25 000913" src="https://github.com/user-attachments/assets/87617902-8bf4-4f76-a987-18fcd83f91e8" />
 <img width="902" height="637" alt="Screenshot 2026-12-25 000931" src="https://github.com/user-attachments/assets/ecc1a3c0-8d55-4e12-b57e-ae09a2713c54" />
+
+---------------------------
+
+# **Task 4: UDP/IP (User Datagram Protocol)**
+
+### **1. What is UDP?**
+
+**UDP (User Datagram Protocol)** is a communication protocol used to transfer data between devices over a network.
+
+Unlike TCP, UDP is a **stateless and connectionless protocol**, meaning it does not require a connection to be established between devices before sending data.
+
+- Does not require a Three-Way Handshake.
+- Does not establish a continuous connection between devices.
+- Does not synchronise communication between sender and receiver.
+- Does not guarantee that data will reach the destination.
+- Does not provide automatic retransmission of lost data.
+- Sends data without waiting for acknowledgement from the receiver.
+
+### **2. Advantages and Disadvantages of UDP**
+
+| Advantages of UDP                                          | Disadvantages of UDP                                                      |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Much faster than TCP because it performs fewer operations. | Does not guarantee that data will be received.                            |
+| Applications can control how quickly packets are sent.     | Does not provide automatic retransmission of lost packets.                |
+| Does not reserve a continuous connection between devices.  | Unstable connections can result in missing data and poor user experience. |
+| Has less overhead because it uses fewer headers.           | Does not guarantee data delivery or correct packet order.                 |
+
+### **3. UDP Headers**
+
+UDP packets are simpler than TCP packets and contain fewer headers. Some addressing information is also provided by the IP header.
+
+| Header                  | Description                                                                                             |
+| ----------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Time to Live (TTL)**  | Sets an expiry limit for a packet so that it does not circulate endlessly in a network.                 |
+| **Source Address**      | IP address of the device sending the packet.                                                            |
+| **Destination Address** | IP address of the device receiving the packet.                                                          |
+| **Source Port**         | Port number used by the sending application. It is generally selected dynamically from available ports. |
+| **Destination Port**    | Port number of the application or service running on the receiving device. Example: HTTP uses port 80.  |
+| **Data**                | Contains the actual information being transmitted, such as bytes of a file.                             |
+
+**Note:** TTL, Source Address and Destination Address belong to the IP header. Source Port, Destination Port, Length and Checksum belong to the UDP header.
+
+### **5. How UDP Communication Works**
+
+UDP does not establish a connection before transferring data.
+
+- The sender sends UDP packets directly to the destination.
+- The receiver may receive the packets without sending any acknowledgement.
+- If packets are lost during transmission, UDP does not automatically retransmit them.
+- There is no Three-Way Handshake or connection synchronisation.
+
+**Example:** During a video call, some packets may get lost. UDP does not wait for those missing packets and continues sending new data to maintain real-time communication.
+
+### **6. Uses of UDP**
+
+UDP is useful when speed and continuous transmission are more important than receiving every single packet.
+
+Examples:
+
+- Video streaming
+- Voice and video calls
+- Online gaming
+- DNS queries
+- DHCP communication
+
+### The diagram below shows a normal UDP connection between Alice and Bob. In real life, this would be between two devices.
+<img width="587" height="590" alt="image" src="https://github.com/user-attachments/assets/0bdafc8e-41b1-4bbf-9076-f050c19da234" />
+<img width="1252" height="446" alt="image" src="https://github.com/user-attachments/assets/27d8d748-4431-4ff5-86b5-e7f47afc7a43" />
+
+-----------------
+
+## **Task 5: Ports 101 (Practical)**
+
+### **1. What are Ports?**
+
+A **Port** is a numerical identifier used by networking devices to direct data to the correct application or service running on a device.
+
+- Ports allow multiple applications to communicate over the same network.
+- They help identify which application should send or receive particular data.
+- Port numbers range from **0 to 65535**.
+- Each application or service uses a port to communicate.
+
+**Example:** When you open a website, your browser communicates with the web server using a port such as 80 (HTTP) or 443 (HTTPS).
+
+### **2. Understanding Ports with an Example**
+
+Ports can be compared to a harbour where different ships dock at different ports depending on their requirements.
+
+Similarly, in networking:
+
+- Different applications use different ports.
+- Each port is associated with a particular service or protocol.
+- Data is directed to the appropriate application through its port.
+
+### **3. Common Network Ports and Protocols**
+
+Ports ranging from **0 to 1023** are known as well-known or common ports.
+
+| Protocol  | Full Form                          | Port Number | Description                                                                                 |
+| --------- | ---------------------------------- | ----------- | ------------------------------------------------------------------------------------------- |
+| **FTP**   | File Transfer Protocol             | 21          | Used to transfer files between a client and a server.                                       |
+| **SSH**   | Secure Shell                       | 22          | Used to securely access and manage remote systems through a text-based interface.           |
+| **HTTP**  | Hypertext Transfer Protocol        | 80          | Used to access websites and transfer web pages, images and other web content.               |
+| **HTTPS** | Hypertext Transfer Protocol Secure | 443         | Secure version of HTTP that uses encryption to protect communication.                       |
+| **SMB**   | Server Message Block               | 445         | Used to share files, folders and devices such as printers over a network.                   |
+| **RDP**   | Remote Desktop Protocol            | 3389        | Used to remotely access and control another computer through a graphical desktop interface. |
+
+### **4. Custom Port Numbers**
+
+Applications do not always have to use their standard ports. They can be configured to use different port numbers.
+
+**Example:**
+
+- Standard HTTP port: `80`
+- Custom HTTP port: `8080`
+
+When using a non-standard port, the port number must be specified using a colon (`:`).
+
+**Example:**
+
+`http://example.com:8080`
+
+Here:
+
+- `http` = Protocol
+- `example.com` = Website address
+- `8080` = Custom port number
+
+## **5. Port Number Ranges**
+
+Any port that is within **0 and 1024 (1,024)** is known as a **common port**.
+
+| Port Range  | Category              | Description                                                              |
+| ----------- | --------------------- | ------------------------------------------------------------------------ |
+| 0–1024      | Common Ports          | Used by commonly used protocols and services.                            |
+| 1025–49151  | Registered Ports      | Assigned to specific applications and services.                          |
+| 49152–65535 | Dynamic/Private Ports | Generally used for temporary connections and dynamically assigned ports. |
+
+**Remember:** Port numbers range from **0 to 65535**.
+
+### **6. Practical Challenge**
+
+<img width="903" height="616" alt="Screenshot 2026-12-25 001904" src="https://github.com/user-attachments/assets/b144dd04-5f25-4b88-90aa-ed27eff63dd6" />
+
+**Objective:** Connect to the given IP address using the specified port number to retrieve a flag.
+
+| Parameter   | Value                                                         |
+| ----------- | ------------------------------------------------------------- |
+| IP Address  | `8.8.8.8`                                                     |
+| Port Number | `1234`                                                        |
+| Task        | Connect to the IP address on port 1234 and retrieve the flag. |
+
+**Steps:**
+
+1. Open the website provided in the TryHackMe task.
+2. Connect to IP address `8.8.8.8`.
+3. Specify port number `1234`.
+4. Retrieve the displayed flag.
+
+**Remember:** IP Address = Identifies the device; Port Number = Identifies the application or service.

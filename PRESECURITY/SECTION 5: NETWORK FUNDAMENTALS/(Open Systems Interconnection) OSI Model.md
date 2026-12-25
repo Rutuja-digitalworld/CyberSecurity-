@@ -100,7 +100,7 @@ A **MAC (Media Access Control) Address** is a unique physical address used to id
 
 -------------------------------
 
-## **Task 4: Layer 3 – Network**
+# **Task 4: Layer 3 – Network**
 
 ### **1. What is the Network Layer?**
 
@@ -140,7 +140,7 @@ Devices that can route and forward packets using IP addresses are known as **Lay
 
 -----------------------
 
-## **Task 5: Layer 4 – Transport**
+# **Task 5: Layer 4 – Transport**
 
 ### **1. What is the Transport Layer?**
 
@@ -235,7 +235,7 @@ Using the same example as before, we can now see that only Packets #1 and #3 hav
 
 ------------------
 
-## **Task 6: Layer 5 – Session**
+# **Task 6: Layer 5 – Session**
 
 ### **1. What is the Session Layer?**
 
@@ -273,7 +273,7 @@ The **Session Layer (Layer 5)** is responsible for creating, maintaining and ter
 
 -----------------------------
 
-## **Task 7: Layer 6 – Presentation**
+# **Task 7: Layer 6 – Presentation**
 
 ### **1. What is the Presentation Layer?**
 
@@ -357,3 +357,14 @@ The screenshot shows a browser accessing an FTP server using the address `ftp://
 - This demonstrates how users can interact with files stored on a remote server through an application.
 
 **Remember:** Application Layer = User Interaction + Network Applications + Protocols.
+
+<img width="1250" height="245" alt="image" src="https://github.com/user-attachments/assets/db79b60e-cc7c-4cc8-992a-410eab0b5ab2" />
+
+--------------------
+
+# Task 9: PRACTICAL OSI GAME 
+
+Can you escape the OSI dungeon? Climb the levels in the correct order to escape the dungeon and reveal the flag
+<img width="512" height="747" alt="image" src="https://github.com/user-attachments/assets/0c488a96-a882-4987-9a44-fedc28b6cac0" />
+<img width="638" height="872" alt="Screenshot 2026-12-24 233624" src="https://github.com/user-attachments/assets/83b79597-7601-44ce-b311-d745b87bc6f6" />
+<img width="643" height="843" alt="Screenshot 2026-12-24 233852" src="https://github.com/user-attachments/assets/1034f08b-1c57-41f8-bfbf-de7d3c541f46" />

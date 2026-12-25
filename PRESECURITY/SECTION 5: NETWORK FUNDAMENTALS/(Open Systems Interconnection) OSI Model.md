@@ -233,3 +233,127 @@ Using the same example as before, we can now see that only Packets #1 and #3 hav
 
 <img width="1257" height="896" alt="image" src="https://github.com/user-attachments/assets/614002c4-77d3-4155-a6f0-a2fa801173bc" />
 
+------------------
+
+## **Task 6: Layer 5 – Session**
+
+### **1. What is the Session Layer?**
+
+The **Session Layer (Layer 5)** is responsible for creating, maintaining and terminating communication sessions between two devices.
+
+- Once a connection is established, a session is created.
+- It maintains the session while communication is active.
+- It manages the communication between the sender and receiver.
+- It closes the session when the connection is lost or remains inactive for a long time.
+
+### **2. Functions of the Session Layer**
+
+**1. Session Establishment**
+
+- Creates a session between two communicating devices.
+- Allows devices to start exchanging data.
+
+**2. Session Maintenance**
+
+- Maintains the session while communication is active.
+- Ensures communication continues within the established session.
+
+**3. Session Termination**
+
+- Closes the session when communication is completed.
+- Can terminate inactive sessions or sessions that have lost their connection.
+
+**4. Checkpoints**
+
+- A session can contain checkpoints to track the progress of data transmission.
+- If data transmission is interrupted, communication can resume from the latest checkpoint instead of starting again from the beginning.
+- This saves time and bandwidth.
+
+<img width="1252" height="237" alt="image" src="https://github.com/user-attachments/assets/eb3ef5fd-56b8-4124-ad4d-fe54c2ea9c55" />
+
+-----------------------------
+
+## **Task 7: Layer 6 – Presentation**
+
+### **1. What is the Presentation Layer?**
+
+The **Presentation Layer (Layer 6)** is responsible for translating, formatting and standardising data so that different applications and devices can understand it.
+
+- Acts as a translator between the Application Layer (Layer 7) and lower layers.
+- Ensures data is presented in a common format, regardless of the software used.
+- Allows applications developed differently to exchange and understand data.
+- Handles data encryption and decryption.
+
+### **2. Functions of the Presentation Layer**
+
+**1. Data Translation**
+
+- Converts data from one format into another so that the receiving device can understand it.
+- Ensures compatibility between different applications.
+
+**2. Data Formatting**
+
+- Standardises the format of data during communication.
+- Ensures information is displayed correctly on the receiving device.
+
+**3. Encryption and Decryption**
+
+- Encryption converts readable data into an unreadable format to protect it.
+- Decryption converts encrypted data back into readable form.
+- Helps maintain data confidentiality.
+
+**4. Data Compression**
+
+- Reduces the size of data before transmission.
+- Helps save bandwidth and improve transmission efficiency.
+
+### **3. Example**
+
+When you send an email using one email application and the receiver opens it using another email application, the Presentation Layer helps ensure that the email content is interpreted and displayed correctly.
+
+<img width="1258" height="240" alt="image" src="https://github.com/user-attachments/assets/e4db7466-f3d0-4ef6-9347-300cac46785d" />
+
+------------------------------------------------
+
+# **Task 8: Layer 7 – Application**
+
+### **1. What is the Application Layer?**
+
+The **Application Layer (Layer 7)** is the topmost layer of the OSI model. It provides protocols and rules that allow users and applications to interact with data sent or received over a network.
+
+- It is the layer closest to the end user.
+- It allows applications to communicate over a network.
+- It provides a user-friendly interface through which users can access network services.
+- It defines protocols and rules for data communication.
+
+### **2. Examples of Application Layer Applications**
+
+Everyday applications provide a **GUI (Graphical User Interface)** that allows users to interact with network services.
+
+Examples include:
+
+- **Email Clients:** Used to send and receive emails.
+- **Web Browsers:** Used to access websites.
+- **FileZilla:** Used to browse and transfer files between computers using FTP.
+
+### **3. Application Layer Protocols**
+
+| Protocol  | Full Form                          | What is it?                                                             | What is it used for?                                                       |
+| --------- | ---------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **DNS**   | Domain Name System                 | A protocol/service that translates domain names into IP addresses.      | Used to find the IP address associated with a website name.                |
+| **HTTP**  | Hypertext Transfer Protocol        | A protocol used for communication between web browsers and web servers. | Used to access and transfer web pages.                                     |
+| **HTTPS** | Hypertext Transfer Protocol Secure | A secure version of HTTP that encrypts communication.                   | Used for secure website browsing.                                          |
+| **FTP**   | File Transfer Protocol             | A protocol used to transfer files between computers over a network.     | Used to upload, download and browse files on a remote server.              |
+| **SMTP**  | Simple Mail Transfer Protocol      | A protocol used to send emails.                                         | Used to send emails from clients to mail servers and between mail servers. |
+
+### **4. Understanding the Given Screenshot**
+
+<img width="1350" height="652" alt="image" src="https://github.com/user-attachments/assets/cc4c7c67-69b2-49fa-bc81-16a5d2925858" />
+
+The screenshot shows a browser accessing an FTP server using the address `ftp://tbfc.net`.
+
+- The browser displays folders such as Documents, Music, Family Photos and Scans.
+- It also displays a file named `passwords.txt`.
+- This demonstrates how users can interact with files stored on a remote server through an application.
+
+**Remember:** Application Layer = User Interaction + Network Applications + Protocols.

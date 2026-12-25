@@ -155,6 +155,8 @@ Malicious traffic are marked as the packets in red. The legitimate traffic are t
 
 <img width="581" height="233" alt="image" src="https://github.com/user-attachments/assets/a0705694-30b3-4fa9-be5a-333de6885be6" />
 
+<img width="847" height="788" alt="Screenshot 2026-12-25 002938" src="https://github.com/user-attachments/assets/03c2aaa5-7f5f-49fa-914c-49f952b870d7" />
+
 | Field          | Value           |
 | -------------- | --------------- |
 | Source IP      | `198.51.100.34` |

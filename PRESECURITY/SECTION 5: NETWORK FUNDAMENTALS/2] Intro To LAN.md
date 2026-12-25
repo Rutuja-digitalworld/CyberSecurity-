@@ -182,3 +182,243 @@ The task provides an interactive practical involving the different LAN topologie
 | Star     | Failure of the central switch or hub |
 | Bus      | Break in the backbone cable          |
 | Ring     | Broken cable or device               |
+
+----------------------
+# **Task 2: A Primer on Subnetting**
+
+## **1. What is Subnetting?**
+<img width="1022" height="843" alt="image" src="https://github.com/user-attachments/assets/d37ae947-d96b-43d4-b8a0-9dced13e7c9f" />
+
+**Subnetting** is the process of dividing one large network into smaller networks called **subnets**.
+
+Think of it like dividing a cake into smaller slices so that each person gets a separate portion.
+
+**Example: Business Departments**
+
+A business may have different departments:
+
+- Accounting
+- Finance
+- Human Resources
+
+Subnetting allows network administrators to assign separate network sections to different departments so that information reaches the correct network.
+
+## **2. Subnet Mask**
+
+A **subnet mask** is used to divide an IP address into network and host portions. It helps identify which part of an IP address represents the network and which part represents a device.
+
+- An IP address contains 4 octets.
+- A subnet mask also contains 4 octets (32 bits).
+- Each octet has a value ranging from 0 to 255.
+
+Example:
+
+```plaintext
+IP Address:  192.168.1.100
+Subnet Mask: 255.255.255.0
+```
+<img width="682" height="247" alt="image" src="https://github.com/user-attachments/assets/c180b0c5-f9b2-42aa-956a-10a267c272bf" />
+
+## **3. Three Important IP Address Types**
+
+Subnets use IP addresses for three main purposes:
+<img width="1532" height="397" alt="image" src="https://github.com/user-attachments/assets/3a0dad5e-7318-4d6a-9f90-2b04e5c41f8c" />
+
+
+### **A. Network Address**
+
+- Identifies a particular network.
+- Represents the starting address of that network.
+
+Example: `192.168.1.0`
+
+A device with IP `192.168.1.100` belongs to the network `192.168.1.0/24`.
+
+### **B. Host Address**
+
+- Identifies an individual device within a network.
+- Each device connected to the subnet has its own host IP address.
+
+Example: `192.168.1.100`
+
+### **C. Default Gateway**
+
+- A special address assigned to a device, usually a router, that forwards data to other networks.
+- When a device needs to communicate outside its own subnet, it sends the data to the default gateway.
+- Usually uses the first or last available host address, such as `.1` or `.254` in a typical `/24` network.
+
+Example: `192.168.1.254`
+
+## **4. Why Do We Need Subnetting?**
+
+Small home networks usually operate on one subnet because they rarely need more than 254 usable device addresses.
+
+Larger organisations have many connected devices, such as:
+
+- Computers
+- Printers
+- Security cameras
+- Sensors
+
+Subnetting helps divide these devices into manageable network sections.
+
+## **5. Benefits of Subnetting**
+
+| Benefit          | Explanation                                                                            |
+| ---------------- | -------------------------------------------------------------------------------------- |
+| **Efficiency**   | Organises network devices into smaller sections.                                       |
+| **Security**     | Separates different groups of devices and helps control communication between them.    |
+| **Full Control** | Allows administrators to manage and assign network sections according to requirements. |
+
+## **6. Real-World Example: Café Network**
+
+A café can have two separate networks:
+
+1. **Private Network:** Used by employees, cash registers and other business devices.
+2. **Public Network:** Used by customers through the café's Wi-Fi hotspot.
+
+Subnetting allows these two networks to remain separated while still having access to larger networks such as the Internet.
+
+This improves network organisation and helps protect the café's internal devices from public network users.
+
+<img width="1591" height="835" alt="image" src="https://github.com/user-attachments/assets/61f904f5-8463-459b-9c8f-ef80819539c6" />
+------------------
+# **Task 3: ARP (Address Resolution Protocol)**
+
+## **1. What is ARP?**
+
+**ARP (Address Resolution Protocol)** is a protocol used by devices in a network to find the **MAC address associated with a given IP address**.
+
+Remember that network devices have two important identifiers:
+
+- **IP Address:** Identifies a device logically on a network.
+- **MAC Address:** Identifies a device at the physical (hardware) level.
+
+**Why do we need ARP?**
+
+When one device wants to communicate with another device on the same local network, it needs the destination device's MAC address to send the data.
+
+ARP helps find that MAC address using the known IP address.
+
+## **2. How Does ARP Work?**
+
+Each device maintains a record of IP-to-MAC address mappings called an **ARP Cache**.
+
+Think of an ARP cache as a contact list:
+
+- IP address = Person's name.
+- MAC address = Person's contact number.
+- ARP cache = Saved contact list.
+
+It stores mappings so the device doesn't have to search for the same MAC address repeatedly.
+
+## **3. Two Types of ARP Messages**
+
+ARP uses two main messages to discover and identify devices.
+
+### **A. ARP Request**
+
+- The requesting device broadcasts a message to all devices on the local network.
+- It asks: **"Which device has this IP address? Tell me your MAC address."**
+- All devices receive the request, but only the device with the matching IP address should respond.
+
+### **B. ARP Reply**
+
+- The device that owns the requested IP address responds.
+- It sends its MAC address to the requesting device.
+- The requesting device saves the IP-to-MAC mapping in its ARP cache.
+
+## **4. ARP Working Process**
+<img width="671" height="676" alt="image" src="https://github.com/user-attachments/assets/46b1985a-a929-48f3-a0f3-c1e3fd0236c7" />
+
+Suppose Computer A wants to communicate with Computer B.
+
+1. Computer A knows Computer B's IP address but doesn't know its MAC address.
+2. Computer A checks its ARP cache for an existing mapping.
+3. If the mapping is unavailable, Computer A sends an **ARP Request** as a broadcast to the local network.
+4. All devices receive the request.
+5. The device whose IP matches the requested IP sends an **ARP Reply** containing its MAC address.
+6. Computer A receives the reply.
+7. Computer A stores the IP-to-MAC mapping in its ARP cache for future communication.
+
+## **5. ARP Request vs ARP Reply**
+
+| ARP Request                                     | ARP Reply                                   |
+| ----------------------------------------------- | ------------------------------------------- |
+| Sent by the requesting device.                  | Sent by the device owning the requested IP. |
+| Broadcast message.                              | Normally a unicast response.                |
+| Asks for the MAC address associated with an IP. | Provides the requested MAC address.         |
+| Received by devices on the local network.       | Sent back to the requesting device.         |
+
+<img width="1572" height="566" alt="image" src="https://github.com/user-attachments/assets/73d8ec7c-3216-46e1-a10b-103123e73dfc" />
+
+**Simple formula:**
+
+`Known IP Address → ARP Request → ARP Reply → MAC Address → ARP Cache`
+
+-----
+# **Task 4: DHCP (Dynamic Host Configuration Protocol)**
+
+## **1. What is DHCP?**
+
+**DHCP (Dynamic Host Configuration Protocol)** automatically assigns IP addresses to devices when they connect to a network.
+
+Without DHCP, an IP address must be manually configured on each device.
+
+A DHCP server can provide:
+
+- IP address
+- Subnet mask
+- Default gateway
+- DNS server address
+
+**Example:** When your phone connects to Wi-Fi, DHCP automatically assigns it an IP address so it can communicate over the network.
+
+### **2. DORA Method**
+
+DORA is the four-step process used by DHCP to assign an IP address to a device.
+
+[What is DHCP DORA Process](https://images.openai.com/static-rsc-4/A6IvIV-IHtaZekx_QQn6rVFu9zYLP7V_-hhG5Tw0rw0qy_lvHBsozA2v1smM0Vrl0FHdbhvPqxt7mykbaXWcyrpH60hq_oGetfMucuaLcMtW7W3yfqnWsG8xCb3NX-gvSmlAHh9OiGAqlnXvqGR-rRvQzb4SiyzgIEZeF6f4Rd0?purpose=inline)
+
+[linkedin.com](https://www.linkedin.com/pulse/what-dhcp-dora-process-mohammed-sami-wn1if?utm_source=chatgpt.com)
+
+DORA stands for:
+
+1\. **D – Discover**
+
+- The device broadcasts a DHCP Discover message to find available DHCP servers.
+- It is essentially asking: "Is there any DHCP server available?"
+
+2\. **O – Offer**
+
+- The DHCP server replies with a DHCP Offer.
+- It offers an available IP address along with other network configuration details.
+- It is saying: "You can use this IP address."
+
+3\. **R – Request**
+
+- The device sends a DHCP Request message to indicate that it wants to use the offered IP address.
+- It is saying: "I accept this IP address."
+
+4\. **A – Acknowledge (ACK)**
+
+- The DHCP server sends a DHCP ACK message to confirm the assignment.
+- The device can now start using the assigned IP address.
+
+### **3. DORA Process Summary**
+<img width="598" height="876" alt="image" src="https://github.com/user-attachments/assets/595a6160-4654-4841-8587-1fa901b931c5" />
+
+| Step | Message       | Purpose                            |
+| ---- | ------------- | ---------------------------------- |
+| 1    | DHCP Discover | Device searches for a DHCP server. |
+| 2    | DHCP Offer    | Server offers an IP address.       |
+| 3    | DHCP Request  | Device requests the offered IP.    |
+| 4    | DHCP ACK      | Server confirms the IP assignment. |
+
+
+### **4. Important Point**
+
+DHCP eliminates the need to manually configure IP addresses on every device. It makes network management easier and reduces the chances of IP address conflicts caused by incorrect manual configuration.
+<img width="1587" height="447" alt="image" src="https://github.com/user-attachments/assets/42fa2298-3a56-479e-a948-615443ba1a7f" />
+
+-----------------------

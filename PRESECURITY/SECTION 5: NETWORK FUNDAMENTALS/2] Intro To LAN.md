@@ -282,6 +282,7 @@ Subnetting allows these two networks to remain separated while still having acce
 This improves network organisation and helps protect the café's internal devices from public network users.
 
 <img width="1591" height="835" alt="image" src="https://github.com/user-attachments/assets/61f904f5-8463-459b-9c8f-ef80819539c6" />
+
 ------------------
 
 # **Task 3: ARP (Address Resolution Protocol)**

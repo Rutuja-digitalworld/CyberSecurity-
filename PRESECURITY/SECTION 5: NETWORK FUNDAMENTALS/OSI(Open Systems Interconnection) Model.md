@@ -1,0 +1,101 @@
+# **Task 1: What is the OSI Model?**
+
+### **1. What is the OSI Model?**
+
+**OSI (Open Systems Interconnection) Model** is a networking model that provides a standard framework for how networked devices send, receive and interpret data.
+
+- It consists of **7 layers**.
+- Each layer has a specific responsibility in network communication.
+- It allows devices with different functions and designs to communicate with each other.
+- The process of adding information to data as it travels through the layers is called **Encapsulation**.
+
+### **2. Seven Layers of the OSI Model**
+
+The OSI model consists of seven layers, arranged from Layer 7 to Layer 1.
+<img width="730" height="540" alt="image" src="https://github.com/user-attachments/assets/ab859db6-b6f3-4ec7-8615-8e25b9a069b1" />
+
+
+### **3. OSI Layer Sequence**
+
+Data travels through the OSI layers in opposite directions depending on whether it is being sent or received.
+
+**1. Sender → Receiver (Encapsulation)**
+
+- Data moves from the top layer to the bottom layer.
+- Sequence: **Layer 7 → Layer 1**.
+
+`Application → Presentation → Session → Transport → Network → Data Link → Physical`
+
+**2. Receiver → Sender (Decapsulation)**
+
+- Data moves from the bottom layer to the top layer.
+- Sequence: **Layer 1 → Layer 7**.
+
+`Physical → Data Link → Network → Transport → Session → Presentation → Application`
+
+### **5. Important Points**
+
+- **Encapsulation:** Adding information to data as it moves down the OSI layers at the sender.
+- **Decapsulation:** Processing and removing the added information as data moves up the OSI layers at the receiver.
+- The OSI model ensures standardized communication between different network devices.
+<img width="1572" height="435" alt="image" src="https://github.com/user-attachments/assets/152dc444-1bd3-43c8-92c2-c973fe7eac84" />
+
+----------------
+
+# **Task 2: Layer 1 – Physical**
+
+### **1. What is the Physical Layer?**
+<img width="761" height="415" alt="image" src="https://github.com/user-attachments/assets/0c0c5322-903f-4c6f-9408-aca57c5dc93d" />
+
+The **Physical Layer (Layer 1)** is the lowest layer of the OSI model. It deals with the physical hardware components used in network communication.
+
+- It is responsible for transmitting raw data in the form of **bits (0s and 1s)**.
+- Data is transferred between devices using electrical signals.
+- It defines how bits are physically transmitted through a communication medium.
+
+### **2. Examples of Physical Layer Components**
+
+- Ethernet cables
+- Network cables
+- Connectors
+- Hubs
+- Physical network ports
+
+**Example:** When two computers are connected using an Ethernet cable, the Physical Layer handles the transmission of electrical signals carrying binary data between them.
+<img width="1572" height="437" alt="image" src="https://github.com/user-attachments/assets/f83e2008-5b11-4f6e-aa7f-55e43d226bb3" />
+
+------------------------------
+
+# **Task 3: Layer 2 – Data Link**
+
+### **1. What is the Data Link Layer?**
+
+The **Data Link Layer (Layer 2)** is responsible for physical addressing and transferring data between devices on the same local network.
+
+- It receives a packet from the Network Layer (Layer 3).
+- It adds the **MAC (Media Access Control) address** of the receiving device.
+- It prepares data in a suitable format for transmission.
+- The data unit at this layer is called a **Frame**.
+
+### **2. What is a MAC Address?**
+
+A **MAC (Media Access Control) Address** is a unique physical address used to identify a network interface on a network.
+
+- Every network-enabled computer has a **NIC (Network Interface Card)**.
+- Each NIC comes with a MAC address.
+- MAC addresses are assigned by the manufacturer and stored in the network interface.
+- They generally cannot be changed permanently, but they can be **spoofed** (temporarily made to appear as a different address).
+
+**Example:** When data is sent to another device on the same local network, its MAC address helps identify the intended receiving device.
+
+### **3. What is a NIC?**
+
+**NIC (Network Interface Card)** is a hardware component that allows a device to connect to a network.
+
+- It provides a network connection.
+- It has a MAC address used for physical identification.
+- It can be built into the motherboard or added separately.
+
+<img width="1568" height="292" alt="image" src="https://github.com/user-attachments/assets/fa8c6396-abde-425f-a846-840534811c2d" />
+
+

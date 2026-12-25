@@ -112,6 +112,7 @@ The **Network Layer (Layer 3)** is responsible for routing data between differen
 - It uses **IP (Internet Protocol) addresses** for logical addressing.
 
 ### **2. What is Routing?**
+<img width="1277" height="635" alt="image" src="https://github.com/user-attachments/assets/bf3e3093-6c24-44fb-849a-f282b34725c9" />
 
 **Routing** is the process of determining the most suitable path for data packets to travel from the source device to the destination device.
 
@@ -135,3 +136,100 @@ Devices that can route and forward packets using IP addresses are known as **Lay
 **Example:** A router connects different networks and forwards packets towards their destination using IP addresses.
 
 **Remember:** Network Layer = IP Address + Routing + Packets + Routers.
+<img width="1562" height="686" alt="image" src="https://github.com/user-attachments/assets/dc6c58c5-3abe-4a09-8a7a-d0d31064e797" />
+
+-----------------------
+
+## **Task 5: Layer 4 – Transport**
+
+### **1. What is the Transport Layer?**
+
+The **Transport Layer (Layer 4)** is responsible for transmitting data between devices across a network.
+
+It mainly uses two protocols:
+
+- **TCP (Transmission Control Protocol)**
+- **UDP (User Datagram Protocol)**
+
+These protocols determine how data is delivered from one device to another.
+
+### **2. TCP (Transmission Control Protocol)**
+
+**TCP** is a connection-oriented protocol designed to provide reliable and accurate data transmission.
+
+- Establishes a connection between two devices before transmitting data.
+- Ensures that data reaches the destination correctly.
+- Uses error checking to detect missing or corrupted data.
+- Ensures data is received and reassembled in the correct order.
+- Retransmits missing data.
+- Controls the transmission speed to prevent the receiving device from being overwhelmed.
+
+**Advantages and Disadvantages of TCP**
+
+| Advantages                                                       | Disadvantages                                                              |
+| ---------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Guarantees reliable and accurate data delivery.                  | Slower than UDP because it performs additional checks.                     |
+| Ensures data is received in the correct order.                   | Requires a connection between devices.                                     |
+| Detects missing data and retransmits it.                         | Retransmission can increase delay.                                         |
+| Controls data transmission to prevent overwhelming the receiver. | Can be less suitable for real-time communication where speed is important. |
+
+**Uses of TCP:**
+
+- File sharing and downloads.
+- Web browsing (HTTP/HTTPS).
+- Sending emails.
+
+**Example:** When downloading a PDF file, all parts must arrive correctly. TCP ensures that missing parts are retransmitted and the file is reconstructed properly.
+
+In the diagram below, we can see how a picture of a cat is broken down into small pieces of data (known as packets) from the "webserver", where the "computer" re-constructs the picture of the cat into the correct order.
+
+<img width="1177" height="407" alt="image" src="https://github.com/user-attachments/assets/7895bf67-e003-413c-9307-90b039037e3b" />
+
+### **3. UDP (User Datagram Protocol)**
+
+**UDP** is a connectionless protocol designed for faster data transmission without guaranteeing delivery.
+
+- Does not establish a connection before sending data.
+- Does not guarantee that data will reach the destination.
+- Does not guarantee that data will arrive in the correct order.
+- Does not retransmit lost data automatically.
+- Has less overhead and is faster than TCP.
+
+**Advantages and Disadvantages of UDP**
+
+| Advantages                                                                    | Disadvantages                                         |
+| ----------------------------------------------------------------------------- | ----------------------------------------------------- |
+| Faster than TCP because it performs fewer checks.                             | Does not guarantee data delivery.                     |
+| Does not require a continuous connection.                                     | Does not guarantee data arrives in the correct order. |
+| Suitable for real-time communication.                                         | Lost packets are not automatically retransmitted.     |
+| Allows applications to manage their own transmission and recovery mechanisms. | Unstable connections can result in missing data.      |
+
+**Uses of UDP:**
+
+- Video streaming.
+- Online gaming.
+- Voice and video calls.
+- DNS queries.
+- DHCP communication.
+
+**Example:** During a video call, if a small piece of data is lost, the video may briefly become pixelated. UDP prioritizes continuous transmission instead of waiting for missing data.
+
+Using the same example as before, we can now see that only Packets #1 and #3 have been received by the "Computer", meaning that half of the image is missing.
+
+<img width="1116" height="390" alt="image" src="https://github.com/user-attachments/assets/936b44eb-f8d4-4973-82d2-5b3152061330" />
+
+### **4. Difference Between TCP and UDP**
+
+| Feature        | TCP                                | UDP                                  |
+| -------------- | ---------------------------------- | ------------------------------------ |
+| Full Form      | Transmission Control Protocol      | User Datagram Protocol               |
+| Connection     | Connection-oriented                | Connectionless                       |
+| Speed          | Slower                             | Faster                               |
+| Reliability    | Reliable                           | No delivery guarantee                |
+| Error Checking | Yes                                | Basic error detection using checksum |
+| Data Order     | Maintains correct order            | No order guarantee                   |
+| Retransmission | Retransmits lost data              | No automatic retransmission          |
+| Usage          | File sharing, web browsing, emails | Streaming, gaming, voice/video calls |
+
+<img width="1257" height="896" alt="image" src="https://github.com/user-attachments/assets/614002c4-77d3-4155-a6f0-a2fa801173bc" />
+

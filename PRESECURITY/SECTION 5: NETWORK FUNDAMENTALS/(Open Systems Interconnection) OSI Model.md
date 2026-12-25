@@ -98,4 +98,40 @@ A **MAC (Media Access Control) Address** is a unique physical address used to id
 
 <img width="1568" height="292" alt="image" src="https://github.com/user-attachments/assets/fa8c6396-abde-425f-a846-840534811c2d" />
 
+-------------------------------
 
+## **Task 4: Layer 3 – Network**
+
+### **1. What is the Network Layer?**
+
+The **Network Layer (Layer 3)** is responsible for routing data between different networks using IP addresses.
+
+- It determines the most suitable path for data packets to reach their destination.
+- It handles the routing and forwarding of packets.
+- It also handles the reassembly of data from smaller chunks into a larger piece at the destination.
+- It uses **IP (Internet Protocol) addresses** for logical addressing.
+
+### **2. What is Routing?**
+
+**Routing** is the process of determining the most suitable path for data packets to travel from the source device to the destination device.
+
+The best route is selected based on factors such as:
+
+- **Shortest Path:** The path with the least number of devices (hops) that packets need to travel through.
+- **Reliability:** The path that is less likely to lose packets.
+- **Speed:** The path with a faster physical connection, such as fibre compared to copper.
+
+### **3. Routing Protocols**
+
+Routing protocols help routers determine the best path for forwarding packets.
+| Protocol | Full Form                    | What is it?                                                                                                                                         | What is it used for?                                                                                                          |
+| -------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **OSPF** | Open Shortest Path First     | A **link-state routing protocol** that allows routers to share network information and calculate the shortest/best available path to a destination. | Used in medium to large networks to find efficient routes based on factors such as link cost, bandwidth and network topology. |
+| **RIP**  | Routing Information Protocol | A **distance-vector routing protocol** that determines routes based on the number of routers (hops) a packet must pass through.                     | Used in small or simple networks to select routes. It chooses the route with the fewest hops, with a maximum of 15 hops.      |
+### **4. What are Layer 3 Devices?**
+
+Devices that can route and forward packets using IP addresses are known as **Layer 3 devices**.
+
+**Example:** A router connects different networks and forwards packets towards their destination using IP addresses.
+
+**Remember:** Network Layer = IP Address + Routing + Packets + Routers.

@@ -113,6 +113,7 @@ Go ahead and click the View Site button below to open the static site in split v
 <img width="920" height="616" alt="Screenshot 2026-12-25 110847" src="https://github.com/user-attachments/assets/61c11696-ff31-4020-ab6a-a6d6064c228b" />
 <img width="922" height="657" alt="Screenshot 2026-12-25 110905" src="https://github.com/user-attachments/assets/73895d9e-b236-4442-befa-3d3b1a61d221" />
 <img width="907" height="692" alt="Screenshot 2026-12-25 110927" src="https://github.com/user-attachments/assets/c89200fc-0cd5-4d3e-a2ba-f5b63265fe0e" />
+<img width="920" height="603" alt="Screenshot 2026-12-25 110954" src="https://github.com/user-attachments/assets/72ed7a7d-2377-4792-9cd3-f1aa9bcaf3e9" />
 
 <img width="1518" height="437" alt="image" src="https://github.com/user-attachments/assets/3615a101-8cad-4a87-b809-fdcc39229575" />
 
@@ -177,4 +178,11 @@ Similarly, cybersecurity uses multiple layers of protection. No single security 
 In the previous task, you mapped your client's infrastructure by identifying key components of their environment. Now it's time to shift from understanding the system to defending it. In this phase, you'll apply security controls to protect different parts of the city from potential threats. When you're ready, click View Site button below to continue.
 
 <img width="495" height="321" alt="image" src="https://github.com/user-attachments/assets/69c3d73f-5aea-412c-ac89-ef3467111d8b" />
-<img width="495" height="321" alt="image" src="https://github.com/user-attachments/assets/4da8f5a6-c6c9-457a-b842-ffebbe2cc862" />
+
+<img width="921" height="891" alt="Screenshot 2026-12-25 111754" src="https://github.com/user-attachments/assets/75e890c0-d98b-47e5-ada3-10896432cfa5" />
+<img width="918" height="563" alt="Screenshot 2026-12-25 111827" src="https://github.com/user-attachments/assets/1f6f3060-e2a5-4ff8-90f2-ecc8f89b6017" />
+<img width="892" height="537" alt="Screenshot 2026-12-25 111843" src="https://github.com/user-attachments/assets/3e466293-224f-4ba1-a40d-fc4488b6a0d3" />
+<img width="913" height="543" alt="Screenshot 2026-12-25 111905" src="https://github.com/user-attachments/assets/7012907f-159f-492f-826c-e6febf0805ca" />
+<img width="792" height="627" alt="Screenshot 2026-12-25 112035" src="https://github.com/user-attachments/assets/0dd56b8c-6382-4bbb-910b-73371775dc2c" />
+
+<img width="1262" height="165" alt="image" src="https://github.com/user-attachments/assets/5f45f4a9-86c5-470a-bb23-723fe7ad15be" />

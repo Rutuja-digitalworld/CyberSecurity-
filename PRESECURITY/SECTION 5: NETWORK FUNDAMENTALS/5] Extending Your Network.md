@@ -361,3 +361,17 @@ Deploy the static site attached to this task. And experiment with the network si
 
 <img width="922" height="830" alt="Screenshot 2026-12-25 004748" src="https://github.com/user-attachments/assets/a033d10f-8c7c-4223-b0ff-dd38bc3df637" />
 <img width="567" height="181" alt="Screenshot 2026-12-25 004552" src="https://github.com/user-attachments/assets/a238e245-9d83-47d4-bda3-3cad7f88b256" />
+
+### **Practical Steps – Network Simulator**
+
+1. Deploy the static site and open it in **Chrome or Firefox**.
+2. Under **Send Packet**, select:
+   - From: `computer1`
+   - To: `computer3`
+   - Packet Type: `TCP`
+   - Data: `hello`
+3. Click **Send Packet**.
+4. Observe the Network Log for the TCP three-way handshake (SYN, SYN/ACK, ACK).
+5. Once the packet is successfully sent, retrieve and submit the flag.
+
+<img width="1252" height="247" alt="image" src="https://github.com/user-attachments/assets/921e9d76-992c-4108-9b0c-423816624bc0" />

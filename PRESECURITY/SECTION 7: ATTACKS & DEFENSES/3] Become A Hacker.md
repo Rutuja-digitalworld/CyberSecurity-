@@ -189,29 +189,6 @@ If attackers obtain valid login credentials, they may gain access to:
 
 **Objective:** Find valid login credentials for the hidden login page discovered in Task 2.
 
-Target login page:
-
-```plaintext
-http://www.onlineshop.thm/login
-```
-
-Known username:
-
-```plaintext
-admin
-```
-
-### **Step 1. Try Common Passwords**
-
-Manually test the following passwords with username `admin`:
-
-1. `abc123`
-2. `123456`
-3. `password`
-4. `qwerty`
-5. `654321`
-
-One of these passwords will successfully log in and display the flag.
 
 ## **5. Automated Password Testing – Hydra**
 
@@ -248,6 +225,20 @@ hydra -l admin -P passlist.txt www.onlineshop.thm http-post-form "/login:usernam
 - It identifies valid credentials when the login attempt succeeds.
 - According to the task, the valid password appears on the **second-to-last line** of the results.
 - Use the discovered credentials to log in and retrieve the flag.
+
+### Finding Flag 
+
+```plaintext
+http://www.onlineshop.thm/login
+```
+
+Known username:
+
+```plaintext
+admin
+```
+
+### Try Password Got From Hydra passwords will successfully log in and display the flag
 
 <img width="1887" height="481" alt="Screenshot 2026-12-25 105004" src="https://github.com/user-attachments/assets/fd08359b-54c7-42da-a47b-c18473ae1fa0" />
 <img width="845" height="505" alt="Screenshot 2026-12-25 105248" src="https://github.com/user-attachments/assets/8d47d936-4e7b-4b9a-a960-d1372a15a492" />

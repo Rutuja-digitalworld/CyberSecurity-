@@ -283,6 +283,7 @@ This improves network organisation and helps protect the café's internal device
 
 <img width="1591" height="835" alt="image" src="https://github.com/user-attachments/assets/61f904f5-8463-459b-9c8f-ef80819539c6" />
 ------------------
+
 # **Task 3: ARP (Address Resolution Protocol)**
 
 ## **1. What is ARP?**
@@ -377,10 +378,7 @@ A DHCP server can provide:
 ### **2. DORA Method**
 
 DORA is the four-step process used by DHCP to assign an IP address to a device.
-
-[What is DHCP DORA Process](https://images.openai.com/static-rsc-4/A6IvIV-IHtaZekx_QQn6rVFu9zYLP7V_-hhG5Tw0rw0qy_lvHBsozA2v1smM0Vrl0FHdbhvPqxt7mykbaXWcyrpH60hq_oGetfMucuaLcMtW7W3yfqnWsG8xCb3NX-gvSmlAHh9OiGAqlnXvqGR-rRvQzb4SiyzgIEZeF6f4Rd0?purpose=inline)
-
-[linkedin.com](https://www.linkedin.com/pulse/what-dhcp-dora-process-mohammed-sami-wn1if?utm_source=chatgpt.com)
+<img width="1275" height="671" alt="image" src="https://github.com/user-attachments/assets/0dfa5006-54c9-431b-81f7-fdc45905cab2" />
 
 DORA stands for:
 

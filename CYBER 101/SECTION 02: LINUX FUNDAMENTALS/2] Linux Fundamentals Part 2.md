@@ -311,3 +311,89 @@ The filesystem can be understood as a tree:
 | `/var`    | Variable data, logs and databases      |
 | `/root`   | Home directory of the root user        |
 | `/tmp`    | Temporary files                        |
+
+<img width="1577" height="562" alt="image" src="https://github.com/user-attachments/assets/43b61171-67e4-43f0-adb0-0566260cd3fa" />
+
+------------------------------
+
+# **Task 7: Permissions – Users & Groups**
+
+## **🔐 Linux File Permissions**
+
+Linux uses permissions to control which users can access files and folders.
+
+We can use the `ls -l` command to view detailed file information, including permissions.
+
+### `ls -l`**&#x20;– List File Permissions**
+
+<img width="1542" height="185" alt="image" src="https://github.com/user-attachments/assets/4538a8e9-3515-4671-9031-d04fd4456a0d" />
+
+The first three columns contain important information about file permissions, ownership and access.
+
+### **Types of Permissions**
+
+Each file or folder has permissions that determine which actions are allowed.
+
+| Permission    | Meaning                                       |
+| ------------- | --------------------------------------------- |
+| Read (`r`)    | Open or read the file                         |
+| Write (`w`)   | Make changes to the file                      |
+| Execute (`x`) | Run the file, such as a script or application |
+
+## **👥 Difference Between Users & Groups**
+
+- Every file has **one owner**.
+- A group of users can also be assigned to a file.
+- The group has its own set of permissions, separate from the owner's permissions.
+- Group permissions can allow users to read a file without giving them full control.
+
+**Example: School Computer System**
+<img width="828" height="827" alt="image" src="https://github.com/user-attachments/assets/fbde8d68-2e4c-45fd-8d3c-f3a741b4d39a" />
+
+- IT administrators need full access to install software and manage student accounts.
+- Students should have limited accounts so they cannot access other students' files or grades.
+- Administrators can switch to a higher-access account when required.
+
+## **🔄 Switching Between Users**
+<img width="936" height="418" alt="image" src="https://github.com/user-attachments/assets/b92eba56-2c23-4ac6-af1c-b47bdf557b09" />
+
+### `su`**&#x20;– Switch User**
+
+The `su` command allows us to switch from one user account to another.
+
+To switch users, you generally need:
+
+1. The username of the account.
+2. The user's password (unless you have sufficient root privileges).
+
+### `su -l`**&#x20;– Login as Another User**
+
+- The `-l` switch starts a login shell for the new user.
+- It makes the shell more similar to an actual login by that user.
+- We inherit more properties and environment settings of the new user.
+
+**💡 Info:** The `su` command also supports other arguments, such as running a command after switching users or specifying a shell. Refer to its MAN pages to explore further.
+
+## **🎯 Practical Exercise**
+
+### **Step 1: Switch to user2**
+
+```bash
+su -l user2
+```
+
+**Password:**
+
+```plaintext
+user2
+```
+<img width="407" height="143" alt="Screenshot 2026-12-26 232832" src="https://github.com/user-attachments/assets/1c364f73-2ec9-4e21-b686-3ab0993105f8" />
+
+### **Step 2: Read the important file**
+
+Once logged in as `user2`, display the contents of the file named `important`.
+
+```bash
+cat important
+```
+<img width="1561" height="513" alt="image" src="https://github.com/user-attachments/assets/8a8b367f-c2b7-4502-8a26-5f3f9f6d3a89" />

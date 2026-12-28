@@ -229,3 +229,228 @@ Remember: The wildcard * helps find multiple commands with the same starting wor
 
 --------------------------------
 # 2
+
+<img width="1220" height="98" alt="image" src="https://github.com/user-attachments/assets/3ca00ac3-24a6-4e91-9afc-93c2f199fdd6" />
+
+Reason:
+- In PowerShell, echo is an alias for the Write-Output cmdlet.
+- An alias is an alternative name used to execute an existing command.
+- Write-Output sends the specified data to the output stream, displaying it in the console by default.
+
+--------------------------------
+# 3
+
+<img width="1218" height="106" alt="image" src="https://github.com/user-attachments/assets/77ff8c49-1a79-4b77-8d68-ac9409ea8866" />
+
+Reason:
+- Get-Help displays help information about a PowerShell cmdlet.
+- New-LocalUser is the cmdlet whose usage we want to understand.
+- -examples displays practical examples showing how to use that cmdlet.
+
+Remember: Use Get-Help to understand a cmdlet, and add -examples when you specifically want example commands.
+
+------------------------
+
+# **📁 Task 4: Navigating the File System and Working with Files**
+
+PowerShell provides cmdlets to navigate folders and manage files. These commands perform tasks similar to traditional Windows CMD commands.
+
+## **1.&#x20;**`Get-ChildItem`**&#x20;– List Files and Directories**
+
+**Purpose:** Displays all files and folders inside a specified location.
+
+**Syntax:**
+
+```powershell
+Get-ChildItem -Path "path"
+```
+
+<img width="1147" height="440" alt="image" src="https://github.com/user-attachments/assets/ee1669a5-dc7f-42ce-86c0-f9a305008378" />
+
+**Explanation:**
+
+- `Get-ChildItem` lists files and directories.
+- `-Path` specifies the location to explore.
+- If no path is provided, it lists the contents of the current working directory.
+
+**Equivalent commands:**
+
+- PowerShell: `Get-ChildItem`
+- Windows CMD: `dir`
+- Linux: `ls`
+
+## **2.&#x20;**`Set-Location`**&#x20;– Change Directory**
+
+**Purpose:** Changes the current working directory to another location.
+
+**Syntax:**
+
+```powershell
+Set-Location -Path "path"
+```
+
+<img width="1038" height="107" alt="image" src="https://github.com/user-attachments/assets/275ad193-e37d-4a16-a06e-87e22460e011" />
+
+
+**Explanation:**
+
+- `Set-Location` changes the current directory.
+- `-Path` specifies the destination directory.
+- `.\Documents` means the Documents folder inside the current directory.
+- After execution, the PowerShell prompt shows the new location.
+
+**Equivalent command:** `cd`
+
+## **3.&#x20;**`New-Item`**&#x20;– Create Files and Directories**
+
+**Purpose:** Creates a new file or directory using the same cmdlet.
+
+**Syntax:**
+
+```powershell
+New-Item -Path "path" -ItemType "type"
+```
+
+**Example 1: Create a directory**
+
+<img width="1155" height="223" alt="image" src="https://github.com/user-attachments/assets/ccf1d532-23d4-47cd-a716-9a4409fb57ec" />
+
+**Example 2: Create a file**
+
+<img width="1160" height="202" alt="image" src="https://github.com/user-attachments/assets/fb41c425-4b84-47f2-a533-ce2e685b7c32" />
+
+**Explanation:**
+
+- `New-Item` creates a new item.
+- `-Path` specifies where the item should be created and its name.
+- `-ItemType` specifies whether the item is a `Directory` or a `File`.
+
+## **4.&#x20;**`Remove-Item`**&#x20;– Delete Files and Directories**
+
+**Purpose:** Deletes files and directories.
+
+**Syntax:**
+
+```powershell
+Remove-Item -Path "path"
+```
+<img width="1102" height="115" alt="image" src="https://github.com/user-attachments/assets/a9d9d694-2597-449e-b1d6-5e8a10298a56" />
+
+
+To remove a directory:
+
+```powershell
+Remove-Item -Path ".\captain-cabin\captain-wardrobe"
+```
+
+**Explanation:**
+
+- `Remove-Item` deletes the specified item.
+- `-Path` identifies the file or directory to delete.
+- The same cmdlet handles both files and directories.
+
+**Equivalent commands:**
+
+\- Windows CMD: `del` (files), `rmdir` (directories)
+
+Be careful: Deleting an item can permanently remove its contents. Use `-Recurse` when you intentionally need to delete a directory and everything inside it.
+
+## **5.&#x20;**`Copy-Item`**&#x20;– Copy Files and Directories**
+
+**Purpose:** Creates a copy of a file or directory at another location.
+
+<img width="1162" height="361" alt="image" src="https://github.com/user-attachments/assets/6d8a4d3f-5c34-4009-b4f2-28d1383da5e8" />
+
+
+**Explanation:**
+
+- `Copy-Item` copies the specified item.
+- `-Path` specifies the original file or directory.
+- `-Destination` specifies where the copy should be created.
+- The original file remains unchanged.
+
+**Equivalent command:** `copy`
+
+## **6.&#x20;**`Move-Item`**&#x20;– Move Files and Directories**
+
+**Purpose:** Moves a file or directory from one location to another.
+
+**Syntax:**
+
+```powershell
+Move-Item -Path "source" -Destination "destination"
+```
+
+**Explanation:**
+
+- `Move-Item` moves the specified item.
+- `-Path` specifies the original location.
+- `-Destination` specifies the new location.
+- Unlike copying, the item is removed from its original location after being moved.
+
+**Equivalent command:** `move`
+
+## **7.&#x20;**`Get-Content`**&#x20;– Read File Contents**
+
+**Purpose:** Reads and displays the contents of a file.
+
+**Syntax:**
+
+```powershell
+Get-Content -Path "filename"
+```
+
+<img width="922" height="280" alt="image" src="https://github.com/user-attachments/assets/6235f292-3369-40b4-b7eb-9c9f6fbdd712" />
+
+**Explanation:**
+
+- `Get-Content` retrieves the contents of a file.
+- `-Path` specifies the file to read.
+- The file's contents are displayed in the PowerShell terminal.
+
+**Equivalent commands:**
+
+- Windows CMD: `type`
+- Linux: `cat`
+
+## **⚡ Quick Revision**
+
+| PowerShell Cmdlet | Purpose                    | Traditional Equivalent  |
+| ----------------- | -------------------------- | ----------------------- |
+| `Get-ChildItem`   | List files and directories | `dir` / `ls`            |
+| `Set-Location`    | Change directory           | `cd`                    |
+| `New-Item`        | Create files/directories   | `mkdir` / file creation |
+| `Remove-Item`     | Delete files/directories   | `del` / `rmdir`         |
+| `Copy-Item`       | Copy files/directories     | `copy`                  |
+| `Move-Item`       | Move files/directories     | `move`                  |
+| `Get-Content`     | Read file contents         | `type` / `cat`          |
+
+-----------------------
+# TRY HACK ME ANSWERS 
+## 1
+<img width="1193" height="138" alt="image" src="https://github.com/user-attachments/assets/209b34ec-99a0-4e54-877b-89421733a07d" />
+
+-----------------
+## 2
+<img width="1198" height="97" alt="image" src="https://github.com/user-attachments/assets/5f945f66-b9d6-41b0-b5ac-5126da07731a" />
+
+-----------------------
+## 3
+<img width="1186" height="105" alt="image" src="https://github.com/user-attachments/assets/6d134558-c9d1-440c-b7c6-8c9c26198381" />
+
+<img width="758" height="370" alt="Screenshot 2026-12-27 213538" src="https://github.com/user-attachments/assets/92cff7b3-b949-4c91-bb11-6e2bba040ef4" />
+
+-----------------------------------
+## HANDS ON PRACTICAL 
+1] THE LOGIN CREDENTIAL :
+
+<img width="825" height="477" alt="Screenshot 2026-12-27 213721" src="https://github.com/user-attachments/assets/e88e24b2-d953-4ebb-916b-bd69195b7d4c" />
+
+2] LAUNCHING POWERSHELL 
+
+<img width="805" height="625" alt="Screenshot 2026-12-27 213836" src="https://github.com/user-attachments/assets/409dcd57-4041-42f3-9f6f-67a6576271ff" />
+
+3] LAUNCHED POWERSHELL BY THE COMMAND : powershell 
+
+<img width="741" height="187" alt="Screenshot 2026-12-27 213850" src="https://github.com/user-attachments/assets/735fa618-857a-4ab7-8742-407b0e8c89c7" />
+

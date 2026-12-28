@@ -182,6 +182,10 @@ Different types of digital forensics require different tools and techniques depe
 | 📍 Storage Location     | Location where each piece of evidence is stored.                     |
 | 🔐 Access Records       | Date, time and details of the individuals who accessed the evidence. |
 
+## Sample Chain Of Custody Form
+<img width="615" height="773" alt="image" src="https://github.com/user-attachments/assets/092def7b-aa00-4c0d-a1e0-e74980859dae" />
+<img width="697" height="836" alt="image" src="https://github.com/user-attachments/assets/adb6da4e-30a9-48c1-8635-be39789ad046" />
+
 **Importance:**
 
 - Maintains a proper record or trail of evidence.

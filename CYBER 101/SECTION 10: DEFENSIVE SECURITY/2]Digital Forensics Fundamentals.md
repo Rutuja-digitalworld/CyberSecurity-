@@ -359,7 +359,7 @@ cd /root/Rooms/introdigitalforensics
 ## GIVEN DATA FOR CASE STUDY
 <img width="1422" height="722" alt="image" src="https://github.com/user-attachments/assets/04bb615f-b774-4163-ab12-b424c4035919" />
 
-<img width="1422" height="722" alt="image" src="https://github.com/user-attachments/assets/220bfbef-b900-4cf0-8bca-a88658acbf48" />
+<img width="505" height="570" alt="image" src="https://github.com/user-attachments/assets/e4f50832-36f6-4dc5-997e-bf236fb383ff" />
 
 ### **What is pdfinfo?**
 

@@ -121,9 +121,193 @@ This displays the manual page for the `ls` command, including its name, usage, d
 
 2. Use `ls -a` to find hidden folders. Use the hidden folder's name to answer the second question.
 <img width="871" height="97" alt="Screenshot 2026-12-26 231505" src="https://github.com/user-attachments/assets/7fc377a3-49f7-4548-bb8b-8bcca734bcc1" />
+<img width="1772" height="245" alt="image" src="https://github.com/user-attachments/assets/c49e4abf-4add-4d44-b996-656db227bed3" />
 
-![Uploading image.png…]()
 
 3. Use `ls -lh` and observe how the output becomes more detailed.
 
 -------------------------------
+# **Task 5: Managing Files on Linux**
+
+## **📁 Purpose**
+
+In cybersecurity, we frequently interact with the Linux filesystem. These commands help us:
+
+- Create files and folders.
+- Move files and folders.
+- Copy files and folders.
+- Delete files and folders.
+
+## **📝 Important Linux Commands**
+
+| Command | Full Form      | Purpose                         |
+| ------- | -------------- | ------------------------------- |
+| `touch` | touch          | Create a file                   |
+| `mkdir` | make directory | Create a folder                 |
+| `cp`    | copy           | Copy a file or folder           |
+| `mv`    | move           | Move or rename a file or folder |
+| `rm`    | remove         | Remove a file or folder         |
+
+**💡 Info:** We can provide full file paths instead of navigating folder by folder.
+
+Example: `directory1/directory2/note`
+
+## **📄 Creating Files and Folders**
+
+### **1.&#x20;**`touch`**&#x20;– Create a File**
+
+- Creates a new blank, empty file.
+- Takes the filename as an argument.
+- To add content, use `echo` or a text editor.
+
+```bash
+touch recipe
+```
+
+<img width="1546" height="182" alt="image" src="https://github.com/user-attachments/assets/c9795125-41cb-4fd5-a3b5-57a6b75c2e6e" />
+
+
+### **2.&#x20;**`mkdir`**&#x20;– Create a Directory**
+
+- Creates a new folder (directory).
+- Takes the folder name as an argument.
+
+```bash
+mkdir mydirectory
+```
+<img width="1542" height="177" alt="image" src="https://github.com/user-attachments/assets/71766247-ac51-45b6-a31a-72694961c854" />
+
+
+**💡 Info:**
+
+- We can create multiple files or folders using one command.
+- To create folders within folders:
+
+```bash
+mkdir Documents/Homework/Assignment1
+```
+
+## **🗑️ Removing Files and Folders**
+
+### `rm`**&#x20;– Remove Files and Folders**
+
+- `rm` removes files.
+- To remove a directory, use the `-R` argument.
+
+```bash
+rm -R mydirectory
+```
+<img width="1547" height="170" alt="image" src="https://github.com/user-attachments/assets/b19faf84-5ab5-4a0f-8334-f2329d7f3c3a" />
+
+
+## **📋 Copying and Moving Files & Folders**
+
+### **1.&#x20;**`cp`**&#x20;– Copy Files**
+
+- Takes two arguments:
+  1. Name of the existing file.
+  2. Name of the new file.
+- Copies the entire contents of the existing file into a new file.
+- The original file remains unchanged.
+
+```bash
+cp recipe recipe2
+```
+<img width="1538" height="175" alt="image" src="https://github.com/user-attachments/assets/4a59d106-884c-44c5-8605-76067da84aa9" />
+
+
+### **2.&#x20;**`mv`**&#x20;– Move or Rename Files**
+
+- Takes two arguments, like `cp`.
+- Moves or renames the original file instead of creating a copy.
+- Can move a file into another folder or rename a file/folder.
+
+**Example: Rename a file**
+
+```bash
+mv recipe recipe2
+```
+<img width="1536" height="178" alt="image" src="https://github.com/user-attachments/assets/1d0ce0d7-450b-4ac0-8370-02375322d93b" />
+
+
+## **🎯 Practical Exercise**
+
+**Task:** Copy the file `note` into the `Documents` directory.
+
+```bash
+cp note Documents/
+```
+<img width="508" height="120" alt="Screenshot 2026-12-26 232027" src="https://github.com/user-attachments/assets/ce4dbfd3-ba39-4754-9504-7229305557af" />
+
+**Explanation:**
+
+- `cp` – Copy command.
+- `note` – Existing file.
+- `Documents/` – Destination directory.
+
+The original `note` file remains in its original location, and a copy is created inside `Documents`.
+<img width="1550" height="348" alt="image" src="https://github.com/user-attachments/assets/d363885a-0c44-4b3a-8408-dc35cfc127e6" />
+
+-----------------------------
+# **Task 6: Common Directories**
+
+## **🌳 Linux Filesystem Structure**
+
+Linux filesystem starts at `/`, which is known as the **root directory**.
+
+The filesystem can be understood as a tree:
+
+- 🌳 **Trunk:** `/` (root of the filesystem)
+- 🌿 **Branches:** Directories such as `/etc`, `/var`, `/home`
+- 🍃 **Leaves:** Files and further directories inside them.
+
+**💡 Info:** The term *root* can refer to the top of the entire filesystem or the main directory of a particular project.
+
+## **📂 Important Linux Directories**
+
+<img width="1378" height="558" alt="image" src="https://github.com/user-attachments/assets/910f7ad7-55fd-4e9e-b097-f9bd4f7ffbd1" />
+
+### **1.&#x20;**`/etc`**&#x20;– System Configuration Files**
+
+- One of the most important root directories.
+- Stores system and program files used by Linux.
+- Contains configuration files.
+- The `sudoers` file contains a list of users and groups permitted to run `sudo` or commands as the root user.
+
+### **2.&#x20;**`/var`**&#x20;– Variable Data**
+
+- Stores data that services and applications frequently read or write.
+- Contains log files, databases and other data not tied to a specific user.
+- Log files are stored in `/var/log`.
+
+**Example:**
+<img width="1542" height="145" alt="image" src="https://github.com/user-attachments/assets/0ab1e8c2-b93b-451f-8725-96a308402d0c" />
+
+
+### **3.&#x20;**`/root`**&#x20;– Root User's Home Directory**
+
+- The home directory of the `root` system user.
+- It is different from the `/home` directory.
+- The root user's home directory is `/root`, **not&#x20;**`/home/root`.
+
+**💡 Info:** Although `root` is a user, its home directory is stored separately.
+
+### **4.&#x20;**`/tmp`**&#x20;– Temporary Files**
+
+- Short for **Temporary**.
+- Stores data that is only needed temporarily or for a short period.
+- Similar to computer memory, its contents are generally cleared when the computer restarts.
+- Any user can store files in this directory.
+
+**Example:**
+<img width="1536" height="143" alt="image" src="https://github.com/user-attachments/assets/7b85d6c2-1a47-43f4-89e4-285a8fa2e229" />
+
+## **📌 Quick Revision**
+
+| Directory | Purpose                                |
+| --------- | -------------------------------------- |
+| `/`       | Root of the filesystem                 |
+| `/etc`    | System and program configuration files |
+| `/var`    | Variable data, logs and databases      |
+| `/root`   | Home directory of the root user        |
+| `/tmp`    | Temporary files                        |

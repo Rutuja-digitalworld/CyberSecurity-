@@ -590,6 +590,9 @@ Invoke-Command -ComputerName Server01 -Credential Domain01\User01 -ScriptBlock {
 - `-ScriptBlock` – Specifies the command to execute on the remote computer.
 - `{ Get-Culture }` – The command that retrieves culture information.
 
+The second example demonstrates that we don't need to know how to script to benefit from the power of Invoke-Command. In fact, by appending the -ScriptBlock { ... } parameter to the cmdlet's syntax, we can execute any command (or sequence of commands) on the remote computer. The result would be the same as if we were typing the commands in a local PowerShell session on the remote computer itself.
+
+
 **Note:** PowerShell requests the password and authentication method for the specified user, then executes the command on the remote computer and returns the result.
 
 ## **Key Difference Between the Two Examples**

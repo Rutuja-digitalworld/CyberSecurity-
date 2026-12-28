@@ -145,3 +145,312 @@ Different types of digital forensics require different tools and techniques depe
 - Helps determine whether emails are part of:
   - Phishing campaigns.
   - Fraudulent campaigns.
+<img width="1582" height="318" alt="image" src="https://github.com/user-attachments/assets/69909829-04c8-42a8-9cb4-9a048b4c2ba9" />
+
+------------------------
+# **📌 Task 3: Evidence Acquisition**
+
+## **1. What is Evidence Acquisition?**
+
+- **Evidence Acquisition** is the process of collecting digital evidence from devices securely without modifying or tampering with the original data.
+- It is an important responsibility of the digital forensics team.
+- The method of evidence acquisition depends on the type of digital device.
+- Certain general practices must be followed to ensure the evidence remains authentic, reliable and legally acceptable.
+
+## **2. Important Practices During Evidence Acquisition**
+
+### **⚖️ 1. Proper Authorization**
+
+- The digital forensics team must obtain permission from the relevant authorities before collecting any digital evidence.
+- Collecting evidence without prior approval may make it **inadmissible in court** (not accepted as legal evidence).
+- Digital evidence may contain private and sensitive information about an individual or organisation.
+- Proper authorization ensures that the investigation is conducted within legal limits.
+
+### **🔗 2. Chain of Custody**
+
+- **Chain of Custody** is a formal document that maintains a record of all details related to digital evidence throughout the investigation.
+- It helps track who collected, handled, stored and accessed the evidence.
+- It ensures that evidence is not lost, modified or mishandled.
+
+**Important details recorded in Chain of Custody:**
+
+| Details                 | Description                                                          |
+| ----------------------- | -------------------------------------------------------------------- |
+| 📦 Evidence Description | Name and type of evidence collected.                                 |
+| 👤 Collected By         | Name of the person who collected the evidence.                       |
+| 📅 Date and Time        | Date and time when the evidence was collected.                       |
+| 📍 Storage Location     | Location where each piece of evidence is stored.                     |
+| 🔐 Access Records       | Date, time and details of the individuals who accessed the evidence. |
+
+**Importance:**
+
+- Maintains a proper record or trail of evidence.
+- Helps preserve the integrity and reliability of evidence.
+- Helps prove that the evidence has not been tampered with.
+- Can be used to establish the authenticity of evidence presented in court.
+
+## **🛡️ 3. Use of Write Blockers**
+<img width="842" height="553" alt="image" src="https://github.com/user-attachments/assets/3f62aac3-075d-44d3-890f-6f1801f06f67" />
+
+- **Write Blockers** are special devices or tools used in digital forensics to prevent any changes from being made to the original storage device during evidence acquisition.
+- They allow investigators to read and collect data without modifying the original evidence.
+
+**Example:**
+
+Suppose investigators connect a suspect's hard drive to a forensic workstation to collect evidence.
+
+- Background processes on the workstation may accidentally modify file timestamps on the hard drive.
+- This can affect the investigation and produce incorrect results.
+- By using a write blocker, any write operation to the suspect's hard drive is blocked.
+- Therefore, the original data remains unchanged during evidence acquisition.
+
+<img width="962" height="375" alt="image" src="https://github.com/user-attachments/assets/9ae56594-0dd8-4c54-99c7-16220b254a41" />
+
+**Importance of Write Blockers:**
+
+- Prevents accidental modification of original evidence.
+- Protects file timestamps and other important data.
+- Maintains the integrity of digital evidence.
+- Helps investigators collect evidence safely.
+
+<img width="1567" height="317" alt="image" src="https://github.com/user-attachments/assets/56cb43e4-980d-4008-90ba-a8eaf8c4443a" />
+
+--------------------------
+
+# **🖥️ Task 4: Windows Forensics**
+
+## **🔍 Windows Forensics**
+
+- Desktop computers and laptops are commonly collected as digital evidence because most criminal activities involve personal computer systems.
+- Different devices run different operating systems.
+- In Windows forensics, investigators collect and analyse **forensic images** of the operating system.
+- A forensic image is a **bit-by-bit copy** of the entire operating system.
+- Two types of forensic images are collected:
+
+## **💽 1. Disk Image**
+
+- Contains all data stored on the system's storage devices, such as **HDD and SSD**.
+- **Non-volatile:** Data remains stored even after restarting or shutting down the system.
+- Examples:
+  - Documents and media files.
+  - Internet browsing history.
+  - Other stored files and data.
+
+## **🧠 2. Memory Image**
+
+- Contains data stored inside the system's **RAM (Random Access Memory)**.
+- **Volatile:** Data is lost when the system is powered off or restarted.
+- Examples:
+  - Open files.
+  - Running processes.
+  - Current network connections.
+- **Important:** Memory imaging should be prioritised and performed before shutting down or restarting the suspect's system because volatile data will be lost otherwise.
+
+----------------------------
+## **🛠️ Tools Used in Windows Forensics**
+
+## **1. FTK Imager**
+
+- Widely used tool for acquiring **disk images** of Windows operating systems.
+- Provides a user-friendly **Graphical User Interface (GUI)**.
+- Creates disk images in different formats.
+- Can also analyse the contents of disk images.
+- Used for both **acquisition and analysis**.
+<img width="988" height="696" alt="image" src="https://github.com/user-attachments/assets/558d7615-b080-43d6-afc3-f4cb9e4cdf4d" />
+
+## **2. Autopsy**
+
+- Popular **open-source digital forensics platform**.
+- Used to analyse previously acquired disk images.
+- Provides several features during image analysis:
+  - 🔎 **Keyword Search:** Searches for specific words or terms.
+  - 🗑️ **Deleted File Recovery:** Recovers deleted files.
+  - 📄 **File Metadata:** Examines information about files.
+  - ⚠️ **Extension Mismatch Detection:** Detects differences between a file's actual content and its file extension.
+
+🔗 [Autopsy Official Website](https://www.autopsy.com/?utm_source=chatgpt.com)
+
+## **3. DumpIt**
+
+- Used to acquire **memory images** from Windows operating systems.
+- Uses a **Command-Line Interface (CLI)**.
+- Creates memory images using a few commands.
+- Supports memory image creation in different formats.
+
+🔗 [DumpIt – Memory Dump Tool](https://www.toolwar.com/2014/01/dumpit-memory-dump-tools.html?utm_source=chatgpt.com)
+
+## **4. Volatility**
+
+- Powerful **open-source tool** used to analyse memory images.
+- Provides various plugins to examine different memory artifacts.
+- Each artifact can be analysed using a specific plugin.
+- Supports multiple operating systems:
+  - Windows
+  - Linux
+  - macOS
+  - Android
+
+🔗 [Volatility Official Website](https://volatilityfoundation.org/?utm_source=chatgpt.com)
+
+## **📝 Note**
+
+\- Various other tools are also used to acquire and analyse disk and memory images of Windows operating systems.
+
+## **📌 Quick Revision**
+
+| Tool       | Main Purpose                        |
+| ---------- | ----------------------------------- |
+| FTK Imager | Disk image acquisition and analysis |
+| Autopsy    | Disk image analysis                 |
+| DumpIt     | Memory image acquisition            |
+| Volatility | Memory image analysis               |
+
+<img width="1587" height="217" alt="image" src="https://github.com/user-attachments/assets/0eb7fea8-e6cb-4572-9d99-06e617745710" />
+
+--------------------------------------
+
+# **🕵️ Task 5: Practical Example of Digital Forensics**
+
+## **🔍 Introduction**
+
+- Every activity performed on digital devices (smartphones, computers, etc.) leaves digital traces.
+- These traces can be used as **digital evidence** during investigations.
+- Digital forensics helps investigators extract useful information from files and their metadata.
+
+## **📂 Case Study: Kidnapping of Gado**
+
+- Gado, a cat, has been kidnapped.
+- The kidnapper sent a document containing their demands in **MS Word format**.
+- The document was converted into PDF format, and the image from the original Word document was extracted for investigation.
+- The provided files can be inspected using the **AttackBox**.
+
+## **💻 Setting Up the AttackBox**
+
+- Start the AttackBox from the TryHackMe room.
+- Open a new terminal.
+- Navigate to the directory containing the case files:
+
+```bash
+cd /root/Rooms/introdigitalforensics
+```
+
+## **📑 File Metadata**
+
+- **Metadata** is information stored about a file.
+- Even simple text files (TXT) contain metadata such as:
+  - File creation date.
+  - Last modification date.
+- Advanced editors like **MS Word** store additional metadata.
+- Metadata can be viewed using:
+  - Official file viewers/editors.
+  - Digital forensic tools.
+- Converting a document into another format (e.g., PDF) can preserve most of its original metadata, depending on the PDF writer used.
+
+## **🛠️ PDF Metadata Using pdfinfo**
+
+### **What is pdfinfo?**
+
+- `pdfinfo` is a command-line tool used to display metadata of PDF files.
+- It displays information such as:
+  - Title and subject.
+  - Author.
+  - Creator and producer.
+  - Creation date.
+  - Modification date.
+  - Number of pages.
+  - File size.
+
+### **Command**
+
+```bash
+pdfinfo DOCUMENT.pdf
+```
+
+### **Example Output**
+
+```plaintext
+Creator:       Microsoft Word for Office 365
+Producer:      Microsoft Word for Office 365
+CreationDate:  Wed Oct 10 21:47:53 2018 EEST
+ModDate:       Wed Oct 10 21:47:53 2018 EEST
+Pages:         20
+Encrypted:     no
+File size:     560362 bytes
+PDF version:   1.7
+```
+
+### **🔎 Findings**
+
+- The PDF was created using **Microsoft Word for Office 365**.
+- Creation date: **10 October 2018**.
+- Modification date: **10 October 2018**.
+- The PDF contains **20 pages**.
+
+### **Installation (Kali Linux)**
+
+If `pdfinfo` is not installed:
+
+```bash
+sudo apt install poppler-utils
+```
+
+*Note: AttackBox already has pdfinfo installed.*
+
+## **📸 Photo EXIF Data**
+
+### **What is EXIF?**
+
+- **EXIF (Exchangeable Image File Format)** is a standard used to store metadata in image files.
+- When a photo is taken using a smartphone or digital camera, information gets embedded in the image.
+
+### **Information Stored in EXIF**
+
+- 📱 Camera or smartphone model.
+- 📅 Date and time when the photo was captured.
+- 📷 Camera settings:
+  - Focal length.
+  - Aperture.
+  - Shutter speed.
+  - ISO settings.
+- 📍 GPS coordinates (latitude and longitude), which can reveal where the photo was taken.
+
+## **🛠️ Reading EXIF Data Using ExifTool**
+
+### **What is ExifTool?**
+
+- `exiftool` is a command-line tool used to read and write metadata in different file types, such as JPEG images.
+- It helps investigators examine information embedded in digital images.
+
+### **Command**
+
+```bash
+exiftool IMAGE.jpg
+```
+
+### **Example Output**
+
+```plaintext
+GPS Position : 51 deg 31' 4.00" N, 0 deg 5' 48.30" W
+```
+
+### **🔎 Finding Location Using GPS Coordinates**
+
+- GPS coordinates contain the **latitude and longitude** of the photo's location.
+- Investigators can search these coordinates on online maps to identify where the photo was taken.
+- Supported map services include:
+  - [Google Maps](https://www.google.com/maps?utm_source=chatgpt.com)
+  - [Microsoft Bing Maps](https://www.bing.com/maps?utm_source=chatgpt.com)
+
+### **Converting Coordinates for Map Search**
+
+- Replace `deg` with the degree symbol `°`.
+- Remove unnecessary spaces.
+
+**Example:**
+
+```plaintext
+51°30'51.9"N 0°05'38.7"W
+```
+
+\- Enter the converted coordinates into the map search bar to locate the street where the photo was taken.
+

@@ -774,3 +774,234 @@ This lists cron jobs for the current user.
 
 <img width="1625" height="130" alt="image" src="https://github.com/user-attachments/assets/5f71a47e-d736-49e2-bf31-dfde82d283e5" />
 
+--------------------------------------
+
+# **📦 Task 7: Maintaining Your System – Package Management**
+
+## **Introducing Packages & Software Repositories**
+
+- **Packages** are software applications or tools that can be installed on a Linux system.
+- Developers submit their software to an **APT repository**.
+- If approved, the software becomes available for users to install.
+- Linux allows users to access open-source tools and software.
+- **Repositories** are locations that store software packages.
+
+<img width="1190" height="505" alt="image" src="https://github.com/user-attachments/assets/2c09a0b7-a2a2-48bb-a0c5-5fc567ae36af" />
+
+## **What is APT?**
+
+- `apt` stands for Advanced Package Tool.
+- It is used to manage software packages on Ubuntu.
+- It allows users to install, update and remove software.
+- It also checks repositories for available software updates.
+
+## **Managing Repositories**
+
+Repositories can be added in two ways:
+
+1. Using the `add-apt-repository` command.
+2. Manually adding repository information to the APT sources list.
+
+Additional community repositories allow users to install software that may not be available in the default Ubuntu repositories.
+
+## **GPG Keys**
+
+- **GPG (GNU Privacy Guard)** keys are used to verify the integrity and authenticity of downloaded software.
+- They help ensure that the software comes from a trusted developer.
+- If the key does not match the trusted key, the software will not be downloaded.
+
+## **Adding a Repository (Sublime Text 3 Example)**
+
+<img width="865" height="140" alt="image" src="https://github.com/user-attachments/assets/04a0cfb5-9ffc-4434-a052-eaeb77c31a95" />
+<img width="780" height="132" alt="image" src="https://github.com/user-attachments/assets/74b6e962-a7a8-4060-82d2-d3be132201fd" />
+
+**Step 1: Download and trust the GPG key**
+
+```bash
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+```
+
+**Step 2: Create a repository file**
+
+Create a file named `sublime-text.list` inside:
+
+```bash
+/etc/apt/sources.list.d/
+```
+
+**Step 3: Add repository information**
+
+Open the file using Nano:
+
+```bash
+sudo nano /etc/apt/sources.list.d/sublime-text.list
+```
+
+Add the Sublime Text repository information and save the file.
+
+**Step 4: Update APT**
+
+```bash
+sudo apt update
+```
+
+This makes APT recognise the newly added repository.
+
+**Step 5: Install Sublime Text**
+
+```bash
+sudo apt install sublime-text
+```
+
+Note: TryHackMe deployed machines do not have internet access, so this example is for understanding the process.
+
+## **Removing Repositories and Packages**
+
+**Remove a repository using:**
+
+```bash
+sudo add-apt-repository --remove ppa:PPA_Name/ppa
+```
+
+Alternatively, manually delete the repository file that was added.
+
+**Remove a software package using:**
+
+```bash
+sudo apt remove sublime-text
+```
+
+## **Important Commands**
+
+| Command                       | Purpose                  |
+| ----------------------------- | ------------------------ |
+| `apt update`                  | Updates the package list |
+| `apt install package-name`    | Installs a package       |
+| `apt remove package-name`     | Removes a package        |
+| `add-apt-repository`          | Adds a repository        |
+| `add-apt-repository --remove` | Removes a repository     |
+
+------------------------
+# **📋 Task 8: Maintaining Your System – Logs**
+
+## **What are Log Files?**
+
+- Log files contain information about applications and services running on a Linux system.
+- They are stored in the `/var/log` directory.
+- They help administrators monitor system health, troubleshoot issues and investigate suspicious activities.
+
+## **Log Rotation**
+
+- Linux automatically manages log files through a process called **log rotation**.
+- It prevents log files from growing indefinitely by managing older logs.
+
+## **Common Service Logs**
+
+The following services maintain their own logs:
+
+- **Apache2:** Web server logs.
+- **Fail2ban:** Monitors suspicious activities, such as attempted brute-force attacks.
+- **UFW (Uncomplicated Firewall):** Firewall logs.
+
+## **Types of Apache2 Logs**
+
+Two important types of web server logs are:
+
+### **1. Access Log**
+
+- Records requests made to the web server.
+- Helps administrators understand who accessed the server and what requests were made.
+
+### **2. Error Log**
+
+- Records errors encountered by the web server.
+- Helps developers and administrators troubleshoot problems.
+
+## **Operating System Logs**
+
+Linux also maintains logs containing information about:
+
+- How the operating system is running.
+- Actions performed by users.
+- Authentication attempts.
+
+## **Important Directory**
+
+```bash
+/var/log
+```
+
+To view available log files:
+
+```bash
+ls /var/log
+```
+
+To read a log file:
+
+```bash
+cat /var/log/filename
+```
+
+<img width="915" height="657" alt="image" src="https://github.com/user-attachments/assets/1358331a-c0a3-4875-a3fe-7a580b849471" />
+
+<img width="1056" height="272" alt="image" src="https://github.com/user-attachments/assets/4218e997-fcd2-44c3-ae50-65ec532ea038" />
+
+------------------
+# PRACTICAL HANDS ON 
+<img width="1916" height="395" alt="Screenshot 2026-12-27 002553" src="https://github.com/user-attachments/assets/8f619f60-ef2f-4138-8a07-9059a4e512d5" />
+
+<img width="1897" height="77" alt="Screenshot 2026-12-27 002632" src="https://github.com/user-attachments/assets/f93acdc4-2818-4c73-bf54-d8fe8ed9fc10" />
+
+<img width="1627" height="262" alt="image" src="https://github.com/user-attachments/assets/cf6a045d-b42b-4454-9a2c-0f1e0502b3ee" />
+
+----------
+### WHY WE CHOSE THAT FILE 
+
+```bash
+ls -la /var/log/apache2/
+```
+
+It showed these files:
+
+```plaintext
+access.log
+access.log.1
+error.log
+error.log.1
+error.log.2.gz
+other_vhosts_access.log
+```
+
+### **How to decide which file to open?**
+
+**Step 1:** List all available log files.
+
+```bash
+ls -la /var/log/apache2/
+```
+
+**Step 2:** Open the access log first.
+
+```bash
+cat /var/log/apache2/access.log
+```
+
+**Step 3:** If the required entry is not there, check the rotated log:
+
+```bash
+cat /var/log/apache2/access.log.1
+```
+
+**Why&#x20;**`access.log.1`**?**
+
+- `access.log` → Current access log.
+- `access.log.1` → Older, rotated access log.
+- `error.log` → Records server errors, not normal access requests.
+
+In your case, the `catsanddogs.jpg` request was found in `access.log.1`, so we used that file.
+
+Continue your learning in some other TryHackMe rooms that are dedicated to Linux tools or utilities:
+
+Bash Scripting - https://tryhackme.com/room/bashscripting
+Regular Expressions - https://tryhackme.com/room/catregex

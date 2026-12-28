@@ -33,6 +33,7 @@ This room covers:
 
 <img width="1051" height="375" alt="image" src="https://github.com/user-attachments/assets/aa1e74dd-6cae-4586-8a70-a319b0fecf9e" />
 
+
 ### **⌨️ SSH Command Syntax**
 
 ```bash

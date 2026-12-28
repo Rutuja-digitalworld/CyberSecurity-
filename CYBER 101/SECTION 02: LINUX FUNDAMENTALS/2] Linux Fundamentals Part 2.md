@@ -40,6 +40,7 @@ This room covers:
 ```bash
 ssh username@IP_address
 ```
+<img width="1010" height="722" alt="Screenshot 2026-12-26 231454" src="https://github.com/user-attachments/assets/01c9b730-faa1-4235-b09e-4a5f1bd8e4de" />
 
 **Example:**
 
@@ -56,3 +57,67 @@ Here:
 After executing the command, enter the account password when prompted.
 <img width="1566" height="352" alt="image" src="https://github.com/user-attachments/assets/0be6ec95-332e-4abc-a93f-004b1a063efe" />
 <img width="1572" height="347" alt="image" src="https://github.com/user-attachments/assets/d8eed20e-7be4-445b-a1f3-f3cbd024eaee" />
+
+--------------------------------------
+
+# **Task 4: Extending Commands – Arguments 🐧**
+
+## **What Are Arguments?**
+
+- **Arguments** are extra options used with commands to change their behaviour.
+- They are written using a hyphen (`-`) followed by an option (flag/switch).
+- Example: `ping -c`
+- By default, commands perform their basic function.
+
+### **Example: Using&#x20;**`ls`
+
+\- `ls` lists files and folders but does not show hidden ones.
+
+<img width="985" height="186" alt="image" src="https://github.com/user-attachments/assets/3c8a535e-5177-4640-9e1b-eca4aba172ee" />
+
+- Using `ls -a` displays hidden files and folders too.
+- `-a` stands for `--all`.
+- Files and folders starting with `.` are hidden.
+
+<img width="998" height="180" alt="image" src="https://github.com/user-attachments/assets/61bbd1bc-efd7-4b59-ad02-7f2db8efc7bb" />
+
+-------------------------
+## **Using&#x20;**`--help`
+
+- Many commands support the `--help` argument.
+- It displays:
+  - Available options for the command.
+  - A brief description of each option.
+  - Examples of how to use them.
+
+<img width="1027" height="503" alt="image" src="https://github.com/user-attachments/assets/515f8e23-e59e-4689-929d-71d7c8771a73" />
+
+-----------
+
+## **Introducing the MAN(ual) Page 📖**
+
+- **MAN pages** are a source of information on Linux machines.
+- They provide documentation about the arguments available for a command.
+- Use the `man` command followed by the command name.
+
+### **Example:&#x20;**`man ls`
+
+<img width="1302" height="685" alt="image" src="https://github.com/user-attachments/assets/b6c7fccb-ccd3-4c53-9fe5-dea12b354e71" />
+
+
+This displays the manual page for the `ls` command, including its name, usage, description and available options.
+
+**Navigation:**
+
+- Use the **arrow keys** to scroll up and down.
+- Press **Ctrl + C** to exit the MAN page.
+
+## **Practical: Commands and Arguments**
+
+1. Answer the first question.
+<img width="847" height="390" alt="image" src="https://github.com/user-attachments/assets/c0760951-37fd-4fc7-8f64-c2559ad19d23" />
+
+2. Use `ls -a` to find hidden folders. Use the hidden folder's name to answer the second question.
+<img width="871" height="97" alt="Screenshot 2026-12-26 231505" src="https://github.com/user-attachments/assets/7fc377a3-49f7-4548-bb8b-8bcca734bcc1" />
+
+3. Use `ls -lh` and observe how the output becomes more detailed.

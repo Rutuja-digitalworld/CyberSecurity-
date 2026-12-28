@@ -1003,5 +1003,7 @@ In your case, the `catsanddogs.jpg` request was found in `access.log.1`, so we u
 
 Continue your learning in some other TryHackMe rooms that are dedicated to Linux tools or utilities:
 
+----------------------------
 Bash Scripting - https://tryhackme.com/room/bashscripting
+
 Regular Expressions - https://tryhackme.com/room/catregex

@@ -129,9 +129,7 @@ Select-Object Property1,Property2
 
 **Command:**
 
-```powershell
-Get-ChildItem | Sort-Object Length -Descending | Select-Object -First 1
-```
+<img width="866" height="236" alt="image" src="https://github.com/user-attachments/assets/a1eb34b9-b273-4fdc-8a70-2bbc9277474e" />
 
 **Explanation (step by step):**
 
@@ -191,5 +189,161 @@ This means:
 | Select-Object | Selects specific properties or limits results |
 | Select-String | Searches for text patterns inside files |
 
+<img width="1185" height="136" alt="image" src="https://github.com/user-attachments/assets/b180bf9a-6243-4240-98c6-fed086314aca" />
+
+## **Step-by-step Explanation**
+
+1. `Get-ChildItem` – Retrieves all files and directories from the current directory.
+2. `|`**&#x20;(Pipe Operator)** – Passes the retrieved items to the next command.
+3. `Where-Object` – Filters items based on a specified condition.
+4. `-Property Length` – Specifies the file size property to check.
+5. `-gt 100` – Displays only items whose size is greater than 100 bytes.
 --------------------------
 
+# **🖥️ Task 6: System and Network Information**
+
+PowerShell provides cmdlets to retrieve detailed information about the computer, user accounts, and network configuration.
+
+## **1.&#x20;**`Get-ComputerInfo`**&#x20;– System Information**
+
+**Purpose:** Retrieves comprehensive information about the computer's system configuration.
+
+**Command:**
+
+```powershell
+Get-ComputerInfo
+```
+<img width="1143" height="312" alt="image" src="https://github.com/user-attachments/assets/f95deebc-dd0f-404c-8638-7e0d75bc10c5" />
+
+
+**Explanation:**
+
+- Displays operating system details, hardware specifications, BIOS information, Windows version, and more.
+- Provides an overall snapshot of the computer.
+
+**Equivalent command:** `systeminfo`
+
+## **2.&#x20;**`Get-LocalUser`**&#x20;– Local User Accounts**
+
+**Purpose:** Lists all local user accounts configured on the system.
+
+**Command:**
+
+```powershell
+Get-LocalUser
+```
+<img width="1147" height="287" alt="image" src="https://github.com/user-attachments/assets/a543c994-ad8e-4625-b69a-0d824c2f285b" />
+
+
+**Explanation:**
+
+- Displays local usernames, account status, and descriptions.
+- `Enabled` indicates whether an account is active (`True`) or disabled (`False`).
+- Helps administrators understand user accounts and system security.
+
+## **3.&#x20;**`Get-NetIPConfiguration`**&#x20;– Network Configuration**
+
+**Purpose:** Retrieves detailed network configuration information.
+
+**Command:**
+
+```powershell
+Get-NetIPConfiguration
+```
+<img width="1085" height="312" alt="image" src="https://github.com/user-attachments/assets/d32b867a-30ab-40b9-91b3-5ebe55232f56" />
+
+**Explanation:**
+
+- Displays network interface details.
+- Shows IP addresses, DNS servers, and default gateway configurations.
+- Helps understand how the computer is connected to a network.
+
+**Equivalent command:** `ipconfig`
+
+## **4.&#x20;**`Get-NetIPAddress`**&#x20;– IP Address Information**
+
+**Purpose:** Displays all IP addresses configured on the system.
+
+**Command:**
+
+```powershell
+Get-NetIPAddress
+```
+<img width="1150" height="882" alt="image" src="https://github.com/user-attachments/assets/20e8fb4a-6cbd-48da-b39a-3dea20db7a4d" />
+
+**Explanation:**
+
+- Displays IPv4 and IPv6 addresses assigned to network interfaces.
+- Shows interface names, address types, and prefix lengths.
+- Can also display addresses that are not currently active.
+
+## **⚡ Quick Revision**
+
+| Cmdlet                   | Purpose                                                  |
+| ------------------------ | -------------------------------------------------------- |
+| `Get-ComputerInfo`       | Retrieves complete system information.                   |
+| `Get-LocalUser`          | Lists local user accounts.                               |
+| `Get-NetIPConfiguration` | Displays network configuration, DNS and gateway details. |
+| `Get-NetIPAddress`       | Displays configured IPv4 and IPv6 addresses.             |
+
+---------------------
+
+# HANDS ON PRACTICAL 
+
+## **Steps to Find the Enabled User**
+
+The question asks you to find another **enabled user account** on the Windows lab machine, excluding your current user and the default `Administrator` account.
+
+### **Step 1: Open PowerShell**
+
+Connect to the Windows lab machine and open PowerShell.
+
+### **Step 2: List Local User Accounts**
+
+Run:
+
+```powershell
+Get-LocalUser
+```
+<img width="1443" height="290" alt="Screenshot 2026-12-27 215428" src="https://github.com/user-attachments/assets/d27e2d24-88c5-4294-83f8-2de029777491" />
+
+This displays the local user accounts on the machine.
+
+### **Step 3: Check the Enabled Column**
+
+Look at the output:
+
+```plaintext
+Name          Enabled
+----          -------
+Administrator True
+p1r4t3        True
+```
+
+- `Administrator` – Default administrator account.
+- Your current username – Exclude this account.
+- `p1r4t3` – Another enabled user account.
+
+### **Step 4: Submit the Answer**
+
+Correct answer
+
+```plaintext
+p1r4t3
+```
+<img width="1172" height="147" alt="image" src="https://github.com/user-attachments/assets/ec23ce1c-1927-446c-ad92-5ff2717b3a6c" />
+
+**Why?** The `Enabled` column shows `True`, meaning the `p1r4t3` account is enabled on the lab machine.
+
+------------
+
+<img width="1203" height="103" alt="image" src="https://github.com/user-attachments/assets/e74d0a57-3796-4562-83db-2bde065311ce" />
+
+<img width="840" height="515" alt="Screenshot 2026-12-27 232825" src="https://github.com/user-attachments/assets/537a43c5-418c-4ade-9193-7aac406d4a0b" />
+
+-------------------------
+
+
+<img width="1222" height="130" alt="image" src="https://github.com/user-attachments/assets/501ce518-ded4-4124-99bd-0a525f069b3d" />
+
+-----------------------

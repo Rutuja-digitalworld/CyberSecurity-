@@ -357,7 +357,9 @@ cd /root/Rooms/introdigitalforensics
 ## **🛠️ PDF Metadata Using pdfinfo**
 
 ## GIVEN DATA FOR CASE STUDY
+<img width="1422" height="722" alt="image" src="https://github.com/user-attachments/assets/04bb615f-b774-4163-ab12-b424c4035919" />
 
+<img width="1422" height="722" alt="image" src="https://github.com/user-attachments/assets/220bfbef-b900-4cf0-8bca-a88658acbf48" />
 
 ### **What is pdfinfo?**
 

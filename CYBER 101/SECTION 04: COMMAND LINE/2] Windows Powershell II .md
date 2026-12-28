@@ -485,8 +485,122 @@ Note: The ADS example belongs to a different machine and will not be available i
 --------------------------
 
 # 2
-3. Why is the answer OwningProcess?
+<img width="1142" height="100" alt="image" src="https://github.com/user-attachments/assets/4797b124-a686-4180-8e60-5345fbebf0aa" />
+
+<img width="1522" height="672" alt="Screenshot 2026-12-27 235508" src="https://github.com/user-attachments/assets/eb6ae7ea-4e8b-40c1-b055-fa45b261cd89" />
+
+### Why is the answer OwningProcess?
+
 Because the OwningProcess property identifies the process ID associated with a particular TCP connection.
 
 We can use that PID to investigate which process is responsible for the connection.
-<img width="1522" height="672" alt="Screenshot 2026-12-27 235508" src="https://github.com/user-attachments/assets/eb6ae7ea-4e8b-40c1-b055-fa45b261cd89" />
+
+--------------------------
+# 3
+<img width="1202" height="187" alt="image" src="https://github.com/user-attachments/assets/4a44240f-06a5-4481-9e1c-cab405810621" />
+
+<img width="1383" height="155" alt="Screenshot 2026-12-27 235417" src="https://github.com/user-attachments/assets/948bf28e-528a-43e7-82e2-a8a730fa1017" />
+
+**Explanation**
+- Get-Service – Retrieves all services on the machine.
+- | – Passes the output to the next command.
+- Where-Object – Filters the services based on a condition.
+- $_.DisplayName – Checks the DisplayName property of each service.
+- -eq – Checks whether the value exactly matches the given text.
+- "A merry life and a short one." – The pirate's motto, which was added as the service's modified DisplayName.
+
+-----------------------
+
+# **Task 8: Scripting 💻**
+
+## **What Is Scripting?**
+
+- **Scripting** is the process of writing and executing a series of commands stored in a text file called a **script**.
+- It is used to automate tasks that are generally performed manually in a shell like PowerShell.
+- Each line in a script acts like a task in a computer's to-do list.
+
+### **Benefits of Scripting**
+
+- Saves time.
+- Reduces the chance of errors.
+- Automates complex or repetitive tasks.
+- Helps manage systems and process data.
+
+## **Importance of PowerShell Scripting in Cybersecurity**
+
+### **🔵 Blue Team**
+
+Incident responders, malware analysts and threat hunters use PowerShell scripts to:
+
+- Automate log analysis.
+- Detect anomalies.
+- Extract Indicators of Compromise (IOCs).
+- Reverse-engineer malicious code.
+- Scan systems for signs of intrusion.
+
+### **🔴 Red Team**
+
+Penetration testers and ethical hackers use PowerShell scripts to:
+
+- Automate system enumeration.
+- Execute remote commands.
+- Create obfuscated scripts to bypass defences.
+- Simulate attacks and test system security.
+
+### **🖥️ System Administrators**
+
+System administrators use PowerShell scripts to:
+
+- Automate integrity checks.
+- Manage system configurations.
+- Secure networks.
+- Enforce security policies.
+- Monitor system health.
+- Respond automatically to security incidents.
+
+## **Introducing&#x20;**`Invoke-Command`
+
+- `Invoke-Command` is a PowerShell cmdlet used to execute commands on **local and remote computers**.
+- It helps automate tasks and manage multiple remote machines.
+- It is useful for system administrators, security engineers and penetration testers.
+
+### **Viewing Invoke-Command Examples**
+<img width="1152" height="622" alt="image" src="https://github.com/user-attachments/assets/0534504e-4392-4c1d-81d8-24abcc118310" />
+
+**Explanation:** Displays examples of how to use the `Invoke-Command` cmdlet.
+
+### **Example 1: Run a Script on a Remote Computer**
+
+```powershell
+Invoke-Command -FilePath c:\scripts\test.ps1 -ComputerName Server01
+```
+
+- `-FilePath` – Specifies the script located on the local computer.
+- `-ComputerName` – Specifies the remote computer where the script will run.
+- The results are returned to the local computer.
+
+### **Example 2: Run a Command on a Remote Computer**
+
+```powershell
+Invoke-Command -ComputerName Server01 -Credential Domain01\User01 -ScriptBlock { Get-Culture }
+```
+
+- `-ComputerName` – Specifies the remote computer.
+- `-Credential` – Specifies the account used to execute the command.
+- `-ScriptBlock` – Specifies the command to execute on the remote computer.
+- `{ Get-Culture }` – The command that retrieves culture information.
+
+**Note:** PowerShell requests the password and authentication method for the specified user, then executes the command on the remote computer and returns the result.
+
+## **Key Difference Between the Two Examples**
+
+| Example        | Purpose                                                          |
+| -------------- | ---------------------------------------------------------------- |
+| `-FilePath`    | Executes an existing script on a remote computer.                |
+| `-ScriptBlock` | Executes a command or sequence of commands on a remote computer. |
+
+<img width="1182" height="166" alt="image" src="https://github.com/user-attachments/assets/2ec54542-09c7-4b85-b5ec-5ea76386e603" />
+
+Invoke-Command executes Get-Service on the remote computer RoyalFortune using -ComputerName to specify the target and -ScriptBlock to specify the command.
+
+---------------------------

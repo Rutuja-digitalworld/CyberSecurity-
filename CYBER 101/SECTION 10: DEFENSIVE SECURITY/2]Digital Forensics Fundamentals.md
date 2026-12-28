@@ -184,6 +184,7 @@ Different types of digital forensics require different tools and techniques depe
 
 ## Sample Chain Of Custody Form
 <img width="615" height="773" alt="image" src="https://github.com/user-attachments/assets/092def7b-aa00-4c0d-a1e0-e74980859dae" />
+
 <img width="697" height="836" alt="image" src="https://github.com/user-attachments/assets/adb6da4e-30a9-48c1-8635-be39789ad046" />
 
 **Importance:**
@@ -338,6 +339,8 @@ Suppose investigators connect a suspect's hard drive to a forensic workstation t
 cd /root/Rooms/introdigitalforensics
 ```
 
+<img width="888" height="115" alt="image" src="https://github.com/user-attachments/assets/767a8f6d-d944-4270-8131-d0f6f29743d8" />
+
 ## **📑 File Metadata**
 
 - **Metadata** is information stored about a file.
@@ -370,25 +373,8 @@ cd /root/Rooms/introdigitalforensics
 pdfinfo DOCUMENT.pdf
 ```
 
-### **Example Output**
+<img width="973" height="623" alt="Screenshot 2026-12-27 204954" src="https://github.com/user-attachments/assets/1690f274-475b-43f1-9ec8-d5c1e5ba5c85" />
 
-```plaintext
-Creator:       Microsoft Word for Office 365
-Producer:      Microsoft Word for Office 365
-CreationDate:  Wed Oct 10 21:47:53 2018 EEST
-ModDate:       Wed Oct 10 21:47:53 2018 EEST
-Pages:         20
-Encrypted:     no
-File size:     560362 bytes
-PDF version:   1.7
-```
-
-### **🔎 Findings**
-
-- The PDF was created using **Microsoft Word for Office 365**.
-- Creation date: **10 October 2018**.
-- Modification date: **10 October 2018**.
-- The PDF contains **20 pages**.
 
 ### **Installation (Kali Linux)**
 
@@ -431,11 +417,10 @@ sudo apt install poppler-utils
 exiftool IMAGE.jpg
 ```
 
-### **Example Output**
+<img width="993" height="717" alt="Screenshot 2026-12-27 204859" src="https://github.com/user-attachments/assets/2205e285-c5d9-453a-ab47-9b842c59cf48" />
 
-```plaintext
-GPS Position : 51 deg 31' 4.00" N, 0 deg 5' 48.30" W
-```
+<img width="918" height="221" alt="Screenshot 2026-12-27 205224" src="https://github.com/user-attachments/assets/d77a82af-3b01-483e-9c16-81cbb17a9409" />
+
 
 ### **🔎 Finding Location Using GPS Coordinates**
 
@@ -458,3 +443,6 @@ GPS Position : 51 deg 31' 4.00" N, 0 deg 5' 48.30" W
 
 \- Enter the converted coordinates into the map search bar to locate the street where the photo was taken.
 
+<img width="1907" height="910" alt="Screenshot 2026-12-27 205138" src="https://github.com/user-attachments/assets/59a7c893-360a-46ef-9bf5-098e1f6aa17f" />
+
+<img width="1582" height="442" alt="image" src="https://github.com/user-attachments/assets/3d696675-ed37-42f0-bb70-812710431b30" />

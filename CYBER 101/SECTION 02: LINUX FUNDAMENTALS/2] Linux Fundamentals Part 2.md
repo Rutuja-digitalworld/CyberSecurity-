@@ -117,7 +117,13 @@ This displays the manual page for the `ls` command, including its name, usage, d
 1. Answer the first question.
 <img width="847" height="390" alt="image" src="https://github.com/user-attachments/assets/c0760951-37fd-4fc7-8f64-c2559ad19d23" />
 
+---------------------
+
 2. Use `ls -a` to find hidden folders. Use the hidden folder's name to answer the second question.
 <img width="871" height="97" alt="Screenshot 2026-12-26 231505" src="https://github.com/user-attachments/assets/7fc377a3-49f7-4548-bb8b-8bcca734bcc1" />
 
+![Uploading image.png…]()
+
 3. Use `ls -lh` and observe how the output becomes more detailed.
+
+-------------------------------

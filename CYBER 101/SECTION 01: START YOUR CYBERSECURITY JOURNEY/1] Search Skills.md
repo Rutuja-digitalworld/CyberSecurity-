@@ -123,6 +123,8 @@
 - Official documentation is generally the most reliable and up-to-date source compared to third-party tutorials.
 - When troubleshooting unexpected behaviour or learning how to use a tool, always check the official documentation first.
 
+<img width="875" height="397" alt="image" src="https://github.com/user-attachments/assets/cc84d009-9d1b-4b7a-821f-8eee746e4240" />
+
 **Linux MAN Pages**
 
 - **MAN** stands for Manual.
@@ -150,7 +152,7 @@
 
 ---------------------
 
-### **Task 6: GitHub**
+# **Task 6: GitHub**
 
 - GitHub is a useful resource for staying updated on the latest cybersecurity threats and vulnerabilities.
 - Security researchers publish the following on GitHub:
@@ -177,4 +179,5 @@
 2. Read the README file to understand the vulnerability.
 3. Identify the script used to demonstrate the vulnerability.
 <img width="888" height="852" alt="image" src="https://github.com/user-attachments/assets/552e2ccb-b1f6-44ab-bd24-a66564c3f829" />
+
 <img width="781" height="233" alt="image" src="https://github.com/user-attachments/assets/e5311474-0140-4c12-b5f9-d3887bf9c0c2" />

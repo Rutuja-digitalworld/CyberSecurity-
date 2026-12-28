@@ -237,8 +237,10 @@ mv recipe recipe2
 ```bash
 cp note Documents/
 ```
+---------------------------------------
 <img width="508" height="120" alt="Screenshot 2026-12-26 232027" src="https://github.com/user-attachments/assets/ce4dbfd3-ba39-4754-9504-7229305557af" />
 
+----------------------------
 <img width="1588" height="207" alt="image" src="https://github.com/user-attachments/assets/2975f579-9176-4349-a3c5-77d8697c83e6" />
 
 **Explanation:**
@@ -248,6 +250,9 @@ cp note Documents/
 - `Documents/` – Destination directory.
 
 The original `note` file remains in its original location, and a copy is created inside `Documents`.
+
+------------------------------------------------------
+
 <img width="1550" height="348" alt="image" src="https://github.com/user-attachments/assets/d363885a-0c44-4b3a-8408-dc35cfc127e6" />
 
 -----------------------------

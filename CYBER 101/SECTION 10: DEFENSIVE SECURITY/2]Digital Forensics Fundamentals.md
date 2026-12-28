@@ -186,7 +186,7 @@ Different types of digital forensics require different tools and techniques depe
 
 <img width="615" height="773" alt="image" src="https://github.com/user-attachments/assets/092def7b-aa00-4c0d-a1e0-e74980859dae" />
 
-<img width="697" height="836" alt="image" src="https://github.com/user-attachments/assets/adb6da4e-30a9-48c1-8635-be39789ad046" />
+<img width="727" height="862" alt="image" src="https://github.com/user-attachments/assets/6b577833-e171-4b90-87bf-83ae89071b5c" />
 
 **Importance:**
 
@@ -356,6 +356,9 @@ cd /root/Rooms/introdigitalforensics
 
 ## **🛠️ PDF Metadata Using pdfinfo**
 
+## GIVEN DATA FOR CASE STUDY
+
+
 ### **What is pdfinfo?**
 
 - `pdfinfo` is a command-line tool used to display metadata of PDF files.
@@ -371,7 +374,7 @@ cd /root/Rooms/introdigitalforensics
 ### **Command**
 
 ```bash
-pdfinfo DOCUMENT.pdf
+pdfinfo DOCUMENT NAME.pdf
 ```
 
 <img width="973" height="623" alt="Screenshot 2026-12-27 204954" src="https://github.com/user-attachments/assets/1690f274-475b-43f1-9ec8-d5c1e5ba5c85" />
@@ -415,7 +418,7 @@ sudo apt install poppler-utils
 ### **Command**
 
 ```bash
-exiftool IMAGE.jpg
+exiftool IMAGE NAME.jpg
 ```
 
 <img width="993" height="717" alt="Screenshot 2026-12-27 204859" src="https://github.com/user-attachments/assets/2205e285-c5d9-453a-ab47-9b842c59cf48" />

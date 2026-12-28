@@ -51,6 +51,7 @@ All the collected evidence helped law enforcement agencies during legal proceedi
 ## **🔄 Four Phases of Digital Forensics**
 
 <img width="780" height="286" alt="image" src="https://github.com/user-attachments/assets/95fbc871-5d86-45e1-8d03-b43235d85fe4" />
+
 | Phase              | Description                                                                                             |
 | ------------------ | ------------------------------------------------------------------------------------------------------- |
 | 📥 **Collection**  | Collect digital evidence from devices found at the crime scene.                                         |

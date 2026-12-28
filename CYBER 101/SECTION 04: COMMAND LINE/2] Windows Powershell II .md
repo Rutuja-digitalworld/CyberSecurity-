@@ -326,11 +326,6 @@ p1r4t3        True
 
 ### **Step 4: Submit the Answer**
 
-Correct answer
-
-```plaintext
-p1r4t3
-```
 <img width="1172" height="147" alt="image" src="https://github.com/user-attachments/assets/ec23ce1c-1927-446c-ad92-5ff2717b3a6c" />
 
 **Why?** The `Enabled` column shows `True`, meaning the `p1r4t3` account is enabled on the lab machine.
@@ -342,8 +337,156 @@ p1r4t3
 <img width="840" height="515" alt="Screenshot 2026-12-27 232825" src="https://github.com/user-attachments/assets/537a43c5-418c-4ade-9193-7aac406d4a0b" />
 
 -------------------------
+# **Steps to Find the Hidden Treasure 🏴‍☠️**
 
+<img width="852" height="745" alt="image" src="https://github.com/user-attachments/assets/2fdd7241-dd47-4ed3-8552-b97a4579b345" />
+
+### **Step 1: Navigate to the pirate's home folder**
+
+```powershell
+cd C:\Users\p1r4t3
+```
+
+### **Step 2: Display the folder contents**
+
+```powershell
+Get-ChildItem -Force
+```
+
+**Observation:** The output shows the `hidden-treasure-chest` folder.
+
+
+### **Step 3: Enter the hidden treasure folder**
+
+<img width="831" height="665" alt="image" src="https://github.com/user-attachments/assets/891ca333-5d12-4148-a2f9-e8348a73fda6" />
+
+
+```powershell
+cd .\hidden-treasure-chest
+```
+
+### **Step 4: Display its contents**
+
+```powershell
+Get-ChildItem -Force
+```
+
+**Observation:** The output shows the file `big-treasure.txt`.
+
+### **Step 5: Read the treasure file**
+
+```powershell
+Get-Content .\big-treasure.txt
+```
+
+**Observation:** The file displays the flag:
+
+```plaintext
+THM{p34r1nAsh3ll}
+```
 
 <img width="1222" height="130" alt="image" src="https://github.com/user-attachments/assets/501ce518-ded4-4124-99bd-0a525f069b3d" />
 
 -----------------------
+
+# **Task 7: Real-Time System Analysis 🔍**
+
+## **1. Get Running Processes**
+
+- `Get-Process` displays all currently running processes.
+- Provides details such as **CPU usage, memory usage and Process ID (PID)**.
+- Useful for monitoring and troubleshooting running processes.
+
+<img width="811" height="310" alt="image" src="https://github.com/user-attachments/assets/438389a7-5000-45e5-b3fb-dbbb4334d5aa" />
+
+## **2. Get Services**
+
+- `Get-Service` retrieves information about services on the machine.
+- Shows the status of services, such as:
+  - **Running** – Service is currently running.
+  - **Stopped** – Service is not running.
+  - **Paused** – Service is temporarily paused.
+- Useful for troubleshooting and identifying suspicious services.
+<img width="1100" height="337" alt="image" src="https://github.com/user-attachments/assets/3255b7ff-80ed-44d2-b5bb-421108d610a1" />
+
+
+## **3. Get Network Connections**
+
+- `Get-NetTCPConnection` displays current TCP network connections.
+- Provides information about local and remote endpoints.
+- Useful during incident response and malware analysis to identify suspicious connections or potential backdoors.
+
+<img width="1155" height="498" alt="image" src="https://github.com/user-attachments/assets/81356548-77f5-4b1b-b805-615d5e1bdbf6" />
+
+
+Important output columns:
+
+| Column          | Description                               |
+| --------------- | ----------------------------------------- |
+| `LocalAddress`  | Local IP address                          |
+| `LocalPort`     | Local port number                         |
+| `RemoteAddress` | Remote IP address                         |
+| `RemotePort`    | Remote port number                        |
+| `State`         | Current connection state                  |
+| `OwningProcess` | Process ID (PID) that owns the connection |
+
+## **4. Get File Hash**
+
+- `Get-FileHash` generates a hash of a file.
+- Useful for:
+  - Verifying file integrity.
+  - Detecting potential file tampering.
+  - Malware analysis and threat hunting.
+
+<img width="963" height="190" alt="image" src="https://github.com/user-attachments/assets/97b73701-0606-405b-973f-41667509928d" />
+
+**Output includes:**
+
+- `Algorithm` – Hashing algorithm used (SHA256 in the example).
+- `Hash` – Generated hash value.
+- `Path` – File location.
+
+## **5. View Alternate Data Streams (ADS)**
+
+- PowerShell can display **Alternate Data Streams (ADS)** attached to a file.
+- ADS are additional data streams associated with files in the NTFS file system.
+
+<img width="1155" height="592" alt="image" src="https://github.com/user-attachments/assets/fbb4a5c1-949d-4521-9d50-fee57bfb17b1" />
+
+The output shows two streams:
+
+1. `:$DATA` – Default data stream of every NTFS file. Contains normal file contents and is not an ADS.
+2. `housinginfo` – An additional hidden Alternate Data Stream attached to the file.
+
+It appears as:
+
+```plaintext
+house_log.txt:housinginfo
+```
+
+Note: The ADS example belongs to a different machine and will not be available in the attached VM.
+
+## **Summary of PowerShell Cmdlets**
+
+| Cmdlet                 | Purpose                                   |
+| ---------------------- | ----------------------------------------- |
+| `Get-Process`          | Displays running processes                |
+| `Get-Service`          | Displays services and their status        |
+| `Get-NetTCPConnection` | Displays active TCP connections           |
+| `Get-FileHash`         | Generates file hashes                     |
+| `Get-Item -Stream *`   | Displays file data streams, including ADS |
+
+# HANDS ON PRACTICAL 
+# 1
+<img width="1233" height="160" alt="image" src="https://github.com/user-attachments/assets/8b386383-5b7b-48b6-b58e-63a84778cbcd" />
+
+<img width="1637" height="155" alt="Screenshot 2026-12-27 234623" src="https://github.com/user-attachments/assets/7e3a7daf-6d05-4f8d-abb5-e2ebd3e20256" />
+
+--------------------------
+
+# 2
+3. Why is the answer OwningProcess?
+Because the OwningProcess property identifies the process ID associated with a particular TCP connection.
+
+We can use that PID to investigate which process is responsible for the connection.
+<img width="1522" height="672" alt="Screenshot 2026-12-27 235508" src="https://github.com/user-attachments/assets/eb6ae7ea-4e8b-40c1-b055-fa45b261cd89" />

@@ -29,13 +29,7 @@ This room covers:
 - It is commonly used with **Linux** because many Linux computers do not have a graphical desktop environment.
 - In such cases, we use the **command line** to interact with the remote computer.
 - We can access a remote Linux machine through SSH even when it is running in the background.
-
-## **Logging in to Your Remote Linux Computer**
-
-To connect to a remote Linux computer using SSH, we need two things:
-
-1. **IP Address:** The IP address of the remote computer we want to access.
-2. **Login Credentials:** The username and password of an account on that remote computer.
+------------------
 
 <img width="1051" height="375" alt="image" src="https://github.com/user-attachments/assets/aa1e74dd-6cae-4586-8a70-a319b0fecf9e" />
 
@@ -59,3 +53,4 @@ Here:
 
 After executing the command, enter the account password when prompted.
 <img width="1566" height="352" alt="image" src="https://github.com/user-attachments/assets/0be6ec95-332e-4abc-a93f-004b1a063efe" />
+<img width="1572" height="347" alt="image" src="https://github.com/user-attachments/assets/d8eed20e-7be4-445b-a1f3-f3cbd024eaee" />

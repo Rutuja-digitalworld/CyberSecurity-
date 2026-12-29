@@ -348,5 +348,7 @@ The important thing to remember is:
 
 **ARP translates Layer 3 addressing (IP address) into Layer 2 addressing (MAC address).**
 
+<img width="1287" height="255" alt="image" src="https://github.com/user-attachments/assets/bcff1927-e42c-441c-b1ce-1cf4cbca1016" />
+
 -------------------------------
 

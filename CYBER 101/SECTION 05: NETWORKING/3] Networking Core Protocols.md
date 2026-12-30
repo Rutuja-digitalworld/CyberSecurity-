@@ -1,6 +1,6 @@
 # **Networking Core Protocols 🌐**
 
-## **Task 1: Introduction**
+# **Task 1: Introduction**
 
 ### **1. Room Prerequisites**
 

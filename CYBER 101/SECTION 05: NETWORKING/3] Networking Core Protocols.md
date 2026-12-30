@@ -182,6 +182,7 @@ Important fields:
 
 <img width="921" height="741" alt="image" src="https://github.com/user-attachments/assets/2fad35d0-13e8-4ef1-8c5e-83f084ab1150" />
 
+-------------------
 <img width="953" height="190" alt="image" src="https://github.com/user-attachments/assets/64cc62f7-e487-4d5b-a205-4ff6be97c4c7" />
 
 -----------------------
@@ -259,7 +260,7 @@ Host: anything
 
 This method allows us to communicate directly with the web server using HTTP and is useful for **troubleshooting**.
 
-## PRACTICAL HANDSON
+## PRACTICAL HANDS ON
 
 <img width="920" height="250" alt="Screenshot 2026-12-30 122240" src="https://github.com/user-attachments/assets/a5b9de4e-0cc0-4881-87e6-8777ce19ec05" />
 

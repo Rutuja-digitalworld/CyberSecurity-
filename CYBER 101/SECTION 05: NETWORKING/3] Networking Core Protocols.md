@@ -115,3 +115,71 @@ The output also shows an IPv6 address:
 
 -------------------------
 
+# **Task 3: WHOIS 🔍**
+
+## **1. What Is WHOIS?**
+
+**WHOIS** is a service used to find information about the person or organization that registered a domain name.
+
+- The domain registrant has the authority to manage its DNS records, such as A, AAAA and MX.
+- Domain names can be registered for one or more years.
+- An annual registration fee must be paid.
+- Accurate contact information must be provided during registration.
+- WHOIS is pronounced **"Who Is"** and is not an acronym.
+
+<img width="702" height="527" alt="image" src="https://github.com/user-attachments/assets/657d427a-7cc8-4721-8656-45b19c12ca04" />
+
+## **2. Information Available in WHOIS Records**
+
+WHOIS records generally contain publicly available information about the domain registrant, such as:
+
+- Registrant's name and organization.
+- Phone number and email address.
+- Address.
+- Domain creation date.
+- Last updated date.
+- Registration expiration date.
+- Registrar details.
+
+**Privacy Protection:** If you don't want your contact information publicly visible, you can use a domain privacy service. It hides your personal information from WHOIS records.
+
+## **3. How to Check WHOIS Records?**
+
+WHOIS information can be checked using:
+
+- Online WHOIS lookup services.
+- Linux command-line tool `whois`.
+
+**Command:**
+
+```bash
+whois example.com
+```
+
+<img width="875" height="685" alt="image" src="https://github.com/user-attachments/assets/d5d39dd0-35ae-4376-8fbe-d372d230f56f" />
+
+<img width="962" height="245" alt="image" src="https://github.com/user-attachments/assets/d127f70a-54a7-4bd4-93c3-50403ca57325" />
+
+Important fields:
+
+| Field                   | Meaning                                          |
+| ----------------------- | ------------------------------------------------ |
+| Domain Name             | Registered domain name.                          |
+| Registry Domain ID      | Unique domain identifier.                        |
+| Registrar WHOIS Server  | WHOIS server of the registrar.                   |
+| Registrar URL           | Registrar's website.                             |
+| Updated Date            | Last date the record was updated.                |
+| Creation Date           | Date the domain was registered.                  |
+| Expiration Date         | Date the domain registration expires.            |
+| Registrar               | Company through which the domain was registered. |
+| Registrant Name         | Name of the domain owner/registrant.             |
+| Registrant Organization | Organization associated with registration.       |
+| Abuse Contact           | Email and phone number for reporting abuse.      |
+
+**Example:** In the given output, `Registration Private` and `Domains By Proxy, LLC` indicate that domain privacy protection is being used.
+
+**Remember:** WHOIS helps identify domain registration details, including the registrant, registrar, contact information and registration dates.
+
+<img width="921" height="741" alt="image" src="https://github.com/user-attachments/assets/2fad35d0-13e8-4ef1-8c5e-83f084ab1150" />
+
+<img width="953" height="190" alt="image" src="https://github.com/user-attachments/assets/64cc62f7-e487-4d5b-a205-4ff6be97c4c7" />

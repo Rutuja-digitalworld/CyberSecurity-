@@ -457,6 +457,7 @@ anonymous
 ```
 
 When it asks for a password, **just press Enter**. Do not type anything.
+
 <img width="390" height="137" alt="Screenshot 2026-12-30 124821" src="https://github.com/user-attachments/assets/3f8c6902-c1dc-4da1-926d-e9824e5dd873" />
 
 Expected result:

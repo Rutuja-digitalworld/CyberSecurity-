@@ -184,3 +184,124 @@ Important fields:
 
 <img width="953" height="190" alt="image" src="https://github.com/user-attachments/assets/64cc62f7-e487-4d5b-a205-4ff6be97c4c7" />
 
+-----------------------
+
+# **Task 4: HTTP(S) – Accessing the Web 🌐**
+
+## **1. What Is HTTP and HTTPS?**
+
+- **HTTP (Hypertext Transfer Protocol):** Used for communication between web browsers and web servers.
+- **HTTPS (Hypertext Transfer Protocol Secure):** Secure version of HTTP.
+- Both rely on **TCP** for communication.
+
+### **Default Ports**
+
+| Protocol            | TCP Port |
+| ------------------- | -------- |
+| HTTP                | 80       |
+| HTTPS               | 443      |
+| HTTP (alternative)  | 8080     |
+| HTTPS (alternative) | 8443     |
+
+## **2. Common HTTP Methods**
+<img width="643" height="692" alt="image" src="https://github.com/user-attachments/assets/f930120e-b44e-4c83-bd76-6ffbd513faa1" />
+
+HTTP methods define what action the browser requests from the web server.
+
+| Method     | Purpose                                                                | Example                                |
+| ---------- | ---------------------------------------------------------------------- | -------------------------------------- |
+| **GET**    | Retrieves data from the server.                                        | Fetching an HTML page or image.        |
+| **POST**   | Submits new data to the server.                                        | Submitting a form or uploading a file. |
+| **PUT**    | Creates a new resource or updates and overwrites existing information. | Creating or replacing a file.          |
+| **DELETE** | Deletes a specified resource from the server.                          | Deleting a file.                       |
+
+## **3. HTTP Communication Using Wireshark**
+
+In the given example, Firefox accesses the web server at `10.48.167.221`.
+
+Using **Wireshark**, we can inspect the communication between the browser (client) and web server.
+
+- **Red text:** Requests sent by the browser.
+- **Blue text:** Responses sent by the web server.
+- Additional information exchanged includes:
+  - Web server version.
+  - When the page was last modified.
+
+This information is exchanged behind the scenes and is not necessarily displayed on the webpage.
+
+<img width="862" height="680" alt="image" src="https://github.com/user-attachments/assets/ea4c7886-1c68-44e9-bf59-721ab9ad1058" />
+
+## **4. Accessing a Web Server Using Telnet**
+
+Telnet can be used to connect directly to an HTTP server through TCP port 80.
+
+**Example HTTP request:**
+
+```http
+GET / HTTP/1.1
+Host: anything
+```
+
+- `GET / HTTP/1.1` – Requests the default homepage.
+- `Host: anything` – Specifies the hostname requested by the client.
+
+Some servers may return the page without the `Host` header.
+
+### **Accessing a Specific File**
+
+To request `file.html`, use:
+
+```http
+GET /file.html HTTP/1.1
+Host: anything
+```
+
+This method allows us to communicate directly with the web server using HTTP and is useful for **troubleshooting**.
+
+## PRACTICAL HANDSON
+
+<img width="920" height="250" alt="Screenshot 2026-12-30 122240" src="https://github.com/user-attachments/assets/a5b9de4e-0cc0-4881-87e6-8777ce19ec05" />
+
+Follow these steps in the **AttackBox terminal** to find the hidden flag.
+
+## **Step 1: Connect to the target using Telnet**
+
+Run:
+
+<img width="600" height="147" alt="Screenshot 2026-12-30 122519" src="https://github.com/user-attachments/assets/25835467-f4cf-442c-ad7c-a7355b3979ea" />
+
+
+- `10.48.167.221` = target web server IP.
+- `80` = HTTP port.
+
+## **Step 2: Request the flag.html file**
+
+After the connection is established, type:
+
+```http
+GET /flag.html HTTP/1.1
+Host: 10.48.167.221
+```
+<img width="940" height="820" alt="Screenshot 2026-12-30 122559" src="https://github.com/user-attachments/assets/236f71f4-8a2f-40d8-8a13-6fcdb9d29b5f" />
+
+**Important:** Press `Enter` twice after typing the `Host` line. The blank line tells the server that your HTTP request headers are complete.
+
+## **Step 3: Read the response**
+
+The server should return an HTTP response containing the contents of `flag.html`.
+
+Look through the response body for the hidden flag. It will be in the format:
+
+```plaintext
+THM{...}
+```
+<img width="933" height="752" alt="Screenshot 2026-12-30 122622" src="https://github.com/user-attachments/assets/b26cbcd2-9695-4122-bd7f-0b67d06f4200" />
+
+## **Step 4: Submit the flag**
+
+Copy the exact flag from the response and paste it into the TryHackMe answer box.
+
+<img width="962" height="248" alt="Screenshot 2026-12-30 122700" src="https://github.com/user-attachments/assets/89aae480-f2a7-4c21-a679-dba5f3d680f7" />
+
+**Why this works:** Telnet establishes a TCP connection to the web server, and the `GET` request asks the server to return the specific file `/flag.html`.
+

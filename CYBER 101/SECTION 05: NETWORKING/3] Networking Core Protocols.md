@@ -204,7 +204,6 @@ Important fields:
 | HTTPS (alternative) | 8443     |
 
 ## **2. Common HTTP Methods**
-<img width="643" height="692" alt="image" src="https://github.com/user-attachments/assets/f930120e-b44e-4c83-bd76-6ffbd513faa1" />
 
 HTTP methods define what action the browser requests from the web server.
 
@@ -217,7 +216,9 @@ HTTP methods define what action the browser requests from the web server.
 
 ## **3. HTTP Communication Using Wireshark**
 
-In the given example, Firefox accesses the web server at `10.48.167.221`.
+In the given example, Firefox accesses the web server at `10.10.41.192`.
+
+<img width="643" height="692" alt="image" src="https://github.com/user-attachments/assets/f930120e-b44e-4c83-bd76-6ffbd513faa1" />
 
 Using **Wireshark**, we can inspect the communication between the browser (client) and web server.
 

@@ -160,6 +160,7 @@ whois example.com
 
 <img width="962" height="245" alt="image" src="https://github.com/user-attachments/assets/d127f70a-54a7-4bd4-93c3-50403ca57325" />
 
+----------------------------
 Important fields:
 
 | Field                   | Meaning                                          |
@@ -520,6 +521,8 @@ THM{...}
 ```
 
 **Copy the exact flag and paste it into the TryHackMe answer box.**
+
+<img width="1087" height="137" alt="image" src="https://github.com/user-attachments/assets/7b9b9c90-14b7-4139-bbc9-665aa1ca50d2" />
 
 ---------------------
 

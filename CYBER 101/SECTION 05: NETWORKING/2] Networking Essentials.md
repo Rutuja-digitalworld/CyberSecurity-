@@ -352,3 +352,405 @@ The important thing to remember is:
 
 -------------------------------
 
+# **Task 4: ICMP – Troubleshooting Networks 🌐**
+
+## **1. What Is ICMP?**
+
+**ICMP (Internet Control Message Protocol)** is mainly used for:
+
+- **Network Diagnostics:** Checking whether devices are reachable and troubleshooting network connectivity.
+- **Error Reporting:** Reporting problems that occur while sending packets across a network.
+
+Two popular commands use ICMP:
+
+1. `ping`
+2. `traceroute` (Linux/UNIX) or `tracert` (Windows).
+
+## **2. Ping – Checking Network Connectivity**
+<img width="927" height="682" alt="image" src="https://github.com/user-attachments/assets/5f6bd668-6f61-45a3-b55e-eea33cc35b87" />
+
+The `ping` command checks whether a target device is reachable and measures the **Round-Trip Time (RTT)**.
+
+RTT means the time taken for a packet to travel to the destination and for the reply to return.
+
+### **How Does Ping Work?**
+
+Ping uses two ICMP messages:
+
+**1. ICMP Echo Request**
+
+- Your computer sends an Echo Request to the target.
+- ICMP Type: `8`.
+
+**2. ICMP Echo Reply**
+
+- The receiving computer responds with an Echo Reply.
+- ICMP Type: `0`.
+
+<img width="935" height="697" alt="image" src="https://github.com/user-attachments/assets/8681d225-d4b2-4910-b102-ed84263653a3" />
+
+### **Ping Command Example**
+
+<img width="1066" height="333" alt="image" src="https://github.com/user-attachments/assets/eb9cf3b2-4ba1-4808-9c26-fe69971f4d9e" />
+
+**Command explanation:**
+
+| Part           | Meaning                         |
+| -------------- | ------------------------------- |
+| `ping`         | Tests connectivity to a target. |
+| `192.168.11.1` | Target IP address.              |
+| `-c 4`         | Stops after sending 4 packets.  |
+
+---------------------
+### **Understanding the Output**
+
+```plaintext
+64 bytes from 192.168.11.1: icmp_seq=1 ttl=63 time=11.2 ms
+64 bytes from 192.168.11.1: icmp_seq=2 ttl=63 time=3.81 ms
+```
+
+| Field          | Meaning                                     |
+| -------------- | ------------------------------------------- |
+| `64 bytes`     | Size of the ICMP message.                   |
+| `icmp_seq=1`   | ICMP packet sequence number.                |
+| `ttl=63`       | Time-to-Live value remaining in the packet. |
+| `time=11.2 ms` | Round-trip time.                            |
+
+### **Ping Statistics**
+
+```plaintext
+4 packets transmitted, 4 received, 0% packet loss
+rtt min/avg/max/mdev = 3.805/10.596/23.366/7.956 ms
+```
+
+- **Packets transmitted:** Total packets sent.
+- **Packets received:** Total replies received.
+- **Packet loss:** Percentage of packets that did not receive a reply.
+- **min:** Minimum RTT.
+- **avg:** Average RTT.
+- **max:** Maximum RTT.
+- **mdev:** Standard deviation of RTT.
+
+
+
+Result
+
+`0% packet loss` means all four packets received replies.
+
+
+
+### **Why Might Ping Not Receive a Reply?**
+
+Even if a device does not respond to ping, it does not necessarily mean the device is offline.
+
+Possible reasons:
+
+- The target system is switched off.
+- A firewall blocks the required packets.
+- A firewall along the network path blocks the reply.
+
+## **3. Understanding Ping Packet Size**
+
+On Linux, ping sends **56 bytes of data** by default.
+
+Additional headers:
+
+- ICMP header = 8 bytes.
+- IP header = 20 bytes.
+
+Therefore:
+
+\\[ 56 + 8 + 20 = 84\text{ bytes} \\]
+
+That is why the terminal displays:
+
+```plaintext
+56(84) bytes of data
+```
+
+**Note:** Windows uses 32 bytes of data by default. Packet sizes can differ between tools and captures.
+
+## **4. Traceroute – Discovering the Network Route**
+
+The `traceroute` command discovers the routers that packets pass through while travelling from your computer to a destination.
+
+- Linux/UNIX: `traceroute`
+- Windows: `tracert`
+
+For example, it helps identify the network path between your computer and `example.com`.
+
+### **What Is TTL?**
+
+**TTL (Time-to-Live)** is a field in the IP header that limits how many routers a packet can pass through.
+
+- Every router decreases the TTL value by 1.
+- When TTL reaches 0, the router drops the packet.
+- The router sends an ICMP Time Exceeded message (ICMP Type `11`) back to the sender.
+
+**Important:** TTL counts router hops, not seconds in this context.
+
+## **5. How Does Traceroute Work?**
+
+Traceroute uses TTL to identify routers one by one.
+
+<img width="1177" height="657" alt="image" src="https://github.com/user-attachments/assets/40bf1402-74b5-4585-9fed-950ec313cde5" />
+
+
+### **Step-by-Step Process**
+
+**Step 1: TTL = 1**
+
+- Traceroute sends the first probe with TTL 1.
+- The first router decreases TTL to 0 and drops the packet.
+- It sends an ICMP Time Exceeded message.
+- Traceroute identifies the first router.
+
+**Step 2: TTL = 2**
+
+- Traceroute sends another probe with TTL 2.
+- The packet reaches the second router before TTL becomes 0.
+- The second router sends an ICMP Time Exceeded message.
+- Traceroute identifies the second router.
+
+**Step 3: TTL = 3**
+
+- The packet travels through three routers before TTL reaches 0.
+- The third router responds.
+
+This process continues until the packet reaches the destination.
+
+**In simple words:** Traceroute increases TTL one by one to discover each router along the path.
+
+## **6. Traceroute Command Example**
+
+<img width="1227" height="585" alt="image" src="https://github.com/user-attachments/assets/732b1ade-491a-48ac-badf-1dd63d7bc4ea" />
+
+
+This command discovers the route from your computer to `example.com`.
+
+### **Understanding the Output Fields**
+
+- `1, 2, 3...` – Hop number (router position).
+- IP address – Address of the responding router.
+- `ms` – Time taken for the probe and response.
+- `* * *` – No response received for the probes.
+
+### **Why Do Some Routers Show&#x20;**`* * *`**?**
+
+Some routers do not respond to traceroute probes or do not send ICMP messages back.
+
+Other possible reasons include ICMP messages being blocked along the path.
+
+Therefore, `* * *` does not necessarily mean the router is not working.
+
+### **Private and Public IP Addresses**
+
+Traceroute may display:
+
+- **Private IP addresses:** Often used by routers within local networks or ISP networks.
+- **Public IP addresses:** Used for communication over the Internet.
+
+Public IP addresses may help identify the router's domain name and approximate geographical location.
+
+### **Does the Route Always Remain the Same?**
+
+No. The route can change when you run traceroute again because packets may travel through different network paths.
+
+<img width="1303" height="275" alt="image" src="https://github.com/user-attachments/assets/064ce688-13db-4c57-a7dc-8bd949afa9cc" />
+
+---------------------------------
+
+# **Task 5: Routing 🌐**
+
+## **1. What Is Routing?**
+<img width="795" height="672" alt="image" src="https://github.com/user-attachments/assets/3aa477f3-2362-42bb-83a9-ab559cb17f1e" />
+
+**Routing** is the process of finding the path through which data packets travel from a source network to a destination network.
+
+For example, suppose:
+
+- Network 1 wants to communicate with Network 2.
+- Network 1 wants to communicate with Network 3.
+
+The Internet uses routers to forward packets between these networks.
+
+But how does a router know which path to choose?
+
+This is where **routing algorithms and routing protocols** come into the picture.
+
+## **2. Why Do We Need Routing?**
+
+The Internet contains millions of routers and billions of devices.
+
+A packet may need to pass through multiple routers before reaching its destination.
+
+Also, there can be more than one possible path between two devices.
+
+<img width="760" height="665" alt="image" src="https://github.com/user-attachments/assets/2eaf5181-b40d-420c-9b62-661346c7aff8" />
+
+For example:
+
+- A mobile user wants to access a web server.
+- The packet travels through multiple routers.
+- Each router must decide which link to use to forward the packet.
+- Routing helps routers choose the appropriate path.
+
+**In simple words:** Routing helps packets find the correct path to reach their destination.
+
+## **3. Routing Protocols**
+
+Routing protocols allow routers to exchange network information and determine suitable paths for sending data.
+
+The four routing protocols covered in this task are:
+
+### **1. OSPF (Open Shortest Path First)**
+
+- Allows routers to share information about network topology.
+- Routers exchange updates about connected links and networks.
+- Each router builds a map of the network.
+- It calculates the most efficient paths to reach destinations.
+
+**Remember:** OSPF = Shares network topology and calculates efficient paths.
+
+### **2. EIGRP (Enhanced Interior Gateway Routing Protocol)**
+
+- It is a Cisco proprietary routing protocol.
+- Combines aspects of different routing algorithms.
+- Routers share information about reachable networks.
+- Considers route costs such as bandwidth and delay.
+- Selects efficient paths for data transmission.
+
+**Remember:** EIGRP = Cisco proprietary protocol that considers bandwidth and delay.
+
+### **3. BGP (Border Gateway Protocol)**
+
+- It is the primary routing protocol used on the Internet.
+- Allows different networks, such as Internet Service Providers (ISPs), to exchange routing information.
+- Establishes paths for data to travel between different networks.
+- Helps route data across multiple networks on the Internet.
+
+**Remember:** BGP = Routing between different networks across the Internet.
+
+### **4. RIP (Routing Information Protocol)**
+
+- A simple routing protocol often used in small networks.
+- Routers share information about reachable networks.
+- Uses the number of hops (routers) to determine the route.
+- Selects the route with the fewest hops.
+
+**Remember:** RIP = Chooses routes based on the fewest hops.
+
+## **4. Comparison of Routing Protocols**
+
+| Protocol | Full Form                                  | Main Feature                                              |
+| -------- | ------------------------------------------ | --------------------------------------------------------- |
+| OSPF     | Open Shortest Path First                   | Shares network topology and calculates efficient paths.   |
+| EIGRP    | Enhanced Interior Gateway Routing Protocol | Cisco proprietary; considers bandwidth and delay.         |
+| BGP      | Border Gateway Protocol                    | Exchanges routing information between different networks. |
+| RIP      | Routing Information Protocol               | Selects routes with the fewest hops.                      |
+
+
+<img width="1300" height="151" alt="image" src="https://github.com/user-attachments/assets/a2f1f816-f862-4bdf-ab07-cb2987e5abd8" />
+
+-------------------------------------------
+
+# **Task 6: NAT – Network Address Translation 🌐**
+
+## **1. What Is NAT?**
+
+**NAT (Network Address Translation)** allows multiple devices with private IP addresses to access the Internet using **one public IP address**.
+
+- IPv4 supports approximately 4 billion addresses.
+- The growing number of Internet-connected devices causes IPv4 address depletion.
+- NAT helps conserve public IPv4 addresses.
+
+**Example:** A company with 20 computers can provide Internet access to all of them using one public IP address instead of 20 public IP addresses.
+
+## **2. How Does NAT Work?**
+
+A NAT-supporting router maintains a **translation table** that maps internal and external network addresses.
+
+- **Internal network:** Uses private IP addresses.
+- **External network:** Uses public IP addresses.
+
+When a device connects to an Internet server, the router translates its private IP address and port number into a public IP address and a different port number.
+
+## **3. NAT Example**
+
+In the given diagram, multiple devices access the Internet through one router.
+
+<img width="912" height="663" alt="image" src="https://github.com/user-attachments/assets/65ee1156-2d06-4581-b4d2-77b01db857cc" />
+
+# **How NAT Works 🌐**
+
+- **Private IP:** Each device has its own private IP address (e.g., `192.168.0.129`).
+- **Router:** Connects all devices to the Internet using one public IP (`212.3.4.5`).
+- **NAT Translation:** The router replaces a device's private IP and port with its public IP and a unique port number.
+- **NAT Table:** Stores these mappings to identify which device should receive each response.
+- **Response:** When a website sends a reply, the router checks the NAT table and forwards it to the correct device.
+
+### **Example**
+
+| Internal (Private)    | External (Public) |
+| --------------------- | ----------------- |
+| `192.168.0.129:15401` | `212.3.4.5:19273` |
+| `192.168.0.137:27912` | `212.3.4.5:32759` |
+
+**Remember:** NAT allows multiple devices to share one public IP address using different port numbers.
+## **4. PAT – Port Address Translation**
+
+The method shown in the diagram, where multiple private devices share one public IP address using different port numbers, is commonly called:
+
+- **PAT (Port Address Translation)**
+- **NAT Overload**
+
+| NAT Type               | Working                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------- |
+| Plain NAT (one-to-one) | Maps one private IP address to one public IP address. Ports remain unchanged.   |
+| PAT / NAT Overload     | Multiple private IP addresses share one public IP using different port numbers. |
+
+Most home routers use PAT, but people commonly refer to it as NAT.
+
+## **5. NAT Port Limitation**
+
+TCP and UDP port numbers are **16-bit values**.
+
+- A single IP address offers at most **65,535 usable ports**.
+- Each active connection through the NAT router needs its own translated port on the public IP.
+- Therefore, one public IP address can track roughly **65,000 simultaneous connections**.
+
+This limitation exists regardless of how fast the router is.
+
+<img width="1302" height="285" alt="image" src="https://github.com/user-attachments/assets/b1d8ce68-5d34-4bbe-a032-97029992260c" />
+
+------------------------------
+
+# **Task 7: Closing Notes 🌐**
+
+This room covered five important networking concepts:
+
+- **ICMP:** Used for network troubleshooting (Ping and Traceroute).
+- **DHCP:** Automatically assigns network settings to devices.
+- **ARP:** Maps IP addresses to MAC addresses.
+- **NAT:** Allows multiple devices to share one public IP address.
+- **Routing:** Determines the path for data packets to reach their destination.
+
+**Remember:** These protocols form the foundation of a functional network and help devices communicate over the Internet.
+
+## PRACTICAL 
+
+<img width="907" height="847" alt="Screenshot 2026-12-28 015325" src="https://github.com/user-attachments/assets/04fc6c7d-81c6-4c1b-9649-c3abcef545da" />
+
+<img width="891" height="633" alt="Screenshot 2026-12-28 015342" src="https://github.com/user-attachments/assets/fbfb9ea3-d16b-4627-a17d-adda8bc2d396" />
+
+<img width="883" height="663" alt="Screenshot 2026-12-28 015401" src="https://github.com/user-attachments/assets/250896bb-202c-4c6f-a03f-f637f240db50" />
+
+<img width="905" height="672" alt="Screenshot 2026-12-28 015436" src="https://github.com/user-attachments/assets/ebcb3709-7df0-403c-8870-d737c58ccf14" />
+
+<img width="910" height="687" alt="Screenshot 2026-12-28 015452" src="https://github.com/user-attachments/assets/bd3cf5d0-befe-460d-8745-ae40283444a9" />
+
+<img width="917" height="747" alt="Screenshot 2026-12-28 015502" src="https://github.com/user-attachments/assets/e4efd0fb-29af-4cc0-895b-873a8a544908" />
+
+-------------------------------
+
+<img width="1261" height="155" alt="image" src="https://github.com/user-attachments/assets/64e7a747-6823-4191-9db2-190080560d55" />

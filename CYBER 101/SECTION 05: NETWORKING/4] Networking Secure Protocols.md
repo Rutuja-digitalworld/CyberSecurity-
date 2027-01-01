@@ -190,6 +190,12 @@ After resolving the domain name into an IP address, the client performs these th
 
 <img width="993" height="752" alt="image" src="https://github.com/user-attachments/assets/2a70f12e-0b14-4c7a-9d3a-68f52d52f47e" />
 
+------------------------------
+
+<img width="1226" height="140" alt="image" src="https://github.com/user-attachments/assets/38695941-32fa-429d-a703-3c62c51db4bd" />
+
+<img width="980" height="691" alt="image" src="https://github.com/user-attachments/assets/be687935-8a67-4964-9886-e6818d85e0f3" />
+
 ## **🔑 Getting the Encryption Key**
 
 <img width="992" height="747" alt="image" src="https://github.com/user-attachments/assets/6d984c83-c871-429e-9cc3-bd03ec17b597" />

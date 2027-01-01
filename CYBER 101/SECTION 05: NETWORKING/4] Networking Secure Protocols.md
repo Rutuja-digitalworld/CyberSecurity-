@@ -476,6 +476,8 @@ put filename
 - **DNS Leak Test:** Used to check whether DNS requests are leaking outside the VPN connection.
 - VPN usage is illegal or restricted in some countries. Always check local laws and regulations before using one.
 
+
+-----------------------------------
 - 🏢 Two remote branches connect to the main branch using VPN.
 - 🔐 **VPN Client** encrypts the data before sending it.
 - 🔵 **Blue Lines:** Encrypted data travels through the VPN tunnel.

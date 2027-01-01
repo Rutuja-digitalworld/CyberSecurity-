@@ -115,27 +115,33 @@ Traffic sniffing means capturing network traffic.
 
 Wireshark provides three main buttons:
 
--
 
-  Blue
+<img width="52" height="60" alt="image" src="https://github.com/user-attachments/assets/8260fb4c-5fc5-453c-9773-2047c14c40e1" />
+
+
+Blue
 
   **Shark Button:** Starts packet capturing.
 
+------------------
+<img width="87" height="125" alt="image" src="https://github.com/user-attachments/assets/2eed8544-761c-4347-a040-4601ef4995cd" />
 
--
 
   Red
 
   **Stop Button:** Stops packet capturing.
 
+-------------------------
 
--
+<img width="132" height="120" alt="image" src="https://github.com/user-attachments/assets/5ccb6952-ea41-499c-9c6a-793ea3e4914e" />
+
 
   Green
 
   **Restart Button:** Restarts the capturing process.
 
-
+------------------------
+<img width="1701" height="45" alt="image" src="https://github.com/user-attachments/assets/6f5f1510-a7b2-41f3-9fd7-746b6bc2fb56" />
 
 \- The status bar displays the selected sniffing interface and the number of collected packets.
 

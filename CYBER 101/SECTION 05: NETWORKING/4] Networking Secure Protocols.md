@@ -133,3 +133,87 @@ Website: [https://letsencrypt.org/](https://letsencrypt.org/?utm_source=chatgpt.
 - Browsers may display security warnings for self-signed certificates.
 
 <img width="1617" height="323" alt="image" src="https://github.com/user-attachments/assets/9ddb20e3-69e4-4b01-ae63-e281e98e3b36" />
+
+---------------------------
+
+# **🌐 Task 3 – HTTPS (Hypertext Transfer Protocol Secure)**
+
+## **🔓 HTTP (Hypertext Transfer Protocol)**
+
+- HTTP relies on **TCP (Transmission Control Protocol)**.
+- It uses **port 80** by default.
+- HTTP traffic is transmitted in **cleartext (unencrypted format)**.
+- Attackers can intercept and read the communication between a client and server using packet-capturing tools like Wireshark.
+
+<img width="967" height="761" alt="image" src="https://github.com/user-attachments/assets/69e55d68-3c64-4891-94d4-e4bd24b017e2" />
+
+### **🔄 Steps to Access a Webpage Using HTTP**
+
+After resolving the domain name into an IP address, the client performs these steps:
+
+1. 🤝 **TCP Three-Way Handshake:** Establishes a TCP connection with the target server.
+2. 🌐 **HTTP Communication:** The client sends HTTP requests, such as `GET / HTTP/1.1`, and receives responses.
+
+**Wireshark packet sequence:**
+
+- **1:** TCP connection establishment (3 packets).
+- **2:** HTTP request and response.
+- **3:** TCP connection termination (3 packets).
+
+<img width="983" height="637" alt="image" src="https://github.com/user-attachments/assets/b64b5160-ff9a-42ea-971a-92217507a867" />
+
+## **🔐 HTTP Over TLS (HTTPS)**
+
+- HTTPS stands for **Hypertext Transfer Protocol Secure**.
+- HTTPS is basically **HTTP over TLS**.
+- It encrypts HTTP communication to protect data from attackers.
+- HTTPS uses **port 443** by default.
+
+### **🔄 Steps to Access a Webpage Using HTTPS**
+
+After resolving the domain name into an IP address, the client performs these three steps:
+
+1. 🤝 **TCP Three-Way Handshake:** Establishes a TCP connection with the target server.
+2. 🔐 **TLS Session Establishment:** Client and server negotiate and establish a secure TLS session.
+3. 🌐 **HTTP Communication:** HTTP requests and responses are exchanged securely through TLS.
+
+### **📊 Wireshark Packet Sequence**
+
+| Marking | Communication                     |
+| ------- | --------------------------------- |
+| 1️⃣     | TCP Three-Way Handshake           |
+| 2️⃣     | TLS Negotiation and Establishment |
+| 3️⃣     | Encrypted Application Data        |
+
+- Wireshark displays **Application Data** because the actual application protocol cannot be identified from the encrypted contents alone.
+- The exchanged data is encrypted and cannot be read directly.
+
+<img width="993" height="752" alt="image" src="https://github.com/user-attachments/assets/2a70f12e-0b14-4c7a-9d3a-68f52d52f47e" />
+
+## **🔑 Getting the Encryption Key**
+
+<img width="992" height="747" alt="image" src="https://github.com/user-attachments/assets/6d984c83-c871-429e-9cc3-bd03ec17b597" />
+
+- When TLS is added to HTTP, the exchanged HTTP packets become encrypted.
+- Without the required decryption secrets, Wireshark cannot display the original HTTP contents.
+- If the required decryption keys are provided to Wireshark, it can decrypt and display the HTTP traffic.
+- The TCP and TLS handshakes remain unchanged.
+- After decryption, HTTP requests like `GET` and their responses become visible again.
+
+<img width="966" height="762" alt="image" src="https://github.com/user-attachments/assets/32badbc4-1628-485a-8f13-56858f42f572" />
+
+### **📌 Key Takeaway**
+
+- TLS provides security to HTTP without requiring changes to lower or higher network layers.
+- **TCP and IP remain unchanged.**
+- HTTP is transmitted over TLS instead of being sent directly over TCP.
+
+## **⚖️ HTTP vs HTTPS**
+
+| Feature         | HTTP                        | HTTPS                              |
+| --------------- | --------------------------- | ---------------------------------- |
+| Full Form       | Hypertext Transfer Protocol | Hypertext Transfer Protocol Secure |
+| Default Port    | 80                          | 443                                |
+| Security        | Unencrypted                 | Encrypted using TLS                |
+| Data Visibility | Readable in packet captures | Encrypted in packet captures       |
+| Protocol        | HTTP over TCP               | HTTP over TLS over TCP             |

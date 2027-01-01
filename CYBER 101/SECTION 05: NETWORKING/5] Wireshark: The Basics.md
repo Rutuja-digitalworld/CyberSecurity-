@@ -116,7 +116,7 @@ Traffic sniffing means capturing network traffic.
 Wireshark provides three main buttons:
 
 
-<img width="52" height="60" alt="image" src="https://github.com/user-attachments/assets/8260fb4c-5fc5-453c-9773-2047c14c40e1" />
+<img width="33" height="36" alt="image" src="https://github.com/user-attachments/assets/d614f640-ea29-4db3-95f7-247fe9e20160" />
 
 
 Blue
@@ -178,3 +178,68 @@ The file details include:
 ---------------------
 
 ## HANDS ON PRACTICAL CHALLENGE
+
+You need to open the **Capture File Properties** of `Exercise.pcapng` and read its comments. Follow these steps:
+
+## **Step 1: Open Wireshark**
+
+1. Start your TryHackMe Lab Machine.
+2. Open Wireshark.
+3. Click **File → Open**.
+
+## **Step 2: Load Exercise.pcapng**
+
+1. Navigate to the folder containing `Exercise.pcapng`.
+2. Select `Exercise.pcapng`.
+3. Click **Open**.
+
+## **Step 3: Open Capture File Properties**
+
+There are two ways to do this:
+
+**Method 1 (Menu):**
+
+1. Click **Statistics** in the top menu.
+2. Select **Capture File Properties**.
+
+**Method 2 (Shortcut through GUI):**
+
+1. Look at the bottom-left corner of Wireshark.
+2. Find the small PCAP/file information icon.
+3. Click it to open Capture File Properties.
+
+[TryHackMe  Wireshark: The Basics — Task 1 Introduction & Task 2 Tool Overview | by Haircutfish | Medium](https://images.openai.com/static-rsc-4/bmJhZy5Kf7KVCfBENx3wmfwxxEUFPrSOQUkS7Hbk7UokRDhU939S3usbCwDZZtX1U2iF9q_D3i-B7pogVtLg62JLuGD0nmvXHwrEbPqn0yvrnv8sDo9RftosdQkulpWkLrhUrjXaKCOfeFBEK95YDR44Sm3Ah3IiRiEPsMWEGNY?purpose=inline)
+
+[medium.com](https://medium.com/%40haircutfish/tryhackme-wireshark-the-basics-task-1-introduction-task-2-tool-overview-985289ceb43f?utm_source=chatgpt.com)
+
+## **Step 4: Read Capture File Comments**
+
+1. A **Capture File Properties** window will appear.
+2. Find the section named **Capture file comments**.
+3. Read the text written inside it.
+4. Look for the flag in the format `THM{...}`.
+
+Answer location
+
+**Statistics → Capture File Properties → Capture File Comments**
+
+Enter the flag in the TryHackMe answer box.
+
+If you share a screenshot of your Capture File Properties window, I can point out exactly where the flag is.
+
+------------------------------
+
+To find the **total number of packets** in `Exercise.pcapng`:
+
+1. Open `Exercise.pcapng` in Wireshark.
+2. Look at the **bottom status bar** of Wireshark.
+3. Find the packet count displayed there (e.g., `Packets: XXXX`).
+
+Alternatively:
+
+1. Go to **Statistics → Capture File Properties**.
+2. Look for **Number of packets**.
+3. Read the total.
+
+Enter that number in TryHackMe.
+

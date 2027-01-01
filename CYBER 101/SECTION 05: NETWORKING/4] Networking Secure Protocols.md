@@ -47,3 +47,89 @@ Complete these three rooms before starting Networking Secure Protocols:
   - IMAP
 - 💻 How SSH replaced plaintext TELNET.
 - 🛡️ How VPN (Virtual Private Network) creates a secure network over an insecure network.
+
+# **🔐 Task 2 – TLS (Transport Layer Security)**
+
+## **🕵️ Why Do We Need TLS?**
+
+- Earlier, attackers could use packet-capturing tools to read chats, emails and passwords travelling across a network.
+- Attackers used **Promiscuous Mode** to capture all network packets, even those not intended for their device.
+- They could analyse captured packets and steal login credentials sent in **cleartext (unencrypted format)**.
+- Nowadays, most services use encryption to protect login credentials.
+
+## **📜 History of SSL and TLS**
+
+- In the early 1990s, **Netscape Communications** recognised the need for secure communication on the World Wide Web.
+- They developed SSL (Secure Sockets Layer).
+
+| Year | Development                                              |
+| ---- | -------------------------------------------------------- |
+| 1995 | SSL 2.0 released as the first public version.            |
+| 1999 | IETF developed TLS 1.0 as an upgrade to SSL 3.0.         |
+| 2018 | TLS 1.3 released with significant protocol improvements. |
+
+- **IETF:** Internet Engineering Task Force.
+- TLS has evolved over more than two decades with improved security measures.
+- TLS 1.3 is the current version discussed in this room.
+
+## **🛡️ What is TLS?**
+
+- TLS (Transport Layer Security) is a **cryptographic protocol** that operates at the OSI model's Transport Layer.
+- It provides secure communication between a client and a server over an insecure network.
+- It protects:
+  - 🔒 **Confidentiality:** Prevents others from reading exchanged data.
+  - 🛡️ **Integrity:** Prevents unauthorised modification of exchanged data.
+- TLS makes online shopping, banking, messaging and email more secure.
+
+## **🌐 Protocols Secured Using TLS**
+
+TLS can be added to existing protocols to secure their communication.
+
+| 🔓 Original Protocol | 🔐 Secure Protocol |
+| -------------------- | ------------------ |
+| HTTP                 | HTTPS              |
+| DNS                  | DoT (DNS over TLS) |
+| MQTT                 | MQTTS              |
+| SIP                  | SIPS               |
+
+- The appended **S** generally stands for Secure.
+- This room covers HTTPS, SMTPS, POP3S and IMAPS.
+
+## **⚙️ Technical Background – TLS Certificate**
+
+### **📜 What is a TLS Certificate?**
+
+A TLS certificate is a digital certificate used to identify a server or client and establish trust in its identity.
+
+### **🔄 How is a TLS Certificate Issued?**
+
+1. **CSR (Certificate Signing Request):** The server administrator creates a CSR.
+2. **CA (Certificate Authority):** The CSR is submitted to a trusted CA.
+3. **Verification:** The CA verifies the CSR.
+4. **Certificate Issuance:** The CA issues a digitally signed certificate.
+5. **Authentication:** Other hosts can verify the certificate's signature to confirm its validity.
+
+### **🏢 Certificate Authority (CA)**
+
+<img width="992" height="680" alt="image" src="https://github.com/user-attachments/assets/3ffb3022-86fa-4b80-aa03-6b9b8e07e26e" />
+
+- CA stands for **Certificate Authority**.
+- It is a trusted organisation that verifies certificate requests and issues digital certificates.
+- The certificates of trusted authorities must be installed on a host to verify signed certificates.
+- Web browsers generally come with trusted CA certificates installed by default.
+
+### **💰 Let's Encrypt**
+
+- Normally, getting a certificate signed may require an annual fee.
+- **Let's Encrypt** provides free signed TLS certificates.
+
+Website: [https://letsencrypt.org/](https://letsencrypt.org/?utm_source=chatgpt.com)
+
+### **⚠️ Self-Signed Certificate**
+
+- A self-signed certificate is created and signed by the server itself.
+- No third-party Certificate Authority verifies it.
+- Therefore, it cannot independently prove the server's authenticity.
+- Browsers may display security warnings for self-signed certificates.
+
+<img width="1617" height="323" alt="image" src="https://github.com/user-attachments/assets/9ddb20e3-69e4-4b01-ae63-e281e98e3b36" />

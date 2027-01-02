@@ -1141,11 +1141,11 @@ You need to inspect the HTTP conversation in packet 33790 and count the artists 
 2. Select **Follow**.
 3. Go to File → Export Objects → HTTP.
 
-<img width="1065" height="385" alt="Screenshot 2026-12-31 203726" src="https://github.com/user-attachments/assets/b9a65d23-f41e-4227-bc7d-82a898544dd1" />
+<img width="1265" height="412" alt="Screenshot 2026-12-31 204749" src="https://github.com/user-attachments/assets/9bfdcba7-97fa-4fbc-be88-1e41bad073e2" />
 
 ## **Step 3: Inspect the Web Server Response**
 
-A new **Follow TCP Stream** window will open.
+A new **Follow HTTP Stream** window will open.
 
 1. You will see client and server communication.
 2. Look for the **HTTP response** sent by the web server.
@@ -1164,4 +1164,47 @@ A new **Follow TCP Stream** window will open.
 3. Count the unique artists, not repeated references.
 
 **Important:** Don't count the number of HTTP packets. Count the artists listed in the server's response.
+
+### **Step 5: Search for artist links**
+
+At the bottom, locate the **Find** search box.
+
+1. Click inside the Find box.
+2. Type:
+
+```plaintext
+artists.php?artist=
+```
+
+3\. Click **Find Next**.
+<img width="745" height="253" alt="Screenshot 2026-12-31 204915" src="https://github.com/user-attachments/assets/0db14f89-9198-456b-86d4-0e678c3f227d" />
+
+### **Step 6: Count artist entries**
+
+You should find HTML links similar to:
+
+```html
+<a href="artists.php?artist=1">Artist Name</a>
+<a href="artists.php?artist=2">Artist Name</a>
+```
+<img width="750" height="142" alt="Screenshot 2026-12-31 204928" src="https://github.com/user-attachments/assets/edd7a237-085f-4f47-b71f-102f7c89d0dc" />
+
+<img width="746" height="127" alt="Screenshot 2026-12-31 204939" src="https://github.com/user-attachments/assets/537077a5-2b32-4b12-a021-eeb0e11bcd04" />
+
+1. Keep clicking **Find Next**.
+2. Note each unique artist ID.
+3. Continue until no more matches are found.
+
+<img width="1217" height="110" alt="image" src="https://github.com/user-attachments/assets/9233a0c1-e152-4038-b84b-f09dfdde49e6" />
+
+------------------------------------
+
+# 4
+<img width="302" height="42" alt="image" src="https://github.com/user-attachments/assets/b755adf8-2402-41a2-a777-da7c0aaecede" />
+
+### STEP 1: Find: artists.php?artist=2
+
+<img width="735" height="102" alt="Screenshot 2026-12-31 205011" src="https://github.com/user-attachments/assets/450568fe-7e01-4160-9122-94b1074d3bdd" />
+
+<img width="355" height="82" alt="image" src="https://github.com/user-attachments/assets/100e8e17-321a-4034-8da7-588cedc6e9cf" />
 

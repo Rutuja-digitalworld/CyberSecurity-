@@ -763,3 +763,275 @@ Your answer
 
 Copy the **32-character MD5 hash** (the first value).
 
+-----------------------------------------
+
+# 3
+<img width="863" height="47" alt="image" src="https://github.com/user-attachments/assets/3bbf716e-cc63-41b5-82ce-e9461553c896" />
+
+You need to find and extract a `.txt` file hidden inside `Exercise.pcapng`, then read its contents to identify the alien's name.
+
+Follow these steps in Wireshark.
+
+## **Step 1: Open Exercise.pcapng**
+
+1. Open Wireshark.
+2. Load `Exercise.pcapng`.
+3. Clear any existing display filters.
+
+## **Step 2: Find the embedded text file**
+
+1. Click **File → Export Objects**.
+2. Check the available protocols, especially:
+   - HTTP
+   - SMB
+   - TFTP
+
+3\. Select **HTTP** first if the capture contains HTTP traffic.
+
+<img width="460" height="560" alt="Screenshot 2026-12-31 181825" src="https://github.com/user-attachments/assets/02d8a642-49f7-4357-bb98-6504a40fccb7" />
+
+## **Step 3: Identify the&#x20;**`.txt`**&#x20;file**
+
+<img width="622" height="456" alt="Screenshot 2026-12-31 181843" src="https://github.com/user-attachments/assets/3edf9fb5-e1df-49be-b192-7fc81c20c847" />
+
+1. An Export HTTP Objects window will appear.
+2. Look through the **Filename** column.
+3. Find a file ending in `.txt`.
+<img width="622" height="466" alt="Screenshot 2026-12-31 181928" src="https://github.com/user-attachments/assets/f0b3a609-9849-4beb-9f47-6af26e44156d" />
+
+4. Select that file.
+
+
+## **Step 4: Save the text file**
+
+1. Click **Save** or **Save As**.
+2. Save it in your Documents folder.
+3. Open the saved `.txt` file.
+
+<img width="957" height="622" alt="Screenshot 2026-12-31 182013" src="https://github.com/user-attachments/assets/0663addc-9ba2-4b06-a39c-2837fda316d3" />
+<img width="227" height="542" alt="Screenshot 2026-12-31 182033" src="https://github.com/user-attachments/assets/fc740034-0a88-4bbc-bb3e-a739efcce6ce" />
+
+## **Step 5: Find the alien's name**
+
+Read the contents of the text file. The alien's name should be mentioned there.
+<img width="1222" height="786" alt="Screenshot 2026-12-31 182042" src="https://github.com/user-attachments/assets/6f67a6e3-4db0-422f-b5b9-665e453d886c" />
+
+<img width="1422" height="107" alt="image" src="https://github.com/user-attachments/assets/0afb2762-cc27-489e-9da2-bd6af58b5e63" />
+
+--------------------------
+# 
+<img width="567" height="52" alt="image" src="https://github.com/user-attachments/assets/b87fa33a-9fd1-4f60-bdb5-55f205d109a0" />
+Follow these steps to find the **number of warnings** in Wireshark.
+
+## **Step 1: Open Exercise.pcapng**
+
+1. Open Wireshark.
+2. Load `Exercise.pcapng`.
+
+## **Step 2: Open Expert Information**
+
+1. Go to the top menu **Analyze**.
+2. Click **Expert Information**.
+<img width="821" height="447" alt="Screenshot 2026-12-31 182557" src="https://github.com/user-attachments/assets/be33375f-85cf-4c71-9492-72d515a558bf" />
+
+## **Step 3: Check Warnings**
+
+1. An **Expert Information** window will open.
+2. Look for the **Warnings** category.
+3. Check the number displayed next to Warnings.
+
+<img width="930" height="337" alt="Screenshot 2026-12-31 182625" src="https://github.com/user-attachments/assets/573ea007-dfc7-42c1-b4f1-c31513948fe7" />
+
+## **Step 4: Submit**
+
+Enter the number of warnings shown in the Expert Information window into TryHackMe.
+
+<img width="543" height="107" alt="image" src="https://github.com/user-attachments/assets/0e2756da-8b8a-4e0f-baa5-7c07d20f2fa1" />
+
+----------------------------------------------
+
+# **🦈 Task 5 – Packet Filtering**
+
+## **🔍 Packet Filtering**
+
+- Wireshark provides a powerful filtering engine to narrow down network traffic and focus on specific events.
+- It helps remove unnecessary traffic (noise) from packet captures.
+
+### **Types of Filters**
+
+1\. **Capture Filters:**
+
+- Used while capturing traffic.
+- Capture only packets that match the applied filter.
+
+2\. **Display Filters:**
+
+- Used after capturing traffic.
+- Display only packets that match the applied filter.
+- Do not remove packets from the original capture file.
+
+* Filters are queries designed for protocols supported by Wireshark.
+* Traffic can be filtered in two ways:
+  - Using filter queries.
+  - Using the right-click menu.
+
+Golden Rule
+
+**"If you can click on it, you can filter and copy it."**
+
+## **🎯 Apply as Filter**
+
+- The most basic way to filter traffic.
+- Select a field/value inside a packet.
+- Right-click and select **Apply as Filter** or use **Analyse → Apply as Filter**.
+- Wireshark applies a filter for that specific value.
+- The status bar displays:
+  - Total number of packets.
+  - Number of displayed packets.
+
+## **🔗 Conversation Filter**
+
+- Apply as Filter filters only a single selected field/value.
+- Conversation Filter displays all packets related to a particular communication.
+- It focuses on related IP addresses and port numbers while hiding unrelated packets.
+- Useful for investigating a specific conversation.
+- Access it using:
+  - Right-click → Conversation Filter.
+  - **Analyse → Conversation Filter**.
+
+## **🎨 Colourise Conversation**
+
+- Highlights packets belonging to the same conversation.
+- Unlike Conversation Filter, it does **not** hide packets or reduce the displayed packet count.
+- Works with Wireshark's colouring rules.
+- Access it using:
+  - Right-click → Colourise Conversation.
+  - **View → Colourise Conversation**.
+- To undo the highlighting, select **View → Colourise Conversation → Reset Colourisation**.
+
+## **🛠️ Prepare as Filter**
+
+- Similar to Apply as Filter.
+- Helps create display filters using the right-click menu.
+- Unlike Apply as Filter, it does not immediately apply the filter.
+- It adds the required query to the Display Filter Bar.
+- Press **Enter** to execute the filter.
+- You can also combine filter conditions using:
+  - **... and ...**
+  - **... or ...**
+
+## **📊 Apply as Column**
+
+- Adds a selected packet field as a new column in the Packet List Pane.
+- Access it using:
+  - Right-click → Apply as Column.
+  - **Analyse → Apply as Column**.
+- Helps compare and examine a specific field across multiple packets.
+- Columns can be enabled or disabled by clicking the top of the Packet List Pane.
+
+## **🔄 Follow Stream**
+
+- Wireshark normally displays data in individual packet portions.
+- Follow Stream reconstructs the communication and displays raw traffic as it appears at the application level.
+- Helps analysts understand the complete communication and investigate events.
+- Can reveal unencrypted information such as:
+  - Usernames
+  - Passwords
+  - Transferred data
+
+### **Available Stream Types**
+
+- TCP Stream
+- UDP Stream
+- HTTP Stream
+
+**How stream data is displayed:**
+
+- **Blue:** Data originating from the server.
+- **Red:** Data originating from the client.
+- Access it using:
+  - Right-click → Follow Stream.
+  - **Analyse → Follow TCP/UDP/HTTP Stream**.
+
+**Important:**
+
+- Wireshark automatically creates and applies a display filter when you follow a stream.
+- The displayed packet count changes because only packets belonging to that stream are shown.
+- Click the **X button** on the right side of the Display Filter Bar to remove the filter and display all packets again.
+
+## **⌨️ Simple Display Filter Queries**
+
+- Display filters can quickly narrow down large packet captures.
+- Enter the filter query in the **Display Filter Bar** and press Enter or click the arrow button.
+
+### **1. Filter by Protocol Name**
+
+- Enter the protocol name directly into the Display Filter Bar.
+- Example:
+
+```plaintext
+http
+```
+
+\- Other supported protocol filter examples:
+
+```plaintext
+arp
+dhcp
+ftp
+smtp
+pop
+imap
+```
+
+### **2. Filter by Protocol Port Number**
+
+Use the following syntax:
+
+**TCP:**
+
+```plaintext
+tcp.port == <port_number>
+```
+
+**UDP:**
+
+```plaintext
+udp.port == <port_number>
+```
+
+Example: To display HTTP traffic using TCP port 80:
+
+```plaintext
+tcp.port == 80
+```
+
+### **3. Filter by IP Address**
+
+- Use `ip.addr` to filter packets related to a specific IPv4 address.
+- Syntax:
+
+```plaintext
+ip.addr == <IP_address>
+```
+
+Example:
+
+```plaintext
+ip.addr == 192.168.1.2
+```
+
+\- This displays packets where the specified IP address appears as either the source or destination.
+
+## **📌 Quick Revision**
+
+| Feature                | Purpose                                                  |
+| ---------------------- | -------------------------------------------------------- |
+| Apply as Filter        | Filters a selected field/value.                          |
+| Conversation Filter    | Displays packets belonging to a conversation.            |
+| Colourise Conversation | Highlights related packets without hiding others.        |
+| Prepare as Filter      | Prepares a filter query without applying it immediately. |
+| Apply as Column        | Adds a selected field as a column.                       |
+| Follow Stream          | Reconstructs application-level communication.            |
+| Display Filter         | Filters packets shown in Wireshark.                      |
+| Capture Filter         | Filters packets during capture.                          |

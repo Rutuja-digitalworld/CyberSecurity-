@@ -179,6 +179,7 @@ The file details include:
 
 # HANDS ON PRACTICAL CHALLENGE
 
+# 1
 You need to open the **Capture File Properties** of `Exercise.pcapng` and read its comments. Follow these steps:
 
 ## **Step 1: Open Wireshark**
@@ -200,6 +201,7 @@ You need to open the **Capture File Properties** of `Exercise.pcapng` and read i
 <img width="807" height="470" alt="Screenshot 2026-12-31 170813" src="https://github.com/user-attachments/assets/e6946c6d-9754-4434-8a3a-4b53438c45eb" />
 
 -----------------------------
+
 ## **Step 3: Open Capture File Properties**
 
 There are two ways to do this:
@@ -235,7 +237,7 @@ Enter the flag in the TryHackMe answer box.
 <img width="1270" height="171" alt="image" src="https://github.com/user-attachments/assets/0482ad35-3ca0-40ae-941d-f4beda8861d0" />
 
 ------------------------------
-
+# 2
 To find the **total number of packets** in `Exercise.pcapng`:
 
 1. Open `Exercise.pcapng` in Wireshark.
@@ -255,7 +257,7 @@ Enter that number in TryHackMe.
 <img width="1287" height="110" alt="image" src="https://github.com/user-attachments/assets/6e089f8b-cf5e-457c-b00a-503c0911d639" />
 
 ---------------------------
-
+# 3
 <img width="390" height="40" alt="image" src="https://github.com/user-attachments/assets/c1112c84-808e-4b16-87ee-ed1a9375de59" />
 
 <img width="917" height="797" alt="Screenshot 2026-12-31 171027" src="https://github.com/user-attachments/assets/b4a24d1d-946f-4682-8b0d-7aeebfe2e6cd" />
@@ -423,6 +425,7 @@ Answer:
 
 
 ----------------------
+## 5
 <img width="1278" height="57" alt="image" src="https://github.com/user-attachments/assets/3903e200-fe25-4370-824e-e21f491fe6d8" />
 
 ### **Step 1: Easier method**
@@ -440,4 +443,144 @@ Press Enter.
 <img width="1267" height="127" alt="image" src="https://github.com/user-attachments/assets/faad1d00-1f9b-4bd9-bf78-a2981a20a381" />
 
 --------------------------------------
+
+# **🦈 Task 4 – Packet Navigation**
+
+## **🔢 Packet Numbers**
+
+- Wireshark assigns a **unique number** to every captured packet.
+- It helps analysts:
+  - Count and identify packets.
+  - Navigate large packet captures.
+  - Return to a specific packet during investigation.
+  - Track specific events easily.
+
+## **🎯 Go to Packet**
+
+- Packet numbers help navigate directly to a particular packet.
+- Wireshark allows navigation between packets (up and down).
+- It also supports:
+  - In-frame packet tracking.
+  - Finding the next packet in a particular part of a conversation.
+- Use the **Go** menu or toolbar to navigate to a specific packet.
+
+## **🔎 Find Packets**
+
+- Wireshark can search packets using their **content**, not just packet numbers.
+- Use **Edit → Find Packet** to search for specific information or events.
+- Helpful for identifying intrusion patterns and network failure traces.
+
+### **Types of Search Input**
+
+Wireshark supports four search input types:
+
+1. **Display Filter:** Searches using Wireshark display filter expressions.
+2. **Hex:** Searches using hexadecimal values.
+3. **String:** Searches for specific text.
+4. **Regex:** Searches using regular expressions.
+
+- String and Regex are commonly used.
+- Searches are **case-insensitive by default**.
+- Case sensitivity can be enabled using the radio button.
+
+### **Search Fields**
+
+You can search in three different panes:
+
+- **Packet List Pane**
+- **Packet Details Pane**
+- **Packet Bytes Pane**
+
+**Important:**
+
+Choose the correct search field according to where the required information is available. For example, searching for Packet Details information in the Packet List Pane may not return results.
+
+## **📌 Mark Packets**
+
+- Marking helps analysts highlight specific packets for further investigation.
+- It is useful for:
+  - Identifying important or suspicious packets.
+  - Pointing out events of interest.
+  - Selecting packets for export.
+- Packets can be marked or unmarked using the **Edit** menu or right-click menu.
+- Marked packets appear **black**, regardless of their original colour.
+- Marking information is temporary and is lost when the capture file is closed.
+
+## **💬 Packet Comments**
+
+- Comments can be added to specific packets.
+- They help analysts:
+  - Record important observations.
+  - Highlight suspicious activities.
+  - Share investigation notes with other analysts.
+- Unlike packet marking, comments can remain saved inside the capture file until manually removed.
+
+## **📤 Export Packets**
+
+- A capture file may contain thousands of packets.
+- Wireshark is not an IDS, so analysts may need to separate specific packets for deeper investigation.
+- Exporting packets helps:
+  - Share only suspicious or relevant packets.
+  - Remove unnecessary information from the investigation.
+  - Focus on a specific incident.
+- Use the **File** menu to export packets.
+
+## **📁 Export Objects (Files)**
+
+- Wireshark can extract files transferred over a network.
+- Security analysts can save shared files for further investigation.
+- Export Objects is available only for selected protocols:
+
+* DICOM
+* HTTP
+* IMF
+* SMB
+* TFTP
+
+## **🕒 Time Display Format**
+
+- Wireshark displays packets in the order they were captured.
+- By default, time is displayed as **Seconds Since Beginning of Capture**.
+- Analysts can change the time format for easier investigation.
+- **UTC (Coordinated Universal Time)** is a commonly used time display format.
+- To change the format, use **View → Time Display Format**.
+
+## **🚨 Expert Info**
+
+- Wireshark detects specific protocol states to help identify possible network problems and anomalies.
+- Expert Info provides suggestions, not confirmed security incidents.
+- It may produce **false positives** or **false negatives**.
+
+### **Severity Levels**
+
+| Severity  | Colour | Information                                                  |
+| --------- | ------ | ------------------------------------------------------------ |
+| **Chat**  | Blue   | Information about normal workflow.                           |
+| **Note**  | Cyan   | Notable events, such as application error codes.             |
+| **Warn**  | Yellow | Warnings, such as unusual error codes or problem statements. |
+| **Error** | Red    | Problems such as malformed packets.                          |
+
+### **Frequently Encountered Information Groups**
+
+| Group          | Information                 |
+| -------------- | --------------------------- |
+| **Checksum**   | Checksum errors.            |
+| **Deprecated** | Deprecated protocol usage.  |
+| **Comment**    | Packet comment detection.   |
+| **Malformed**  | Malformed packet detection. |
+
+### **Where to Find Expert Info?**
+
+You can access Expert Info in two ways:
+
+1. Click the **lower-left section** of the Wireshark status bar.
+2. Go to **Analyse → Expert Information**.
+
+The Expert Information window displays:
+
+- Packet number
+- Summary
+- Group
+- Protocol
+- Total occurrences
 

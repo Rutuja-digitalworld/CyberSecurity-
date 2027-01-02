@@ -915,6 +915,8 @@ Golden Rule
   - **View → Colourise Conversation**.
 - To undo the highlighting, select **View → Colourise Conversation → Reset Colourisation**.
 
+<img width="1157" height="711" alt="image" src="https://github.com/user-attachments/assets/37a5dbd9-5ae0-4efe-8c9b-151e7b0b3575" />
+<img width="1147" height="317" alt="image" src="https://github.com/user-attachments/assets/17ede1f2-bd55-409c-b829-957f829caf92" />
 
 ----------------------------
 ## **🛠️ Prepare as Filter**
@@ -927,7 +929,9 @@ Golden Rule
 - You can also combine filter conditions using:
   - **... and ...**
   - **... or ...**
+<img width="1141" height="675" alt="image" src="https://github.com/user-attachments/assets/93aa5634-f53f-48c4-96ba-02f5bb03e2d0" />
 
+----------------------------------
 ## **📊 Apply as Column**
 
 - Adds a selected packet field as a new column in the Packet List Pane.
@@ -937,6 +941,9 @@ Golden Rule
 - Helps compare and examine a specific field across multiple packets.
 - Columns can be enabled or disabled by clicking the top of the Packet List Pane.
 
+<img width="1155" height="705" alt="image" src="https://github.com/user-attachments/assets/2ca7b833-9ea8-4a15-858a-3b526806d5b3" />
+
+---------------------------------
 ## **🔄 Follow Stream**
 
 - Wireshark normally displays data in individual packet portions.
@@ -946,6 +953,8 @@ Golden Rule
   - Usernames
   - Passwords
   - Transferred data
+
+<img width="1192" height="718" alt="image" src="https://github.com/user-attachments/assets/83bdc6c1-9b9e-4cca-8935-ca1778d445d8" />
 
 ### **Available Stream Types**
 
@@ -960,6 +969,7 @@ Golden Rule
 - Access it using:
   - Right-click → Follow Stream.
   - **Analyse → Follow TCP/UDP/HTTP Stream**.
+<img width="1153" height="702" alt="image" src="https://github.com/user-attachments/assets/dbd46450-3c06-4dea-9df5-e74513d82667" />
 
 **Important:**
 
@@ -991,7 +1001,10 @@ smtp
 pop
 imap
 ```
+<img width="1156" height="365" alt="image" src="https://github.com/user-attachments/assets/6b0ff553-ea0d-4e24-b59a-ecf98c8b2898" />
+<img width="1158" height="365" alt="image" src="https://github.com/user-attachments/assets/b082e7d4-5cca-49c3-b771-d9911275ce02" />
 
+-----------------------------
 ### **2. Filter by Protocol Port Number**
 
 Use the following syntax:
@@ -1014,6 +1027,9 @@ Example: To display HTTP traffic using TCP port 80:
 tcp.port == 80
 ```
 
+<img width="1142" height="368" alt="image" src="https://github.com/user-attachments/assets/810ff812-1517-4d6a-afcd-2b2b74c2bc8d" />
+
+------------------------------------------
 ### **3. Filter by IP Address**
 
 - Use `ip.addr` to filter packets related to a specific IPv4 address.
@@ -1028,9 +1044,11 @@ Example:
 ```plaintext
 ip.addr == 192.168.1.2
 ```
+<img width="1142" height="367" alt="image" src="https://github.com/user-attachments/assets/673ac33c-9c99-4912-814b-e98503550f76" />
 
 \- This displays packets where the specified IP address appears as either the source or destination.
 
+-------------------------------------
 ## **📌 Quick Revision**
 
 | Feature                | Purpose                                                  |
@@ -1043,3 +1061,107 @@ ip.addr == 192.168.1.2
 | Follow Stream          | Reconstructs application-level communication.            |
 | Display Filter         | Filters packets shown in Wireshark.                      |
 | Capture Filter         | Filters packets during capture.                          |
+
+
+----------------------------------
+
+# HANDS ON PRACTICAL CHALLENGE 
+# 1
+<img width="671" height="123" alt="image" src="https://github.com/user-attachments/assets/2285e902-96f8-4f06-8f18-29ddb0d28008" />
+
+Follow these steps to find the exact filter query.
+
+## **Step 1: Open Exercise.pcapng**
+
+1. Open Wireshark.
+2. Load `Exercise.pcapng`.
+3. Clear any existing display filter.
+
+## **Step 2: Go to Packet 4**
+
+1. Press `Ctrl + G`.
+2. Enter `4`.
+3. Click **Go**.
+
+## **Step 3: Find Hypertext Transfer Protocol**
+
+1. Look at the **Packet Details Panel** (middle section).
+2. Find **Hypertext Transfer Protocol**.
+3. Right-click on it.
+<img width="955" height="387" alt="Screenshot 2026-12-31 203345" src="https://github.com/user-attachments/assets/c5660f3f-f12f-48cf-afb8-edda7184899a" />
+
+## **Step 4: Apply as Filter**
+
+1. Hover over **Apply as Filter**.
+2. Select **Selected** from the submenu.
+<img width="947" height="526" alt="Screenshot 2026-12-31 203359" src="https://github.com/user-attachments/assets/dfcd03c4-0c28-4b2b-8f4e-2b38c6bc6f3d" />
+
+## **Step 5: Read the filter query**
+
+Look at the **Display Filter Bar** at the top of Wireshark.
+
+The filter query should be:
+
+```wireshark
+http
+```
+<img width="961" height="123" alt="Screenshot 2026-12-31 203418" src="https://github.com/user-attachments/assets/51dc7076-7f7d-47ef-90cb-0da12569eec8" />
+
+<img width="1217" height="182" alt="image" src="https://github.com/user-attachments/assets/51e0b81d-af1f-4a64-a44c-5cdb04fd03c2" />
+
+---------------------------------------
+
+# 2
+<img width="318" height="33" alt="image" src="https://github.com/user-attachments/assets/b7b78b4d-60ee-4bf8-b361-dcd349311d06" />
+
+<img width="645" height="57" alt="Screenshot 2026-12-31 203532" src="https://github.com/user-attachments/assets/34a0bd0d-8220-405d-9a69-2916e1ae8d82" />
+
+<img width="812" height="91" alt="image" src="https://github.com/user-attachments/assets/8055392a-d200-4507-8792-0e88634e7ac7" />
+
+---------------------------------------
+
+# 3
+
+<img width="608" height="65" alt="image" src="https://github.com/user-attachments/assets/5b3b2d7e-690b-4468-b7c3-c236f0775623" />
+
+You need to inspect the HTTP conversation in packet 33790 and count the artists listed in the web server's response.
+
+## **Step 1: Go to Packet 33790**
+
+1. Open `Exercise.pcapng` in Wireshark.
+2. Press `Ctrl + G`.
+3. Enter `33790`.
+4. Click **Go**.
+
+<img width="1917" height="207" alt="Screenshot 2026-12-31 203656" src="https://github.com/user-attachments/assets/9c8d2473-ca54-4c65-a586-12b90a52ec12" />
+
+## **Step 2: Follow the HTTP Stream**
+
+1. Right-click packet **33790** in the Packet List Pane.
+2. Select **Follow**.
+3. Go to File → Export Objects → HTTP.
+
+<img width="1065" height="385" alt="Screenshot 2026-12-31 203726" src="https://github.com/user-attachments/assets/b9a65d23-f41e-4227-bc7d-82a898544dd1" />
+
+## **Step 3: Inspect the Web Server Response**
+
+A new **Follow TCP Stream** window will open.
+
+1. You will see client and server communication.
+2. Look for the **HTTP response** sent by the web server.
+3. Find the HTML content containing the artists list.
+4. Look for artist names or links such as:
+
+```html
+<a href="artists.php?artist=1">Artist Name</a>
+```
+<img width="748" height="633" alt="Screenshot 2026-12-31 204424" src="https://github.com/user-attachments/assets/4b70b8c5-a608-4005-ae8c-02581a91652e" />
+
+## **Step 4: Count the Artists**
+
+1. Scroll through the server's response.
+2. Identify all artist entries.
+3. Count the unique artists, not repeated references.
+
+**Important:** Don't count the number of HTTP packets. Count the artists listed in the server's response.
+

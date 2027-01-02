@@ -455,6 +455,9 @@ Press Enter.
   - Return to a specific packet during investigation.
   - Track specific events easily.
 
+<img width="1027" height="837" alt="image" src="https://github.com/user-attachments/assets/16e692ca-0d39-4cd1-92d7-04bcae9f25e4" />
+
+--------------------------------
 ## **🎯 Go to Packet**
 
 - Packet numbers help navigate directly to a particular packet.
@@ -464,11 +467,16 @@ Press Enter.
   - Finding the next packet in a particular part of a conversation.
 - Use the **Go** menu or toolbar to navigate to a specific packet.
 
+<img width="992" height="455" alt="image" src="https://github.com/user-attachments/assets/707072b6-e329-488c-957f-6613d4739f4d" />
+
+----------------------------------
 ## **🔎 Find Packets**
 
 - Wireshark can search packets using their **content**, not just packet numbers.
 - Use **Edit → Find Packet** to search for specific information or events.
 - Helpful for identifying intrusion patterns and network failure traces.
+
+<img width="953" height="443" alt="image" src="https://github.com/user-attachments/assets/f60e0951-386b-4e05-bb22-aab1b8aef744" />
 
 ### **Types of Search Input**
 
@@ -506,6 +514,9 @@ Choose the correct search field according to where the required information is a
 - Marked packets appear **black**, regardless of their original colour.
 - Marking information is temporary and is lost when the capture file is closed.
 
+<img width="943" height="416" alt="image" src="https://github.com/user-attachments/assets/ebd346bf-33ae-4df5-adb4-db93ba960713" />
+<img width="932" height="251" alt="image" src="https://github.com/user-attachments/assets/28f7413f-2acb-4d7b-91e5-3a132ffd0b96" />
+
 ## **💬 Packet Comments**
 
 - Comments can be added to specific packets.
@@ -514,6 +525,8 @@ Choose the correct search field according to where the required information is a
   - Highlight suspicious activities.
   - Share investigation notes with other analysts.
 - Unlike packet marking, comments can remain saved inside the capture file until manually removed.
+<img width="941" height="552" alt="image" src="https://github.com/user-attachments/assets/f115339b-6a79-4946-94e9-bad379e1ee65" />
+<img width="250" height="203" alt="image" src="https://github.com/user-attachments/assets/9ad2c8b5-e0a3-4c95-87d9-6edae1e3eca4" />
 
 ## **📤 Export Packets**
 
@@ -524,6 +537,10 @@ Choose the correct search field according to where the required information is a
   - Remove unnecessary information from the investigation.
   - Focus on a specific incident.
 - Use the **File** menu to export packets.
+
+<img width="377" height="351" alt="image" src="https://github.com/user-attachments/assets/dbefb61c-8790-441d-9ff0-38f84911c29a" />
+<img width="556" height="393" alt="image" src="https://github.com/user-attachments/assets/6a5b103b-53f9-4b38-bf68-7ceeb9a2bb70" />
+<img width="207" height="113" alt="image" src="https://github.com/user-attachments/assets/b89b02a8-be7d-4a7d-acf3-faa7a9721d19" />
 
 ## **📁 Export Objects (Files)**
 
@@ -536,6 +553,10 @@ Choose the correct search field according to where the required information is a
 * IMF
 * SMB
 * TFTP
+<img width="950" height="416" alt="image" src="https://github.com/user-attachments/assets/d37ecaaa-721c-4f82-a245-456e7c8b1d9f" />
+<img width="465" height="348" alt="image" src="https://github.com/user-attachments/assets/d43b5976-5471-474b-9a33-308309ee01d9" />
+<img width="597" height="380" alt="image" src="https://github.com/user-attachments/assets/f267f0f7-29b6-4080-8a49-821c6ea1d2ab" />
+
 
 ## **🕒 Time Display Format**
 
@@ -544,6 +565,9 @@ Choose the correct search field according to where the required information is a
 - Analysts can change the time format for easier investigation.
 - **UTC (Coordinated Universal Time)** is a commonly used time display format.
 - To change the format, use **View → Time Display Format**.
+
+<img width="947" height="547" alt="image" src="https://github.com/user-attachments/assets/a3bfbd6b-617c-407c-8f15-7e6001c19dbc" />
+<img width="1656" height="506" alt="image" src="https://github.com/user-attachments/assets/ecc8adff-8ed0-4cca-9669-6bc08e6a8550" />
 
 ## **🚨 Expert Info**
 
@@ -583,4 +607,159 @@ The Expert Information window displays:
 - Group
 - Protocol
 - Total occurrences
+
+<img width="1360" height="498" alt="image" src="https://github.com/user-attachments/assets/ed1358ad-8d5d-400b-9cf4-fc172a320aab" />
+
+--------------------------------------------
+# HANDS ON PRACTICAL CHALLENGE 
+# 1
+<img width="998" height="92" alt="image" src="https://github.com/user-attachments/assets/6b27a007-3dd2-4b91-bc02-efc82f71e5cf" />
+
+Follow these steps to find **Artist 1** in `Exercise.pcapng`.
+
+## **Step 1: Open the packet capture**
+
+1. Open `Exercise.pcapng` in Wireshark.
+<img width="920" height="828" alt="Screenshot 2026-12-31 170755" src="https://github.com/user-attachments/assets/6a596dbf-8453-4a07-90df-35208b8cca76" />
+
+2. Make sure all packets are visible (clear any existing display filter).
+
+<img width="847" height="616" alt="Screenshot 2026-12-31 170803" src="https://github.com/user-attachments/assets/b99f6522-c760-4ddb-b49a-00922c2a3e26" />
+<img width="807" height="470" alt="Screenshot 2026-12-31 170813" src="https://github.com/user-attachments/assets/79343bc7-98f1-43a6-90bd-22721b81c844" />
+<img width="830" height="623" alt="Screenshot 2026-12-31 170823" src="https://github.com/user-attachments/assets/0aa2aaec-08c3-4569-90d1-ae4b4a8235bf" />
+
+## **Step 2: Search for&#x20;**`r4w`
+
+1. Press **Ctrl + F**.
+2. The **Find Packet** window will appear.
+3. Configure the search options:
+
+- **Find By:** String
+- **Search In:** Packet details
+- **Search:** `r4w`
+
+4\. Click **Find**.
+
+<img width="1915" height="727" alt="Screenshot 2026-12-31 180959" src="https://github.com/user-attachments/assets/2dd7a0c7-7e78-47bf-b4d5-db008a5ba634" />
+
+## **Step 3: Identify Artist 1**
+
+1. Wireshark will select the packet containing `r4w`.
+2. Look at the middle **Packet Details Panel**.
+3. Expand the relevant protocol section.
+4. Look for the text containing `r4w`.
+5. Read the information around it to identify **Artist 1**.
+
+Look at the **bottom-left Packet Details / HTML content panel**, the highlighted line.
+
+<img width="577" height="51" alt="image" src="https://github.com/user-attachments/assets/8f88b13e-db83-460a-a5bc-b7d3eea57826" />
+
+Find this text:
+
+```html
+<a href="artists.php?artist=1">r4w8173</a>
+```
+
+- `artist=1` → Artist 1
+- `r4w8173` → **Artist 1's name**
+
+Answer: r4w8173
+
+<img width="1420" height="120" alt="image" src="https://github.com/user-attachments/assets/cf15a861-dd14-452d-8dd7-9db7dea47bcc" />
+
+
+--------------------------
+
+# 2 
+<img width="582" height="72" alt="image" src="https://github.com/user-attachments/assets/7572eb39-f564-42c2-a385-6c9e02bdddc6" />
+
+Follow these steps to find the answer in Wireshark.
+
+## **Step 1: Open Exercise.pcapng**
+
+1. Open Wireshark.
+2. Load `Exercise.pcapng`.
+3. Clear any existing display filters.
+
+## **Step 2: Go to Packet 12**
+
+1. Press **Ctrl + G** (Go to Packet).
+2. Enter `12`.
+3. Click **Go**.
+
+Wireshark will select packet number 12.
+
+## **Step 3: Open Packet Comments**
+
+1. Right-click **Packet 12** in the Packet List Pane.
+2. Select **Packet Comment** from the menu.
+3. A comment window will appear.
+
+## **Step 4: Read the complete comment**
+
+1. Read the comment carefully.
+2. **Scroll all the way down to the end.**
+3. Look for the answer mentioned at the bottom.
+
+<img width="1917" height="573" alt="Screenshot 2026-12-31 181315" src="https://github.com/user-attachments/assets/7f632b39-53cc-4350-afbf-d946cdc4e9b1" />
+
+<img width="422" height="265" alt="Screenshot 2026-12-31 181357" src="https://github.com/user-attachments/assets/75ad92c4-cb66-45b2-85d9-cf888e9b16db" />
+
+Now the actual challenge is revealed! You need to extract a JPEG image from **Packet 39765** and calculate its MD5 hash.
+
+Follow these steps carefully.
+
+## **Step 5: Go to Packet 39765**
+
+1. Close the comment window by clicking **OK**.
+2. Press `Ctrl + G`.
+3. Enter `39765`.
+4. Click **Go**.
+
+## **Step 2: Find the JPEG section**
+
+1. Look at the middle **Packet Details Panel**.
+2. Expand the relevant protocol sections.
+3. Find the section named **JPEG**.
+4. Right-click the JPEG section.
+
+## **Step 3: Export the image**
+
+1. Select **Export Packet Bytes** from the right-click menu.
+<img width="1192" height="815" alt="Screenshot 2026-12-31 181552" src="https://github.com/user-attachments/assets/776663f4-847a-41b0-ba62-b72ec2e37b0e" />
+
+2. A Save File window will appear.
+3. Save the extracted file in your `Documents` folder.
+<img width="958" height="757" alt="Screenshot 2026-12-31 181539" src="https://github.com/user-attachments/assets/2fec3655-aa30-4ca2-859c-bd55cb7e1ba1" />
+
+4. Give it a name such as `extracted.jpg`.
+
+
+## **Step 4: Calculate the MD5 hash**
+
+1. Open the terminal.
+2. Navigate to Documents:
+
+```bash
+cd ~/Documents
+```
+
+3\. Run:
+
+```bash
+md5sum extracted.jpg
+```
+
+
+<img width="610" height="415" alt="Screenshot 2026-12-31 181641" src="https://github.com/user-attachments/assets/6206356a-1567-4a98-b5cb-37e064218cf4" />
+
+## **Step 5: Submit the answer**
+
+You'll get output similar to:
+<img width="1432" height="135" alt="image" src="https://github.com/user-attachments/assets/bdf6282d-1c0c-478c-92dd-9918d3d026ce" />
+
+
+Your answer
+
+Copy the **32-character MD5 hash** (the first value).
 

@@ -889,6 +889,9 @@ Golden Rule
   - Total number of packets.
   - Number of displayed packets.
 
+<img width="1392" height="697" alt="image" src="https://github.com/user-attachments/assets/fc5f9a78-2447-4e14-9ed8-0b23a0c6e30f" />
+
+-----------------------
 ## **🔗 Conversation Filter**
 
 - Apply as Filter filters only a single selected field/value.
@@ -899,6 +902,9 @@ Golden Rule
   - Right-click → Conversation Filter.
   - **Analyse → Conversation Filter**.
 
+<img width="1148" height="712" alt="image" src="https://github.com/user-attachments/assets/dd19b6e9-ba63-4388-9ecf-26d101ed3882" />
+
+----------------------------
 ## **🎨 Colourise Conversation**
 
 - Highlights packets belonging to the same conversation.
@@ -909,6 +915,8 @@ Golden Rule
   - **View → Colourise Conversation**.
 - To undo the highlighting, select **View → Colourise Conversation → Reset Colourisation**.
 
+
+----------------------------
 ## **🛠️ Prepare as Filter**
 
 - Similar to Apply as Filter.

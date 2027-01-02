@@ -177,7 +177,7 @@ The file details include:
 
 ---------------------
 
-## HANDS ON PRACTICAL CHALLENGE
+# HANDS ON PRACTICAL CHALLENGE
 
 You need to open the **Capture File Properties** of `Exercise.pcapng` and read its comments. Follow these steps:
 
@@ -187,12 +187,19 @@ You need to open the **Capture File Properties** of `Exercise.pcapng` and read i
 2. Open Wireshark.
 3. Click **File → Open**.
 
+<img width="920" height="828" alt="Screenshot 2026-12-31 170755" src="https://github.com/user-attachments/assets/a9bf02d0-cdaa-472b-ad1a-3a72cc430c1c" />
+
 ## **Step 2: Load Exercise.pcapng**
 
 1. Navigate to the folder containing `Exercise.pcapng`.
 2. Select `Exercise.pcapng`.
 3. Click **Open**.
 
+<img width="847" height="616" alt="Screenshot 2026-12-31 170803" src="https://github.com/user-attachments/assets/14f1edf5-d879-4a75-ab9d-08e504f456f1" />
+
+<img width="807" height="470" alt="Screenshot 2026-12-31 170813" src="https://github.com/user-attachments/assets/e6946c6d-9754-4434-8a3a-4b53438c45eb" />
+
+-----------------------------
 ## **Step 3: Open Capture File Properties**
 
 There are two ways to do this:
@@ -208,9 +215,7 @@ There are two ways to do this:
 2. Find the small PCAP/file information icon.
 3. Click it to open Capture File Properties.
 
-[TryHackMe  Wireshark: The Basics — Task 1 Introduction & Task 2 Tool Overview | by Haircutfish | Medium](https://images.openai.com/static-rsc-4/bmJhZy5Kf7KVCfBENx3wmfwxxEUFPrSOQUkS7Hbk7UokRDhU939S3usbCwDZZtX1U2iF9q_D3i-B7pogVtLg62JLuGD0nmvXHwrEbPqn0yvrnv8sDo9RftosdQkulpWkLrhUrjXaKCOfeFBEK95YDR44Sm3Ah3IiRiEPsMWEGNY?purpose=inline)
-
-[medium.com](https://medium.com/%40haircutfish/tryhackme-wireshark-the-basics-task-1-introduction-task-2-tool-overview-985289ceb43f?utm_source=chatgpt.com)
+<img width="830" height="623" alt="Screenshot 2026-12-31 170823" src="https://github.com/user-attachments/assets/77eb017a-37af-4795-a3f9-fcec6b219d42" />
 
 ## **Step 4: Read Capture File Comments**
 
@@ -223,9 +228,11 @@ Answer location
 
 **Statistics → Capture File Properties → Capture File Comments**
 
+<img width="922" height="797" alt="Screenshot 2026-12-31 170858" src="https://github.com/user-attachments/assets/f49ed09a-9eff-417b-91c9-5e7970e4eff9" />
+
 Enter the flag in the TryHackMe answer box.
 
-If you share a screenshot of your Capture File Properties window, I can point out exactly where the flag is.
+<img width="1270" height="171" alt="image" src="https://github.com/user-attachments/assets/0482ad35-3ca0-40ae-941d-f4beda8861d0" />
 
 ------------------------------
 
@@ -241,5 +248,196 @@ Alternatively:
 2. Look for **Number of packets**.
 3. Read the total.
 
+<img width="912" height="303" alt="Screenshot 2026-12-31 171010" src="https://github.com/user-attachments/assets/b1682787-119e-4d8f-8ee4-017d25202fa2" />
+
 Enter that number in TryHackMe.
+
+<img width="1287" height="110" alt="image" src="https://github.com/user-attachments/assets/6e089f8b-cf5e-457c-b00a-503c0911d639" />
+
+---------------------------
+
+<img width="390" height="40" alt="image" src="https://github.com/user-attachments/assets/c1112c84-808e-4b16-87ee-ed1a9375de59" />
+
+<img width="917" height="797" alt="Screenshot 2026-12-31 171027" src="https://github.com/user-attachments/assets/b4a24d1d-946f-4682-8b0d-7aeebfe2e6cd" />
+
+---------------------------
+
+# **🦈 Task 3 – Packet Dissection**
+
+## **🔍 What is Packet Dissection?**
+
+- Packet dissection is also known as **Protocol Dissection**.
+- It involves investigating packet details by decoding available protocols and fields.
+- Wireshark supports many protocols for packet dissection.
+- You can also write your own dissection scripts.
+
+<img width="1218" height="656" alt="image" src="https://github.com/user-attachments/assets/bb2a6e2e-e330-4f45-a53e-3b73ace65e2b" />
+
+## **📚 Packet Details**
+
+- Click on a packet in the **Packet List Pane** to view its details.
+- Double-clicking a packet opens its details in a new window.
+- Packets contain **5 to 7 layers**, depending on the protocols and available information.
+- Wireshark uses the OSI model to break down packets for analysis.
+- When you click any packet detail, the corresponding part gets highlighted in the **Packet Bytes Pane**.
+
+<img width="1240" height="600" alt="image" src="https://github.com/user-attachments/assets/bb7c0509-c9e1-4a36-9eb1-40b18310d159" />
+
+-----------------------------
+## **📦 Seven Layers of Packet Details**
+
+Wireshark displays packet information in seven sections:
+
+### **1. Frame (Layer 1) 📋**
+
+- Shows which frame or packet is being analysed.
+- Contains details related to the **Physical Layer** of the OSI model.
+
+<img width="822" height="425" alt="image" src="https://github.com/user-attachments/assets/6909b109-c40c-4041-a615-e132f7b67853" />
+
+------------------------------
+### **2. Source [MAC] (Layer 2) 💻**
+
+- Displays source and destination **MAC addresses**.
+- Belongs to the **Data Link Layer**.
+
+<img width="1115" height="117" alt="image" src="https://github.com/user-attachments/assets/0d60e028-8ae5-443b-8581-a3eb5dc36a41" />
+
+-------------------------------------------
+### **3. Source [IP] (Layer 3) 🌐**
+
+- Displays source and destination **IPv4 addresses**.
+- Belongs to the **Network Layer**.
+
+<img width="825" height="335" alt="image" src="https://github.com/user-attachments/assets/2450684d-ca13-462f-916b-82fba4d25b55" />
+
+-----------------------------------------------
+### **4. Protocol (Layer 4) 🔗**
+
+- Displays details of the transport protocol used, such as **TCP or UDP**.
+- Shows source and destination port numbers.
+- Belongs to the **Transport Layer**.
+
+<img width="1038" height="530" alt="image" src="https://github.com/user-attachments/assets/dea2a279-4a8e-4dc5-aaf5-5cda315def97" />
+
+-----------------------------------------------
+### **5. Protocol Errors ⚠️**
+
+- An extension of Layer 4.
+- Shows specific TCP segments that need to be reassembled.
+
+<img width="1222" height="147" alt="image" src="https://github.com/user-attachments/assets/df36fc33-fbef-4a05-90d7-1dd0eab78b51" />
+
+-----------------------------------------
+### **6. Application Protocol (Layer 5) 📡**
+
+- Displays details of application protocols such as:
+  - HTTP
+  - FTP
+  - SMB
+- Belongs to the **Application Layer**.
+
+<img width="1222" height="351" alt="image" src="https://github.com/user-attachments/assets/60a4e6ff-81ba-4640-baf5-71b749d748b0" />
+
+-------------------------------------------
+### **7. Application Data 📄**
+
+- An extension of Layer 5.
+- Displays application-specific data carried by the packet.
+
+<img width="1181" height="98" alt="image" src="https://github.com/user-attachments/assets/103aa633-5fdb-4120-9e29-68f50861a23d" />
+
+------------------------------------------
+# HANDS ON PRACTICAL
+Follow these steps in Wireshark one by one. Use `Exercise.pcapng`, not `http1.pcapng`.
+
+## **1. Which markup language is used under the HTTP protocol?**
+
+Answer: 
+
+<img width="1277" height="98" alt="image" src="https://github.com/user-attachments/assets/6367a2fc-87c1-409f-b655-b4a3421e931b" />
+
+
+1. Open `Exercise.pcapng` in Wireshark.
+2. Find packet number **38** in the Packet List Pane.
+3. Click packet 38.
+4. Go to the **Packet Details Panel**.
+5. Find and expand **Hypertext Transfer Protocol**.
+6. Inspect the HTTP details to identify the markup language.
+7. The answer is **eXtensible Markup Language**.
+
+<img width="837" height="722" alt="Screenshot 2026-12-31 172058" src="https://github.com/user-attachments/assets/7846e551-c887-450d-b704-28537b35a511" />
+
+-----------------------------
+
+## **2. What is the arrival date of the packet?**
+
+Answer: 
+
+<img width="1276" height="102" alt="image" src="https://github.com/user-attachments/assets/d39ac16b-8d87-47a6-9dde-67ba590f5196" />
+
+
+1. Select packet number **38**.
+2. In the Packet Details Panel, expand **Frame**.
+3. Find **Arrival Time**.
+4. Check the date shown in the timestamp.
+5. Convert it into the required format: `Month/Day/Year`.
+6. Answer: **05/13/2004**.
+
+<img width="1091" height="496" alt="Screenshot 2026-12-31 172201" src="https://github.com/user-attachments/assets/0c542cd2-9635-44fd-8bc5-7fff582ab997" />
+
+--------------------------
+
+## **3. What is the TTL value?**
+
+Answer: 
+
+<img width="1287" height="97" alt="image" src="https://github.com/user-attachments/assets/7c318c74-37e8-4950-aa66-3d167f10bb5c" />
+
+
+1. Select packet number **38**.
+2. Find **Internet Protocol Version 4 (IPv4)** in Packet Details.
+3. Expand it.
+4. Find **Time to Live (TTL)**.
+5. Read the displayed value.
+6. Answer: **47**.
+
+<img width="830" height="295" alt="Screenshot 2026-12-31 172251" src="https://github.com/user-attachments/assets/2e02f9da-3b92-4ba9-af33-16f069d7d9a2" />
+
+----------------------------------
+## **4. What is the TCP payload size?**
+
+Answer: 
+
+<img width="1275" height="102" alt="image" src="https://github.com/user-attachments/assets/7b578a11-3889-406c-913c-295ff66d1af5" />
+
+
+1. Select packet number **38**.
+2. Find **Transmission Control Protocol (TCP)** in Packet Details.
+3. Expand it.
+4. Look for **TCP segment Len**.
+5. This field shows the TCP payload length.
+6. Answer: **424 bytes**.
+
+<img width="567" height="262" alt="Screenshot 2026-12-31 172352" src="https://github.com/user-attachments/assets/a28b4583-7c30-44d8-864b-57e992ed29f1" />
+
+
+----------------------
+<img width="1278" height="57" alt="image" src="https://github.com/user-attachments/assets/3903e200-fe25-4370-824e-e21f491fe6d8" />
+
+### **Step 1: Easier method**
+
+Display Filter Bar mein ye filter try karo:
+
+```wireshark
+http contains "ETag"
+```
+
+Press Enter.
+
+<img width="1038" height="722" alt="Screenshot 2026-12-31 172928" src="https://github.com/user-attachments/assets/9eef6a0b-ea73-44cc-b3cf-27e358ba264d" />
+
+<img width="1267" height="127" alt="image" src="https://github.com/user-attachments/assets/faad1d00-1f9b-4bd9-bf78-a2981a20a381" />
+
+--------------------------------------
 
